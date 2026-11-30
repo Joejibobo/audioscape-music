@@ -1,0 +1,34 @@
+{
+ "album_name": "The Dreamers (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1069009/mp32/",
+ "duration": 218,
+ "id": "1069009",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "folk",
+    "indie"
+   ],
+   "instruments": [
+    "piano",
+    "percussion"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Dreamers (Instrumental Version)",
+ "releasedate": "2013-10-09"
+}

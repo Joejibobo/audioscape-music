@@ -1,0 +1,27 @@
+{
+ "album_name": "ElectronicEdition",
+ "artist_name": "Omega+",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065729/mp32/",
+ "duration": 174,
+ "id": "1065729",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sorcerer's Power",
+ "releasedate": "2013-09-26"
+}

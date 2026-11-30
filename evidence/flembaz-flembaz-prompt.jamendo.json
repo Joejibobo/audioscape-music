@@ -1,0 +1,35 @@
+{
+ "album_name": "Prompt",
+ "artist_name": "Flembaz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1044156/mp32/",
+ "duration": 449,
+ "id": "1044156",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "cinematic",
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flembaz - Prompt",
+ "releasedate": "2013-06-26"
+}

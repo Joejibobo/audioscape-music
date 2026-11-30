@@ -1,0 +1,27 @@
+{
+ "album_name": "Unquintessence (Instrumental)",
+ "artist_name": "Dust Harvesting",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1076894/mp32/",
+ "duration": 234,
+ "id": "1076894",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vulture, Warming Throne",
+ "releasedate": "2013-11-03"
+}

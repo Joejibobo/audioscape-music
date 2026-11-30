@@ -1,0 +1,34 @@
+{
+ "album_name": "Empty",
+ "artist_name": "Flex Blur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1036144/mp32/",
+ "duration": 64,
+ "id": "1036144",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "strange",
+    "mystic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "myst beat",
+ "releasedate": "2013-05-26"
+}

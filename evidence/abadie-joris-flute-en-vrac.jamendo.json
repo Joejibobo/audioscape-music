@@ -1,0 +1,33 @@
+{
+ "album_name": "Flute expérimentale au chat",
+ "artist_name": "Abadie joris",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1038619/mp32/",
+ "duration": 295,
+ "id": "1038619",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "abadiejo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "flute-en-vrac",
+ "releasedate": "2013-06-04"
+}

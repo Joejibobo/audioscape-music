@@ -1,0 +1,35 @@
+{
+ "album_name": "Empty",
+ "artist_name": "Flex Blur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1036142/mp32/",
+ "duration": 176,
+ "id": "1036142",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [
+    "piano",
+    "bass"
+   ],
+   "vartags": [
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "9-bit",
+ "releasedate": "2013-05-26"
+}

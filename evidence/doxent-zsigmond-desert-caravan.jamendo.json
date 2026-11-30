@@ -1,0 +1,33 @@
+{
+ "album_name": "Journey",
+ "artist_name": "Doxent Zsigmond",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1058130/mp32/",
+ "duration": 211,
+ "id": "1058130",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Desert Caravan",
+ "releasedate": "2013-08-23"
+}

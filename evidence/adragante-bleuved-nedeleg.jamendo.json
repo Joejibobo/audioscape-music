@@ -1,0 +1,36 @@
+{
+ "album_name": "christmas celtic harp",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1078365/mp32/",
+ "duration": 179,
+ "id": "1078365",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient",
+    "celtic"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": [
+    "christmas",
+    "noel"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "bleuved nedeleg",
+ "releasedate": "2013-11-08"
+}

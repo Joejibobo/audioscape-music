@@ -1,0 +1,38 @@
+{
+ "album_name": "Blik-or-treat",
+ "artist_name": "Blik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1074135/mp32/",
+ "duration": 92,
+ "id": "1074135",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "rocknroll",
+    "surfrock"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "60s",
+    "horror",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "blik-or-treat",
+ "releasedate": "2013-10-23"
+}

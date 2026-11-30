@@ -1,0 +1,33 @@
+{
+ "album_name": "Strange signals",
+ "artist_name": "Detaltactic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1057409/mp32/",
+ "duration": 332,
+ "id": "1057409",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "synthetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Detaltactic - The eastern sky",
+ "releasedate": "2013-08-20"
+}

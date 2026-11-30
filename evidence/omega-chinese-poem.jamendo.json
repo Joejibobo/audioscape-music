@@ -1,0 +1,36 @@
+{
+ "album_name": "ElectronicEdition",
+ "artist_name": "Omega+",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065730/mp32/",
+ "duration": 173,
+ "id": "1065730",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electrorock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "miku"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Chinese Poem",
+ "releasedate": "2013-09-26"
+}

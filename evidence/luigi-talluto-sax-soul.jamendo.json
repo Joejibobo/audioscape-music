@@ -1,0 +1,35 @@
+{
+ "album_name": "My Music",
+ "artist_name": "Luigi Talluto",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1071073/mp32/",
+ "duration": 195,
+ "id": "1071073",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [
+    "saxophone",
+    "wind"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sax & Soul",
+ "releasedate": "2013-10-16"
+}

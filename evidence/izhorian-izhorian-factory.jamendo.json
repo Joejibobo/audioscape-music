@@ -1,0 +1,34 @@
+{
+ "album_name": "Deliverance",
+ "artist_name": "Izhorian",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065449/mp32/",
+ "duration": 286,
+ "id": "1065449",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "soundscape",
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Izhorian - Factory",
+ "releasedate": "2013-09-24"
+}

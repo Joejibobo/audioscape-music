@@ -1,0 +1,27 @@
+{
+ "album_name": "Cosmic People - EP",
+ "artist_name": "Celestial Grounds",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1057971/mp32/",
+ "duration": 351,
+ "id": "1057971",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Million Galaxies",
+ "releasedate": "2013-08-24"
+}

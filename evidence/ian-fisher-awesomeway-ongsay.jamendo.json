@@ -1,0 +1,38 @@
+{
+ "album_name": "A Random Selection of Lovely Free Music",
+ "artist_name": "Ian Fisher",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1054768/mp32/",
+ "duration": 61,
+ "id": "1054768",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "flamenco",
+    "latin"
+   ],
+   "instruments": [
+    "accordion",
+    "wind"
+   ],
+   "vartags": [
+    "fun",
+    "quirky",
+    "other"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Awesomeway Ongsay",
+ "releasedate": "2013-08-09"
+}
