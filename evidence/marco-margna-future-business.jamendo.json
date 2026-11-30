@@ -1,0 +1,38 @@
+{
+ "album_name": "Marco Margna Music Library 2",
+ "artist_name": "Marco Margna",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1128518/mp32/",
+ "duration": 179,
+ "id": "1128518",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "dance",
+    "hardrock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "basses"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Future Business",
+ "releasedate": "2014-05-29"
+}
