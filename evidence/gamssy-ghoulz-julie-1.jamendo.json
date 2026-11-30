@@ -1,0 +1,34 @@
+{
+ "album_name": "Eteindre la lune",
+ "artist_name": "Gamssy Ghoulz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1119565/mp32/",
+ "duration": 116,
+ "id": "1119565",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "chansonfrancaise"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Julie 1",
+ "releasedate": "2014-04-16"
+}

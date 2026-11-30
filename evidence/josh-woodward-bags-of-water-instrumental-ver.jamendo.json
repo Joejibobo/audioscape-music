@@ -1,0 +1,36 @@
+{
+ "album_name": "Bags of Water (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1095702/mp32/",
+ "duration": 200,
+ "id": "1095702",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "corporate"
+   ],
+   "instruments": [
+    "glockenspiel",
+    "guitar"
+   ],
+   "vartags": [
+    "children",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bags of Water (Instrumental Version)",
+ "releasedate": "2014-01-15"
+}
