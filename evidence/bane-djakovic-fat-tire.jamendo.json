@@ -1,0 +1,29 @@
+{
+ "album_name": "US TRAVEL MEMORIES",
+ "artist_name": "Bane Djakovic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1007274/mp32/",
+ "duration": 140,
+ "id": "1007274",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FAT TIRE",
+ "releasedate": "2013-02-10"
+}

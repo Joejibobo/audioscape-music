@@ -1,0 +1,27 @@
+{
+ "album_name": "Galaxy - EP (+ Bonus Track)",
+ "artist_name": "Jordan Margera",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1009291/mp32/",
+ "duration": 401,
+ "id": "1009291",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Galaxy (Original Mix)",
+ "releasedate": "2013-02-17"
+}

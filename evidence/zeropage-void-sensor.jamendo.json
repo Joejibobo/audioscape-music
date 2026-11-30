@@ -1,0 +1,34 @@
+{
+ "id": "20233",
+ "name": "Void Sensor",
+ "artist_name": "Zeropage",
+ "album_name": "Ambient Pills",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "releasedate": "2006-09-16",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/20233/mp32/",
+ "duration": 336,
+ "musicinfo": {
+  "vocalinstrumental": "instrumental",
+  "gender": "neutral",
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  }
+ },
+ "licenses": {
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "prolicensing": "true",
+  "probackground": "true",
+  "cc": "true"
+ }
+}

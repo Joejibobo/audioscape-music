@@ -1,0 +1,40 @@
+{
+ "album_name": "Outer Space",
+ "artist_name": "Voytek Pavlik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1024467/mp32/",
+ "duration": 174,
+ "id": "1024467",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer",
+    "euphonium"
+   ],
+   "vartags": [
+    "improvisation",
+    "scifi",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "That's not Psy Ambient!",
+ "releasedate": "2013-04-08"
+}

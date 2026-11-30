@@ -1,0 +1,37 @@
+{
+ "album_name": "The Wake (Instrumental Version)",
+ "artist_name": "Josh Woodward (Instrumental Versions)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1000097/mp32/",
+ "duration": 187,
+ "id": "1000097",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "easylistening"
+   ],
+   "instruments": [
+    "strings",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Gloaming (Instrumental Version)",
+ "releasedate": "2013-01-17"
+}

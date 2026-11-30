@@ -1,0 +1,37 @@
+{
+ "album_name": "Sensual cockroach",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1009352/mp32/",
+ "duration": 150,
+ "id": "1009352",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "adventure",
+    "sport"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Empty the rubbish",
+ "releasedate": "2013-02-17"
+}

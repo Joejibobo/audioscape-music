@@ -1,0 +1,36 @@
+{
+ "album_name": "The Wake (Instrumental Version)",
+ "artist_name": "Josh Woodward (Instrumental Versions)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1000095/mp32/",
+ "duration": 197,
+ "id": "1000095",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "acousticguitar"
+   ],
+   "vartags": [
+    "peaceful",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Little Tomcat (Instrumental Version)",
+ "releasedate": "2013-01-17"
+}

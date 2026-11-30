@@ -1,0 +1,37 @@
+{
+ "album_name": "The Wake (Instrumental Version)",
+ "artist_name": "Josh Woodward (Instrumental Versions)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1000094/mp32/",
+ "duration": 183,
+ "id": "1000094",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "folk"
+   ],
+   "instruments": [
+    "strings",
+    "banjo"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Water in the Creek (Instrumental Version)",
+ "releasedate": "2013-01-17"
+}

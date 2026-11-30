@@ -1,0 +1,34 @@
+{
+ "id": "20234",
+ "name": "Clear View On Tempel 1",
+ "artist_name": "Zeropage",
+ "album_name": "Ambient Pills",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "releasedate": "2006-09-16",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/20234/mp32/",
+ "duration": 372,
+ "musicinfo": {
+  "vocalinstrumental": "instrumental",
+  "gender": "neutral",
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "trippy"
+   ]
+  }
+ },
+ "licenses": {
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "prolicensing": "true",
+  "probackground": "true",
+  "cc": "true"
+ }
+}

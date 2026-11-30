@@ -1,0 +1,33 @@
+{
+ "album_name": "Magic Mint",
+ "artist_name": "Flembaz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1014823/mp32/",
+ "duration": 393,
+ "id": "1014823",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "cinematic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flembaz - Magic Mint (feat. Filipe Teixeira)",
+ "releasedate": "2013-03-11"
+}

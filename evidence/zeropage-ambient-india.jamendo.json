@@ -1,0 +1,35 @@
+{
+ "id": "20232",
+ "name": "Ambient India",
+ "artist_name": "Zeropage",
+ "album_name": "Ambient Pills",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "releasedate": "2006-09-16",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/20232/mp32/",
+ "duration": 386,
+ "musicinfo": {
+  "vocalinstrumental": "instrumental",
+  "gender": "female",
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "electronic",
+    "indian"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  }
+ },
+ "licenses": {
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "prolicensing": "true",
+  "probackground": "true",
+  "cc": "true"
+ }
+}

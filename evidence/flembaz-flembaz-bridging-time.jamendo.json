@@ -1,0 +1,35 @@
+{
+ "album_name": "Magic Mint",
+ "artist_name": "Flembaz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1014824/mp32/",
+ "duration": 393,
+ "id": "1014824",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "trance",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "cinematic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flembaz - Bridging Time",
+ "releasedate": "2013-03-11"
+}
