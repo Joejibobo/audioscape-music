@@ -1,0 +1,35 @@
+{
+ "album_name": "Music For Trees",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1104704/mp32/",
+ "duration": 116,
+ "id": "1104704",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "percussion"
+   ],
+   "vartags": [
+    "hangdrum"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Abandoned Buildings",
+ "releasedate": "2014-02-20"
+}

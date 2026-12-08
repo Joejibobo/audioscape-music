@@ -1,0 +1,33 @@
+{
+ "album_name": "NONETOS",
+ "artist_name": "COELHO DE MORAES",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1181226/mp32/",
+ "duration": 373,
+ "id": "1181226",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "symphonic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "dobro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "61 CHORO DA BANDA",
+ "releasedate": "2015-01-02"
+}

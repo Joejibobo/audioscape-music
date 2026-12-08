@@ -1,0 +1,36 @@
+{
+ "album_name": "Nothing Is Wrong",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1172652/mp32/",
+ "duration": 310,
+ "id": "1172652",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "neutral",
+    "the"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Aria In The Starless Night",
+ "releasedate": "2014-12-11"
+}

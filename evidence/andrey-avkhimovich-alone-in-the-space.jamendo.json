@@ -1,0 +1,36 @@
+{
+ "album_name": "Nothing Is Wrong",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1172657/mp32/",
+ "duration": 348,
+ "id": "1172657",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "neutral",
+    "the"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alone In The Space",
+ "releasedate": "2014-12-11"
+}
