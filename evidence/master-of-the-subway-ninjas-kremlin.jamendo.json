@@ -1,0 +1,33 @@
+{
+ "album_name": "Ambient Snippets Volume 2",
+ "artist_name": "Master of the Subway Ninjas",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1121827/mp32/",
+ "duration": 65,
+ "id": "1121827",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "soundscape"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Kremlin",
+ "releasedate": "2014-04-24"
+}

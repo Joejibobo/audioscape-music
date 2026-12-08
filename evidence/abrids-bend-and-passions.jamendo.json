@@ -1,0 +1,37 @@
+{
+ "album_name": "4",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1134644/mp32/",
+ "duration": 89,
+ "id": "1134644",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge",
+    "indie"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "action"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "bend and passions",
+ "releasedate": "2014-07-02"
+}
