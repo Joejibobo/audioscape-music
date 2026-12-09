@@ -1,0 +1,34 @@
+{
+ "album_name": "metempsychosis",
+ "artist_name": "Art of Music",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1166535/mp32/",
+ "duration": 416,
+ "id": "1166535",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "drummachine",
+    "theremin"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "lost voices in the night",
+ "releasedate": "2014-11-12"
+}
