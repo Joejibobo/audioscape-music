@@ -1,0 +1,35 @@
+{
+ "album_name": "I battiti del cuore",
+ "artist_name": "Pigamma sound",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1191104/mp32/",
+ "duration": 395,
+ "id": "1191104",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "swing"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "nostalgico"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lucy",
+ "releasedate": "2015-01-30"
+}

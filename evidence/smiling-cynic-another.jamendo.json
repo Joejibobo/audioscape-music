@@ -1,0 +1,36 @@
+{
+ "album_name": "Mind Movies and Other Sounds Vol 2",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1149737/mp32/",
+ "duration": 176,
+ "id": "1149737",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "commercial",
+    "creativecommons"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "another",
+ "releasedate": "2014-08-30"
+}

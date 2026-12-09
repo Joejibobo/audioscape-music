@@ -1,0 +1,34 @@
+{
+ "album_name": "Lone Guitar Player",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1162683/mp32/",
+ "duration": 256,
+ "id": "1162683",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "lounge"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "No Sex This Weekend",
+ "releasedate": "2014-10-26"
+}

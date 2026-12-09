@@ -1,0 +1,35 @@
+{
+ "album_name": "Metamorphosis",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1188207/mp32/",
+ "duration": 368,
+ "id": "1188207",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "soft",
+    "sad",
+    "newave"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Light At The End The Tunnel",
+ "releasedate": "2015-01-22"
+}
