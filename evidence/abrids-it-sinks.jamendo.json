@@ -1,0 +1,37 @@
+{
+ "album_name": "9",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1144121/mp32/",
+ "duration": 114,
+ "id": "1144121",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge",
+    "indie"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "diy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "it-sinks",
+ "releasedate": "2014-08-10"
+}

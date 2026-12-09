@@ -1,0 +1,30 @@
+{
+ "album_name": "Time Machine",
+ "artist_name": "Eddy J",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1182867/mp32/",
+ "duration": 306,
+ "id": "1182867",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Smooth Transmission - Rnb Electronic",
+ "releasedate": "2015-01-08"
+}

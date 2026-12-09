@@ -1,0 +1,33 @@
+{
+ "album_name": "Lone Guitar Player",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1162682/mp32/",
+ "duration": 174,
+ "id": "1162682",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "lounge"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Corridor Fight",
+ "releasedate": "2014-10-26"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "metempsychosis",
+ "artist_name": "Art of Music",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1166538/mp32/",
+ "duration": 412,
+ "id": "1166538",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer",
+    "theremin"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "waves and waterfalls",
+ "releasedate": "2014-11-12"
+}

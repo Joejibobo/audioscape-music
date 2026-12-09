@@ -1,0 +1,36 @@
+{
+ "album_name": "Nothing Is Wrong",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1172659/mp32/",
+ "duration": 261,
+ "id": "1172659",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral",
+    "mechanic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mechanismos Guru",
+ "releasedate": "2014-12-11"
+}

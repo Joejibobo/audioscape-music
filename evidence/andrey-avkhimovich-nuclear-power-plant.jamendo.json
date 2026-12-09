@@ -1,0 +1,36 @@
+{
+ "album_name": "Nothing Is Wrong",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1172661/mp32/",
+ "duration": 340,
+ "id": "1172661",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "neutral",
+    "power"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nuclear Power Plant",
+ "releasedate": "2014-12-11"
+}

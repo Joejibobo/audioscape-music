@@ -1,0 +1,34 @@
+{
+ "album_name": "Download Or Die",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1127042/mp32/",
+ "duration": 419,
+ "id": "1127042",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "strings",
+    "classicalguitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ouverture Facile OST (Grieg)",
+ "releasedate": "2014-05-20"
+}

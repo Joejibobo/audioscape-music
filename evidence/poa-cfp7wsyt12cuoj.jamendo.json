@@ -1,0 +1,36 @@
+{
+ "album_name": "14x14",
+ "artist_name": "POA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1154258/mp32/",
+ "duration": 347,
+ "id": "1154258",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "dance",
+    "electronic"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "commercial",
+    "harmony"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "cFP7WSYT12cUOJ",
+ "releasedate": "2014-09-14"
+}
