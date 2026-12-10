@@ -1,0 +1,27 @@
+{
+ "album_name": "Breather",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1156621/mp32/",
+ "duration": 156,
+ "id": "1156621",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lounge",
+ "releasedate": "2014-09-25"
+}

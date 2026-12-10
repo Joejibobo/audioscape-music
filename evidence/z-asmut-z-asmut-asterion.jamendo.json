@@ -1,0 +1,35 @@
+{
+ "album_name": "Sound images III",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1192222/mp32/",
+ "duration": 130,
+ "id": "1192222",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "ambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "darkdub"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut- Asterion",
+ "releasedate": "2015-01-31"
+}

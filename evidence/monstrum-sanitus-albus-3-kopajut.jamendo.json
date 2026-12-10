@@ -1,0 +1,33 @@
+{
+ "album_name": "Ny vot zhgut",
+ "artist_name": "monstrum sanitus albus",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/106901/mp32/",
+ "duration": 115,
+ "id": "106901",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "lofi",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "crap"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "3 - Kopajut",
+ "releasedate": "2007-11-16"
+}

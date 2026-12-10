@@ -1,0 +1,36 @@
+{
+ "album_name": "The Third Album (remastered)",
+ "artist_name": "Thomas Attwood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1141685/mp32/",
+ "duration": 68,
+ "id": "1141685",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "electricpiano",
+    "drums"
+   ],
+   "vartags": [
+    "lounge",
+    "soft",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jazzy plus",
+ "releasedate": "2014-08-01"
+}

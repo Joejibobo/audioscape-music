@@ -1,0 +1,38 @@
+{
+ "album_name": "etSitara",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/118259/mp32/",
+ "duration": 246,
+ "id": "118259",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "sitar"
+   ],
+   "vartags": [
+    "neutral",
+    "raga"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "kRaga2",
+ "releasedate": "2007-12-18"
+}

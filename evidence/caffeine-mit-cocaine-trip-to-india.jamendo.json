@@ -1,0 +1,35 @@
+{
+ "album_name": "Metamorphosis",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1188206/mp32/",
+ "duration": 229,
+ "id": "1188206",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "psytrance",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "sad",
+    "psychedelicfolk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Trip To India",
+ "releasedate": "2015-01-22"
+}
