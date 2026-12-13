@@ -1,0 +1,33 @@
+{
+ "album_name": "Ethereal Elixirz 2015 { Ankh Angel Acoustic }",
+ "artist_name": "Ankh Angel 1",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1195590/mp32/",
+ "duration": 101,
+ "id": "1195590",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "country"
+   ],
+   "instruments": [],
+   "vartags": [
+    "palsintro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cowboyd Up",
+ "releasedate": "2015-02-13"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Starlight Music Box",
+ "artist_name": "Ichi-Tenkei",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1188655/mp32/",
+ "duration": 193,
+ "id": "1188655",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "jungle"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "adventure",
+    "happy",
+    "liquid"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Starlight Music Box",
+ "releasedate": "2015-01-22"
+}

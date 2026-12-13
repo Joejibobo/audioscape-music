@@ -1,0 +1,39 @@
+{
+ "album_name": "2",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1131953/mp32/",
+ "duration": 106,
+ "id": "1131953",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge",
+    "indie"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "alernative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "until the frost",
+ "releasedate": "2014-06-14"
+}

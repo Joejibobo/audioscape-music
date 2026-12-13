@@ -1,0 +1,35 @@
+{
+ "album_name": "The Ghost Town Memorial Blues Marching Band Anthology, Vol.1",
+ "artist_name": "#2 Orchestra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1179542/mp32/",
+ "duration": 235,
+ "id": "1179542",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "jazz",
+    "electronic",
+    "idm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "folkmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A requiem for Esbjorn Svensson",
+ "releasedate": "2014-12-29"
+}
