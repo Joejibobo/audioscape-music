@@ -1,0 +1,35 @@
+{
+ "album_name": "Mind Movies and Other Sounds - Vol 1",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1123066/mp32/",
+ "duration": 221,
+ "id": "1123066",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "filmscore"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "commercial",
+    "creativecommons"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "thing 9",
+ "releasedate": "2014-04-30"
+}

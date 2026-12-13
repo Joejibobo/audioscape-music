@@ -1,0 +1,33 @@
+{
+ "album_name": "Getting More Stupider",
+ "artist_name": "Jupiter Skydive",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1088274/mp32/",
+ "duration": 175,
+ "id": "1088274",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "bigbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reverse Safari",
+ "releasedate": "2013-12-19"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Sound images",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1096558/mp32/",
+ "duration": 64,
+ "id": "1096558",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ambient",
+    "lofi",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethnique"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut - Indian drone",
+ "releasedate": "2014-01-19"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Maximiliano Antolini (Sigo Soñando) El Romantico Sureño",
+ "artist_name": "Maximiliano Antolini",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1192246/mp32/",
+ "duration": 75,
+ "id": "1192246",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues",
+    "country",
+    "classical"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "percusion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Presentacion Instrumental",
+ "releasedate": "2015-01-31"
+}

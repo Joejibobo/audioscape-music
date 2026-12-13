@@ -1,0 +1,35 @@
+{
+ "album_name": "NONETOS",
+ "artist_name": "COELHO DE MORAES",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1181126/mp32/",
+ "duration": 453,
+ "id": "1181126",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "indie",
+    "symphonic",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "puraconstruçãomusicalaartepelaarte"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1 TODO MUNDO E NINGU&Eacute;M",
+ "releasedate": "2015-01-02"
+}

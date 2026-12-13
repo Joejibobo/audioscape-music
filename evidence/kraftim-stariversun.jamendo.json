@@ -1,0 +1,40 @@
+{
+ "album_name": "etSitara",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/118257/mp32/",
+ "duration": 315,
+ "id": "118257",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "sitar",
+    "violin"
+   ],
+   "vartags": [
+    "meditative",
+    "neutral",
+    "raga"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "StaRiverSun",
+ "releasedate": "2007-12-18"
+}
