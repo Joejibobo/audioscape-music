@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "baseURL": null,
   "beds": [
     {
@@ -6825,34 +6825,6 @@
       }
     },
     {
-      "id": "fs170563-windy-marina-03",
-      "bed": "ship",
-      "title": "Wooden ship at sea 8",
-      "duration": 240.0,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "maritime",
-        "fantasy",
-        "medieval"
-      ],
-      "variant": "ship",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs170563-windy-marina-03.m4a",
-        "sha256": "70c129fc70d86035ebff2b684e595f5746e7e819c7ca57955ec16465ce7afe52",
-        "bytes": 5803368
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/klankbeeld/sounds/170563/",
-        "author": "klankbeeld",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs170563-windy-marina-03.html",
-        "retrieved": "2026-11-27T04:33:20Z",
-        "attribution": "windy marina 03.wav by klankbeeld, freesound.org/s/170563, CC BY 4.0"
-      }
-    },
-    {
       "id": "fs463373-storm-wind-whistling-through",
       "bed": "ship",
       "title": "Wooden ship at sea 9",
@@ -6905,34 +6877,6 @@
         "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs721114-rainy-and-windy-boat-ambianc.html",
         "retrieved": "2026-11-27T08:09:22Z",
         "attribution": "Rainy and windy boat ambiance by Levent666, freesound.org/s/721114, CC BY 4.0"
-      }
-    },
-    {
-      "id": "fs170545-windy-marina-01",
-      "bed": "ship",
-      "title": "Wooden ship at sea 11",
-      "duration": 122.9,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "maritime",
-        "fantasy",
-        "medieval"
-      ],
-      "variant": "ship",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v2/fs170545-windy-marina-01.m4a",
-        "sha256": "6dd03864aee9a3848f1c12da5f6aa65ded6113814612293eed5233f898c3cf97",
-        "bytes": 1989873
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/klankbeeld/sounds/170545/",
-        "author": "klankbeeld",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs170545-windy-marina-01.html",
-        "retrieved": "2026-11-27T04:33:20Z",
-        "attribution": "windy marina 01.wav by klankbeeld, freesound.org/s/170545, CC BY 4.0"
       }
     },
     {
@@ -10077,34 +10021,6 @@
         "author": "craigsmith",
         "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs438849-g54-30-waves-heard-from-ship.html",
         "retrieved": "2026-11-27T09:46:09Z"
-      }
-    },
-    {
-      "id": "fs750454-marina-peaceful-ambiance-lag",
-      "bed": "ship",
-      "title": "Wooden ship at sea 15",
-      "duration": 240.0,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "maritime",
-        "fantasy",
-        "medieval"
-      ],
-      "variant": "ship",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs750454-marina-peaceful-ambiance-lag.m4a",
-        "sha256": "78a0e0af5ed975ee6c9006c3123916373d2fb2e71b210ccb09c3a5301f94b983",
-        "bytes": 5803346
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/klankbeeld/sounds/750454/",
-        "author": "klankbeeld",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs750454-marina-peaceful-ambiance-lag.html",
-        "retrieved": "2026-11-27T09:46:09Z",
-        "attribution": "marina peaceful ambiance Lage Zwaluwe NL 1222 PM 240807_0891 by klankbeeld, freesound.org/s/750454, CC BY 4.0"
       }
     },
     {
@@ -15933,34 +15849,6 @@
       }
     },
     {
-      "id": "fs815029-building-market-stalls-in-ci",
-      "bed": "crowd",
-      "title": "Market crowd 20",
-      "duration": 232.5,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "medieval",
-        "ancient",
-        "urban"
-      ],
-      "variant": "market",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs815029-building-market-stalls-in-ci.m4a",
-        "sha256": "674c8d063ecb42a4b9a679e057a399dcb5a39f34862aee0e5399ce2266351fb5",
-        "bytes": 5622033
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/klankbeeld/sounds/815029/",
-        "author": "klankbeeld",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs815029-building-market-stalls-in-ci.html",
-        "retrieved": "2026-11-27T14:45:43Z",
-        "attribution": "building market stalls in city marina 1012 am  s-Hertogenbosch Netherlands150920_0781 by klankbeeld, freesound.org/s/815029, CC BY 4.0"
-      }
-    },
-    {
       "id": "fs441572-ls-33989-por-indoormarket",
       "bed": "crowd",
       "title": "Market crowd 24",
@@ -16969,33 +16857,6 @@
         "author": "felix.blume",
         "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs868965-distant-river-frogs-and-inse.html",
         "retrieved": "2026-11-27T14:45:43Z"
-      }
-    },
-    {
-      "id": "fs659692-sunrise-rain",
-      "bed": "forest",
-      "title": "Jungle 22",
-      "duration": 240.0,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "tropical",
-        "wilderness"
-      ],
-      "variant": "jungle",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs659692-sunrise-rain.m4a",
-        "sha256": "b0ddf18820ec551cd1de8a74e5ae2cbb0f81c4ab18fb4ca6e082d71c6717a680",
-        "bytes": 5803354
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/WilliamDauricio/sounds/659692/",
-        "author": "WilliamDauricio",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs659692-sunrise-rain.html",
-        "retrieved": "2026-11-27T14:45:43Z",
-        "attribution": "sunrise-rain.WAV by WilliamDauricio, freesound.org/s/659692, CC BY 4.0"
       }
     },
     {
@@ -19171,34 +19032,6 @@
       }
     },
     {
-      "id": "fs813291-spring-morning-village-bokho",
-      "bed": "town",
-      "title": "Old town street 7",
-      "duration": 240.0,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "medieval",
-        "fantasy",
-        "rural"
-      ],
-      "variant": "town",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs813291-spring-morning-village-bokho.m4a",
-        "sha256": "c30d13c15a9a60ff9ff4d4eb0b340b512ac3bb391768f4f64fc58dffccf59a5a",
-        "bytes": 5803315
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/klankbeeld/sounds/813291/",
-        "author": "klankbeeld",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs813291-spring-morning-village-bokho.html",
-        "retrieved": "2026-11-27T20:09:30Z",
-        "attribution": "spring morning village Bokhoven Netherlands 0947 am 150405_0586 by klankbeeld, freesound.org/s/813291, CC BY 4.0"
-      }
-    },
-    {
       "id": "fs755122-early-hamlet-bokhoven-nl-093",
       "bed": "town",
       "title": "Old town street 10",
@@ -19252,33 +19085,6 @@
         "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs577080-village-wind-march-1-34pm-21.html",
         "retrieved": "2026-11-27T20:09:30Z",
         "attribution": "Village wind March 1.34PM 210314_0270.wav by klankbeeld, freesound.org/s/577080, CC BY 4.0"
-      }
-    },
-    {
-      "id": "fs331442-village-ambience-rooster-and",
-      "bed": "town",
-      "title": "Old town street 14",
-      "duration": 190.5,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "medieval",
-        "fantasy",
-        "rural"
-      ],
-      "variant": "town",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs331442-village-ambience-rooster-and.m4a",
-        "sha256": "912635d7e3ea3f3ff7e74400a94dba9e4274635e8363db194fa6479dd9530848",
-        "bytes": 4607232
-      },
-      "licence": {
-        "licence": "CC0-1.0",
-        "source": "https://freesound.org/people/The_Sound_Side/sounds/331442/",
-        "author": "The_Sound_Side",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs331442-village-ambience-rooster-and.html",
-        "retrieved": "2026-11-27T20:09:30Z"
       }
     },
     {
@@ -19362,34 +19168,6 @@
         "author": "kyles",
         "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs450230-village-winter-ambience-nigh.html",
         "retrieved": "2026-11-27T20:09:30Z"
-      }
-    },
-    {
-      "id": "fs151151-ext-distance-village-light-w",
-      "bed": "town",
-      "title": "Old town street 32",
-      "duration": 111.5,
-      "gainDB": 0,
-      "era": "timeless",
-      "intensity": "medium",
-      "world": [
-        "medieval",
-        "fantasy",
-        "rural"
-      ],
-      "variant": "town",
-      "remote": {
-        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v3/fs151151-ext-distance-village-light-w.m4a",
-        "sha256": "47f201e72412e994641e6211de621b6e22a3d6dffeecd15c5c2b06892277a1c0",
-        "bytes": 2697213
-      },
-      "licence": {
-        "licence": "CC-BY-4.0",
-        "source": "https://freesound.org/people/YevgVerh/sounds/151151/",
-        "author": "YevgVerh",
-        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs151151-ext-distance-village-light-w.html",
-        "retrieved": "2026-11-27T20:09:30Z",
-        "attribution": "Ext, distance village, light wind in tree-01.wav by YevgVerh, freesound.org/s/151151, CC BY 4.0"
       }
     },
     {
@@ -20174,6 +19952,33 @@
         "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs462719-20180523-kyoto-market-02.html",
         "retrieved": "2026-11-27T20:09:30Z",
         "attribution": "20180523 - Kyoto market 02.wav by LG, freesound.org/s/462719, CC BY 4.0"
+      }
+    },
+    {
+      "id": "fs481942-r19-42-sword-fight-long",
+      "bed": "battle",
+      "title": "Swords clashing 3",
+      "duration": 65.0,
+      "gainDB": 0,
+      "era": "timeless",
+      "intensity": "medium",
+      "world": [
+        "medieval",
+        "fantasy",
+        "military"
+      ],
+      "variant": "swords",
+      "remote": {
+        "url": "https://github.com/Joejibobo/audioscape-music/releases/download/ambience-v2/fs481942-r19-42-sword-fight-long.m4a",
+        "sha256": "4a02dcc8315e70ef3ff3d037cf2ad46493d18e137d14cba90c7e27967bcfa977",
+        "bytes": 1053046
+      },
+      "licence": {
+        "licence": "CC0-1.0",
+        "source": "https://freesound.org/people/craigsmith/sounds/481942/",
+        "author": "craigsmith",
+        "evidenceURL": "https://github.com/Joejibobo/audioscape-music/blob/main/evidence/amb-fs481942-r19-42-sword-fight-long.html",
+        "retrieved": "2026-11-27T12:14:34Z"
       }
     }
   ]
