@@ -1,0 +1,38 @@
+{
+ "album_name": "Ukulele Duels",
+ "artist_name": "Kara Square",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1163228/mp32/",
+ "duration": 188,
+ "id": "1163228",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "folk",
+    "filmscore"
+   ],
+   "instruments": [
+    "ukulele"
+   ],
+   "vartags": [
+    "love",
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Super Power Pop Rock",
+ "releasedate": "2014-10-28"
+}

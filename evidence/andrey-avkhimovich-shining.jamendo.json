@@ -1,0 +1,35 @@
+{
+ "album_name": "Not Anymore",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199567/mp32/",
+ "duration": 192,
+ "id": "1199567",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "guzheng"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shining",
+ "releasedate": "2015-02-21"
+}

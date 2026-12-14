@@ -1,0 +1,34 @@
+{
+ "album_name": "Exp",
+ "artist_name": "Flex Blur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1036135/mp32/",
+ "duration": 436,
+ "id": "1036135",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "piano",
+    "guitar"
+   ],
+   "vartags": [
+    "ghosts"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "exp4",
+ "releasedate": "2013-05-26"
+}

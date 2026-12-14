@@ -1,0 +1,39 @@
+{
+ "album_name": "On the Home-Front",
+ "artist_name": "Rie Daisies",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1178822/mp32/",
+ "duration": 111,
+ "id": "1178822",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [
+    "wind",
+    "piccolo"
+   ],
+   "vartags": [
+    "neutral",
+    "classicalcrossover"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cleaning Song",
+ "releasedate": "2014-12-27"
+}
