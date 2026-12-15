@@ -1,0 +1,36 @@
+{
+ "album_name": "Nebula",
+ "artist_name": "Neocrey",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1115220/mp32/",
+ "duration": 170,
+ "id": "1115220",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "classicalguitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "tower"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Belltower",
+ "releasedate": "2014-03-30"
+}

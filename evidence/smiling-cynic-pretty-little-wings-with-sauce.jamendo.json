@@ -1,0 +1,36 @@
+{
+ "album_name": "Product",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1189674/mp32/",
+ "duration": 276,
+ "id": "1189674",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "indie"
+   ],
+   "instruments": [
+    "bass",
+    "strings"
+   ],
+   "vartags": [
+    "creativecommons"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "pretty little wings with sauce",
+ "releasedate": "2015-01-25"
+}

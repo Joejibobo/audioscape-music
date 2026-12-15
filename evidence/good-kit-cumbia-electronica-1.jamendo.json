@@ -1,0 +1,26 @@
+{
+ "album_name": "Prana",
+ "artist_name": "Good kit",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1064143/mp32/",
+ "duration": 90,
+ "id": "1064143",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "cumbia electronica[1]",
+ "releasedate": "2013-09-18"
+}

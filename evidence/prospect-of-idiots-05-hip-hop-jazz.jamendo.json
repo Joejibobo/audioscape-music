@@ -1,0 +1,36 @@
+{
+ "album_name": "Space Funk",
+ "artist_name": "Prospect Of Idiots",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199610/mp32/",
+ "duration": 212,
+ "id": "1199610",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "rock",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "prospect"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05. Hip-Hop Jazz",
+ "releasedate": "2015-02-21"
+}
