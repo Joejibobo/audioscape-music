@@ -1,0 +1,37 @@
+{
+ "album_name": "walk alone",
+ "artist_name": "burning spoon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1208514/mp32/",
+ "duration": 140,
+ "id": "1208514",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "swing",
+    "country"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "go home bro_",
+ "releasedate": "2015-03-16"
+}

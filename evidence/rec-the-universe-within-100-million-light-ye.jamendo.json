@@ -1,0 +1,36 @@
+{
+ "album_name": "[EP] Journey Through The Universe",
+ "artist_name": "REC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1207850/mp32/",
+ "duration": 288,
+ "id": "1207850",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "triphop",
+    "downtempo"
+   ],
+   "instruments": [
+    "piano",
+    "accordion"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Universe Within 100 Million Light Years (Accordion Version)",
+ "releasedate": "2015-03-13"
+}

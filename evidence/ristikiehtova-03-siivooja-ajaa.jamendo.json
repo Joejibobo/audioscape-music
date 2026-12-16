@@ -1,0 +1,32 @@
+{
+ "album_name": "Sairaalarantengat 1",
+ "artist_name": "Ristikiehtova",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/119518/mp32/",
+ "duration": 403,
+ "id": "119518",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "horror"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 Siivooja ajaa",
+ "releasedate": "2007-12-24"
+}

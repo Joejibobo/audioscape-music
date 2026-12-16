@@ -1,0 +1,35 @@
+{
+ "album_name": "STARTER",
+ "artist_name": "REC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199528/mp32/",
+ "duration": 293,
+ "id": "1199528",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "downtempo",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "sample"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Yet To Come (Chill Mix) - BONUS TRACK",
+ "releasedate": "2015-02-21"
+}
