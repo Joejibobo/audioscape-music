@@ -1,0 +1,39 @@
+{
+ "album_name": "1er TEST",
+ "artist_name": "SkySonik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1178202/mp32/",
+ "duration": 114,
+ "id": "1178202",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "strings",
+    "drums"
+   ],
+   "vartags": [
+    "epic",
+    "neutral",
+    "battery"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Interlude",
+ "releasedate": "2014-12-23"
+}

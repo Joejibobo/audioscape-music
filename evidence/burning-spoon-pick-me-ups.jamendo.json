@@ -1,0 +1,38 @@
+{
+ "album_name": "walk alone",
+ "artist_name": "burning spoon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1209011/mp32/",
+ "duration": 211,
+ "id": "1209011",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues",
+    "bossanova"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "klavir"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pick-me-ups",
+ "releasedate": "2015-03-16"
+}

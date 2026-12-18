@@ -1,0 +1,30 @@
+{
+ "album_name": "ELECTROPHANTASMAGORIA",
+ "artist_name": "Eddy J",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1208886/mp32/",
+ "duration": 236,
+ "id": "1208886",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sand Stars Moon Sun - Rnb Pop Instrumental",
+ "releasedate": "2015-03-16"
+}
