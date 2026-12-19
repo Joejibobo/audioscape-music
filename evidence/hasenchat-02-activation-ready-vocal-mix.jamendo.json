@@ -1,0 +1,37 @@
+{
+ "album_name": "Ibiza Club EDM",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1223015/mp32/",
+ "duration": 426,
+ "id": "1223015",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "deephouse",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "housetech"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02 Activation Ready ( Vocal Mix )",
+ "releasedate": "2015-04-23"
+}

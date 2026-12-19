@@ -1,0 +1,38 @@
+{
+ "album_name": "Airplane Mode (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1057412/mp32/",
+ "duration": 216,
+ "id": "1057412",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Airplane Mode (Instrumental Version)",
+ "releasedate": "2013-08-20"
+}

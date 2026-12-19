@@ -1,0 +1,39 @@
+{
+ "album_name": "Passion Distracted",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1223290/mp32/",
+ "duration": 270,
+ "id": "1223290",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "happy",
+    "synthetikka"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "keep on dance",
+ "releasedate": "2015-05-11"
+}

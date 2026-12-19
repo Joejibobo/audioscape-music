@@ -1,0 +1,37 @@
+{
+ "album_name": "DEMO",
+ "artist_name": "Hellthrow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1180910/mp32/",
+ "duration": 258,
+ "id": "1180910",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "hellthrow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HELLTHROW - INTRO (Империя боли)",
+ "releasedate": "2015-01-01"
+}

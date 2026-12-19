@@ -1,0 +1,27 @@
+{
+ "album_name": "Follow the Road (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1035127/mp32/",
+ "duration": 309,
+ "id": "1035127",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Follow the Road (Instrumental Version)",
+ "releasedate": "2013-05-21"
+}

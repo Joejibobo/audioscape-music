@@ -1,0 +1,27 @@
+{
+ "album_name": "Where is Here",
+ "artist_name": "KueBass",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1066743/mp32/",
+ "duration": 253,
+ "id": "1066743",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Saint Valentine´s Day",
+ "releasedate": "2013-09-30"
+}

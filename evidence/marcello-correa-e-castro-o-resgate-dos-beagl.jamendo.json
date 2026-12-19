@@ -1,0 +1,35 @@
+{
+ "album_name": "NUMA VIAGEM  (Double Album)",
+ "artist_name": "marcello correa e castro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1248033/mp32/",
+ "duration": 184,
+ "id": "1248033",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "world",
+    "rock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "O RESGATE DOS BEAGLES (Studio Take - drum recording) (Take de gravação - gravação da bateria)",
+ "releasedate": "2015-07-06"
+}

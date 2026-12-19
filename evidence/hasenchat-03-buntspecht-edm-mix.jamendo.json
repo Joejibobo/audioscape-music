@@ -1,0 +1,34 @@
+{
+ "album_name": "Techno Trax - Episode 4",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1215437/mp32/",
+ "duration": 365,
+ "id": "1215437",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 Buntspecht ( EDM Mix )",
+ "releasedate": "2015-03-31"
+}

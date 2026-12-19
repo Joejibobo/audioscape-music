@@ -1,0 +1,34 @@
+{
+ "album_name": "First Generation EP",
+ "artist_name": "NeroN",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1193970/mp32/",
+ "duration": 139,
+ "id": "1193970",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dub",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "brostep"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "WHISTLE",
+ "releasedate": "2015-02-06"
+}

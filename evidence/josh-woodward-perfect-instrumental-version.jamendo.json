@@ -1,0 +1,27 @@
+{
+ "album_name": "Perfect (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1143113/mp32/",
+ "duration": 171,
+ "id": "1143113",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Perfect (Instrumental Version)",
+ "releasedate": "2014-08-05"
+}

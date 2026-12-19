@@ -1,0 +1,27 @@
+{
+ "album_name": "This Is Psytrance - EP",
+ "artist_name": "Jordan Margera",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1039752/mp32/",
+ "duration": 359,
+ "id": "1039752",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Prodigy - Charly (Jordan Margera Remix)",
+ "releasedate": "2013-06-10"
+}

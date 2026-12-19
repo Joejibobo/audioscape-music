@@ -1,0 +1,36 @@
+{
+ "album_name": "Album of Min",
+ "artist_name": "AdilSamples",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1251450/mp32/",
+ "duration": 94,
+ "id": "1251450",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "fun",
+    "neutral",
+    "beginner"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "AdilSamples - Min1",
+ "releasedate": "2015-07-15"
+}

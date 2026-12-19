@@ -1,0 +1,33 @@
+{
+ "album_name": "Empty",
+ "artist_name": "Flex Blur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1036146/mp32/",
+ "duration": 76,
+ "id": "1036146",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "garage"
+   ],
+   "instruments": [],
+   "vartags": [
+    "bubble"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "housey",
+ "releasedate": "2013-05-26"
+}

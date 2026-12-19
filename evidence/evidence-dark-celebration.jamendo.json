@@ -1,0 +1,30 @@
+{
+ "album_name": "HEPHAESTUS \"Masters Of Death\"",
+ "artist_name": "EVIDENCE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065696/mp32/",
+ "duration": 81,
+ "id": "1065696",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "deathmetal"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Celebration",
+ "releasedate": "2013-09-25"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Nothing, just...OM",
+ "artist_name": "FiiJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1018124/mp32/",
+ "duration": 306,
+ "id": "1018124",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Astronaut",
+ "releasedate": "2013-03-22"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Nenifar'",
+ "artist_name": "Gijom' Armide",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1250431/mp32/",
+ "duration": 381,
+ "id": "1250431",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "eo",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "chansonfrancaise",
+    "singersongwriter"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral",
+    "esperanto"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Katen' kaj venen'",
+ "releasedate": "2015-07-12"
+}

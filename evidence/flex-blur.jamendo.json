@@ -1,0 +1,34 @@
+{
+ "album_name": "wait (EP)",
+ "artist_name": "Flex Blur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1189404/mp32/",
+ "duration": 240,
+ "id": "1189404",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "wait"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "六か月",
+ "releasedate": "2015-01-24"
+}

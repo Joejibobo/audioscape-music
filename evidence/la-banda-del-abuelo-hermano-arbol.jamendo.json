@@ -1,0 +1,27 @@
+{
+ "album_name": "La sed del fuego (CD)",
+ "artist_name": "La Banda del Abuelo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1062760/mp32/",
+ "duration": 331,
+ "id": "1062760",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HERMANO ARBOL",
+ "releasedate": "2013-09-12"
+}

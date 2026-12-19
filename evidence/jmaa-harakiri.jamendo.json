@@ -1,0 +1,34 @@
+{
+ "album_name": "SEPPUKU MASTER",
+ "artist_name": "JMAA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1220836/mp32/",
+ "duration": 390,
+ "id": "1220836",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "glitchy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HARAKIRI",
+ "releasedate": "2015-04-15"
+}

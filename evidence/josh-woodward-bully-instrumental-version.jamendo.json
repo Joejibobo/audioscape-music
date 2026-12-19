@@ -1,0 +1,36 @@
+{
+ "album_name": "Bully (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1081716/mp32/",
+ "duration": 247,
+ "id": "1081716",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "indie"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electroamplified"
+   ],
+   "vartags": [
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bully (Instrumental Version)",
+ "releasedate": "2013-11-21"
+}

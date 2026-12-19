@@ -1,0 +1,31 @@
+{
+ "album_name": "Prompt",
+ "artist_name": "Flembaz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1044157/mp32/",
+ "duration": 443,
+ "id": "1044157",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flembaz - Right on Time",
+ "releasedate": "2013-06-26"
+}

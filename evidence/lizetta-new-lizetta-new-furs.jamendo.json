@@ -1,0 +1,37 @@
+{
+ "album_name": "LIZETTA NEW - HOOK",
+ "artist_name": "LIZETTA NEW",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1212986/mp32/",
+ "duration": 223,
+ "id": "1212986",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electropop",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "lizettanew"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LIZETTA NEW - FURS",
+ "releasedate": "2015-03-27"
+}

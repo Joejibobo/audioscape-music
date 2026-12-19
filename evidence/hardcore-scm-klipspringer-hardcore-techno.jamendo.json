@@ -1,0 +1,34 @@
+{
+ "album_name": "Hardcore Scm - 2014",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196252/mp32/",
+ "duration": 266,
+ "id": "1196252",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "hardcore",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "gabber"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Klipspringer [hardcore techno]",
+ "releasedate": "2015-02-13"
+}

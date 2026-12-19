@@ -1,0 +1,27 @@
+{
+ "album_name": "Nothing, just...OM",
+ "artist_name": "FiiJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1018128/mp32/",
+ "duration": 447,
+ "id": "1018128",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Traveller (Racer)",
+ "releasedate": "2013-03-22"
+}

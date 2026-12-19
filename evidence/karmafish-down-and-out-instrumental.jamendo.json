@@ -1,0 +1,32 @@
+{
+ "album_name": "Instrumentals: Points of View",
+ "artist_name": "Karmafish",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1078630/mp32/",
+ "duration": 382,
+ "id": "1078630",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Down And Out (instrumental)",
+ "releasedate": "2013-11-09"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Passion Distracted",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1223294/mp32/",
+ "duration": 222,
+ "id": "1223294",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "happy",
+    "synthmetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Can get enough",
+ "releasedate": "2015-05-11"
+}

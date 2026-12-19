@@ -1,0 +1,35 @@
+{
+ "album_name": "Heat Of Time",
+ "artist_name": "Iltarusko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1247097/mp32/",
+ "duration": 390,
+ "id": "1247097",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "bluesrock",
+    "psychedelicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "funkrockblues"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "It Got Stuck In My Head",
+ "releasedate": "2015-07-02"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Instrumentals: Points of View",
+ "artist_name": "Karmafish",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1078635/mp32/",
+ "duration": 440,
+ "id": "1078635",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Neversaid (instrumental)",
+ "releasedate": "2013-11-09"
+}

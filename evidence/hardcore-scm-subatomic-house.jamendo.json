@@ -1,0 +1,35 @@
+{
+ "album_name": "Hardcore Scm - 2014",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196272/mp32/",
+ "duration": 377,
+ "id": "1196272",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "throbbing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Subatomic [house]",
+ "releasedate": "2015-02-13"
+}

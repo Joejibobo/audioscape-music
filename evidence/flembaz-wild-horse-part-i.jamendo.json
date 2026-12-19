@@ -1,0 +1,36 @@
+{
+ "album_name": "Wild Horse",
+ "artist_name": "Flembaz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1094028/mp32/",
+ "duration": 357,
+ "id": "1094028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "techno",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electroamplified"
+   ],
+   "vartags": [
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wild Horse (Part I)",
+ "releasedate": "2014-01-08"
+}

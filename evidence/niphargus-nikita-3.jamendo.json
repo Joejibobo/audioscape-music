@@ -1,0 +1,27 @@
+{
+ "album_name": "NIKITA",
+ "artist_name": "Niphargus",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1040941/mp32/",
+ "duration": 323,
+ "id": "1040941",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nikita 3",
+ "releasedate": "2013-06-14"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Hardcore Scm - 2014",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196265/mp32/",
+ "duration": 400,
+ "id": "1196265",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "percussive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Serenity [trance]",
+ "releasedate": "2015-02-13"
+}

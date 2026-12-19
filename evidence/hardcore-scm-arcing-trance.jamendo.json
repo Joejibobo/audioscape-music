@@ -1,0 +1,35 @@
+{
+ "album_name": "Hardcore Scm - 2014",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196224/mp32/",
+ "duration": 449,
+ "id": "1196224",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "throbbing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Arcing [trance]",
+ "releasedate": "2015-02-13"
+}

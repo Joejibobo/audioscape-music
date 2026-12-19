@@ -1,0 +1,35 @@
+{
+ "album_name": "Hardcore Scm - 2014",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196274/mp32/",
+ "duration": 330,
+ "id": "1196274",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "tribaly"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Trail [house]",
+ "releasedate": "2015-02-13"
+}

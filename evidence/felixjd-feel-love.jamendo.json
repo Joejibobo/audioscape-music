@@ -1,0 +1,39 @@
+{
+ "album_name": "Passion Distracted",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1227697/mp32/",
+ "duration": 330,
+ "id": "1227697",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "synthmetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "feel love",
+ "releasedate": "2015-05-11"
+}

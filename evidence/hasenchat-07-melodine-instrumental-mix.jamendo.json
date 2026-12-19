@@ -1,0 +1,35 @@
+{
+ "album_name": "Techno Trax - Episode 6",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1246324/mp32/",
+ "duration": 387,
+ "id": "1246324",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "deephouse",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "melodion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "07 Melodine ( Instrumental Mix )",
+ "releasedate": "2015-06-30"
+}

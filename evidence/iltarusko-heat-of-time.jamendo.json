@@ -1,0 +1,35 @@
+{
+ "album_name": "Heat Of Time",
+ "artist_name": "Iltarusko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1247098/mp32/",
+ "duration": 242,
+ "id": "1247098",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "psychedelicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "sad",
+    "poprockpop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heat Of Time",
+ "releasedate": "2015-07-02"
+}

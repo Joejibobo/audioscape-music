@@ -1,0 +1,27 @@
+{
+ "album_name": "This Is Psytrance - EP",
+ "artist_name": "Jordan Margera",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1039746/mp32/",
+ "duration": 414,
+ "id": "1039746",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Zack Adriatti &amp; Jordan Margera - Requiem (Original Mix)",
+ "releasedate": "2013-06-10"
+}

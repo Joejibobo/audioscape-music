@@ -1,0 +1,36 @@
+{
+ "album_name": "Acid Saw (2006)",
+ "artist_name": "nezvil",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199664/mp32/",
+ "duration": 368,
+ "id": "1199664",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nezvil - 05. Lost in a LFO",
+ "releasedate": "2015-02-21"
+}

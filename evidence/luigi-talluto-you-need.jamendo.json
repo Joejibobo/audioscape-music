@@ -1,0 +1,34 @@
+{
+ "album_name": "My Music",
+ "artist_name": "Luigi Talluto",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1071079/mp32/",
+ "duration": 180,
+ "id": "1071079",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "You Need",
+ "releasedate": "2013-10-16"
+}

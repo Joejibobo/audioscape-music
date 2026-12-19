@@ -1,0 +1,29 @@
+{
+ "album_name": "My Music",
+ "artist_name": "Luigi Talluto",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1071076/mp32/",
+ "duration": 178,
+ "id": "1071076",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hardcore"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "L'amur Hard",
+ "releasedate": "2013-10-16"
+}

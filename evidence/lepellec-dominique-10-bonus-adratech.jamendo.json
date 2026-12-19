@@ -1,0 +1,35 @@
+{
+ "album_name": "Charlie",
+ "artist_name": "Lepellec dominique",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1193608/mp32/",
+ "duration": 112,
+ "id": "1193608",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "techo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "10-bonus adratech",
+ "releasedate": "2015-02-05"
+}

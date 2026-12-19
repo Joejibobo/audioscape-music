@@ -1,0 +1,33 @@
+{
+ "album_name": "What to tell the stones     RELOADED",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1245133/mp32/",
+ "duration": 336,
+ "id": "1245133",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "neutral",
+    "bluestar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "What to tell the stones     RELOADED",
+ "releasedate": "2015-06-27"
+}

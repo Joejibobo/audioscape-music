@@ -1,0 +1,36 @@
+{
+ "album_name": "First Bite of the Apple",
+ "artist_name": "Jake Evans Producer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1197201/mp32/",
+ "duration": 89,
+ "id": "1197201",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "darkambient",
+    "drumnbass"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "causticdaw"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Outbreak",
+ "releasedate": "2015-02-15"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Searching for a Note",
+ "artist_name": "Innocence Theory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210392/mp32/",
+ "duration": 129,
+ "id": "1210392",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "postrock"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "groovy",
+    "happy",
+    "harmonies"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Today is the Day",
+ "releasedate": "2015-03-23"
+}

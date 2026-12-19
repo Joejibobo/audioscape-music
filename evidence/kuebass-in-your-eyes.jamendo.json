@@ -1,0 +1,27 @@
+{
+ "album_name": "Where is Here",
+ "artist_name": "KueBass",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1066746/mp32/",
+ "duration": 261,
+ "id": "1066746",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In Your Eyes",
+ "releasedate": "2013-09-30"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Nothing, just...OM",
+ "artist_name": "FiiJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1018122/mp32/",
+ "duration": 289,
+ "id": "1018122",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mood4aLINKa",
+ "releasedate": "2013-03-22"
+}

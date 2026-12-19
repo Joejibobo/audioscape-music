@@ -1,0 +1,27 @@
+{
+ "album_name": "Infinite sadnesssssssss",
+ "artist_name": "floxyde",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1062964/mp32/",
+ "duration": 281,
+ "id": "1062964",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the earth say please",
+ "releasedate": "2013-09-13"
+}

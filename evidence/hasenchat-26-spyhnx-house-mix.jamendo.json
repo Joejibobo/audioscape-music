@@ -1,0 +1,34 @@
+{
+ "album_name": "Techno Trax - Episode 3",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1212705/mp32/",
+ "duration": 394,
+ "id": "1212705",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "singersongwriter",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "videogame",
+    "neutral",
+    "song"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "26 Spyhnx ( House Mix )",
+ "releasedate": "2015-03-26"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Weird (Begining)",
+ "artist_name": "LenCar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1203727/mp32/",
+ "duration": 302,
+ "id": "1203727",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "samples"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "CUbE",
+ "releasedate": "2015-02-28"
+}
