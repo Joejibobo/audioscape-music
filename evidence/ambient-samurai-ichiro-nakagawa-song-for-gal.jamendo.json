@@ -1,0 +1,36 @@
+{
+ "album_name": "Live At Shibuya Last Waltz Incident At A Street Corner ライブ　渋谷ラスト",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1095252/mp32/",
+ "duration": 98,
+ "id": "1095252",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "ichiro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Galaxy Observers　 　　銀河の見える所へ",
+ "releasedate": "2014-01-13"
+}

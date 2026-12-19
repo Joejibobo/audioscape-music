@@ -1,0 +1,36 @@
+{
+ "album_name": "Starlight Music Box",
+ "artist_name": "Ichi-Tenkei",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1188652/mp32/",
+ "duration": 139,
+ "id": "1188652",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "jungle"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "warrior"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lions Den",
+ "releasedate": "2015-01-22"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Job Sweet Job",
+ "artist_name": "Matvey",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/114268/mp32/",
+ "duration": 89,
+ "id": "114268",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "minimal",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "(transferring back)",
+ "releasedate": "2007-12-04"
+}

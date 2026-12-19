@@ -1,0 +1,37 @@
+{
+ "album_name": "8",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1143221/mp32/",
+ "duration": 104,
+ "id": "1143221",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "adventure",
+    "action"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "laset-option",
+ "releasedate": "2014-08-06"
+}

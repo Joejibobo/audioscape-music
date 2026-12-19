@@ -1,0 +1,34 @@
+{
+ "album_name": "Album of Music Called “NAKAGAWA” From Japan -- 2014/6/28 Recorde",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1134130/mp32/",
+ "duration": 66,
+ "id": "1134130",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "nakagawa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jingle For Office Building Elevators #2",
+ "releasedate": "2014-06-29"
+}

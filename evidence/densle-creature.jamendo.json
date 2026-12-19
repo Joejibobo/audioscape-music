@@ -1,0 +1,38 @@
+{
+ "album_name": "Elatheria",
+ "artist_name": "Densle",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1200113/mp32/",
+ "duration": 336,
+ "id": "1200113",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "adventure",
+    "action",
+    "sad",
+    "neutral",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Creature",
+ "releasedate": "2015-02-22"
+}

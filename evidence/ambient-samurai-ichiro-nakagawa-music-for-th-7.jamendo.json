@@ -1,0 +1,35 @@
+{
+ "album_name": "Kingdom Of Air :2015/3/7　part 2 at Urawa Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1208338/mp32/",
+ "duration": 441,
+ "id": "1208338",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "echo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For The Current  Of Air",
+ "releasedate": "2015-03-15"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Beautiful Arabian Breeze by DJ Quincy Ortiz",
+ "artist_name": "Dj Quincy Ortiz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1216011/mp32/",
+ "duration": 282,
+ "id": "1216011",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "indianmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ Quincy Ortiz - Lovely India Vibes",
+ "releasedate": "2015-04-01"
+}

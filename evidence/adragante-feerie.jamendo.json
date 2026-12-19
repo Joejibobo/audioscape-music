@@ -1,0 +1,33 @@
+{
+ "album_name": "un Barde",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1077047/mp32/",
+ "duration": 163,
+ "id": "1077047",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "chansonfrancaise",
+    "celtic"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "féerie",
+ "releasedate": "2013-11-04"
+}

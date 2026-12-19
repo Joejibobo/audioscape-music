@@ -1,0 +1,38 @@
+{
+ "album_name": "Metamorphosis",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1188203/mp32/",
+ "duration": 268,
+ "id": "1188203",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "sad",
+    "uplifting",
+    "wizard"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Metamorphosis (EDIT)",
+ "releasedate": "2015-01-22"
+}

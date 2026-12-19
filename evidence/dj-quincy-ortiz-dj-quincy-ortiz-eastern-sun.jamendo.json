@@ -1,0 +1,37 @@
+{
+ "album_name": "Beautiful Arabian Breeze by DJ Quincy Ortiz",
+ "artist_name": "Dj Quincy Ortiz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1215877/mp32/",
+ "duration": 240,
+ "id": "1215877",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "ar",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "disco",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "arabica"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ Quincy Ortiz- Eastern Sun",
+ "releasedate": "2015-04-01"
+}

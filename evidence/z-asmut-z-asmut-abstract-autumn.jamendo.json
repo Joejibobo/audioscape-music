@@ -1,0 +1,33 @@
+{
+ "album_name": "Sound images",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1096561/mp32/",
+ "duration": 206,
+ "id": "1096561",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ambient",
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "dubtechno"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut - abstract autumn",
+ "releasedate": "2014-01-19"
+}

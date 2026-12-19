@@ -1,0 +1,35 @@
+{
+ "album_name": "Sound images III",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1192224/mp32/",
+ "duration": 188,
+ "id": "1192224",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "lofi",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "noisy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut-鍾馗",
+ "releasedate": "2015-01-31"
+}

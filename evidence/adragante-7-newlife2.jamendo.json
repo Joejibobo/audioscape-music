@@ -1,0 +1,35 @@
+{
+ "album_name": "Space Heart",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1174884/mp32/",
+ "duration": 158,
+ "id": "1174884",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "7-NewLife2",
+ "releasedate": "2014-12-17"
+}

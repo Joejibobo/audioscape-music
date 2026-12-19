@@ -1,0 +1,27 @@
+{
+ "album_name": "voice of the dream",
+ "artist_name": "Lepellec dominique",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1040885/mp32/",
+ "duration": 272,
+ "id": "1040885",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "voice of dream reverb",
+ "releasedate": "2013-06-13"
+}

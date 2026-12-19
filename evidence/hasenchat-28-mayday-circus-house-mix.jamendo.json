@@ -1,0 +1,35 @@
+{
+ "album_name": "Techno Trax - Episode 5",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1218138/mp32/",
+ "duration": 443,
+ "id": "1218138",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "mayday"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "28 Mayday Circus ( House Mix )",
+ "releasedate": "2015-04-07"
+}

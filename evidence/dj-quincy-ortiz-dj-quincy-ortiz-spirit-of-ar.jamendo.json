@@ -1,0 +1,37 @@
+{
+ "album_name": "Beautiful Arabian Breeze by DJ Quincy Ortiz",
+ "artist_name": "Dj Quincy Ortiz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1215876/mp32/",
+ "duration": 412,
+ "id": "1215876",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "ar",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "chillout",
+    "middleeastern"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "middle"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ Quincy Ortiz - Spirit Of Arabia",
+ "releasedate": "2015-04-01"
+}

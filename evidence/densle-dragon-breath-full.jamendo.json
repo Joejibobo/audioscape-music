@@ -1,0 +1,36 @@
+{
+ "album_name": "Elatheria",
+ "artist_name": "Densle",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1200108/mp32/",
+ "duration": 284,
+ "id": "1200108",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "action",
+    "neutral",
+    "adventurous"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dragon Breath (Full)",
+ "releasedate": "2015-02-22"
+}

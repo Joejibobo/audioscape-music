@@ -1,0 +1,38 @@
+{
+ "album_name": "CYGNUS BO",
+ "artist_name": "ABLAZ X",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1216417/mp32/",
+ "duration": 219,
+ "id": "1216417",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch",
+    "deephouse"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "scifi",
+    "happy",
+    "highenergy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "k8N",
+ "releasedate": "2015-04-02"
+}

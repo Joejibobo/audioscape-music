@@ -1,0 +1,39 @@
+{
+ "album_name": "Elatheria",
+ "artist_name": "Densle",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1200112/mp32/",
+ "duration": 332,
+ "id": "1200112",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "nature",
+    "adventure",
+    "happy",
+    "upbeat",
+    "traveling"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Set Sail",
+ "releasedate": "2015-02-22"
+}

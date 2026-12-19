@@ -1,0 +1,27 @@
+{
+ "album_name": "Australia suite",
+ "artist_name": "Mario SALIS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1012280/mp32/",
+ "duration": 202,
+ "id": "1012280",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "australia dream",
+ "releasedate": "2013-03-01"
+}

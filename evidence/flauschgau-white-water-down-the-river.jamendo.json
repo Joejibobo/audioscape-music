@@ -1,0 +1,35 @@
+{
+ "album_name": "Flauschamination",
+ "artist_name": "FlauschGAU",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1177814/mp32/",
+ "duration": 171,
+ "id": "1177814",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "dreamy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "White Water down the River",
+ "releasedate": "2014-12-22"
+}

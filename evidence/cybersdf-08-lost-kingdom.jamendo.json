@@ -1,0 +1,35 @@
+{
+ "album_name": "Feel the Beats",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1219944/mp32/",
+ "duration": 270,
+ "id": "1219944",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "deephouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "womp"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "08- Lost Kingdom",
+ "releasedate": "2015-04-11"
+}

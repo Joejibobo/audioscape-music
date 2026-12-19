@@ -1,0 +1,33 @@
+{
+ "album_name": "R.O.H. (Room Of Heartbreak)",
+ "artist_name": "The Lxst",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1081319/mp32/",
+ "duration": 185,
+ "id": "1081319",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "rnb",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "the"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SxxxT [Prod. SuaVay Nova]",
+ "releasedate": "2013-11-19"
+}

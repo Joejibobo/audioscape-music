@@ -1,0 +1,35 @@
+{
+ "album_name": "Sound images III",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1192232/mp32/",
+ "duration": 107,
+ "id": "1192232",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "drugs"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut- strange pills",
+ "releasedate": "2015-01-31"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Live At Shibuya Last Waltz Incident At A Street Corner ライブ　渋谷ラスト",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1095248/mp32/",
+ "duration": 406,
+ "id": "1095248",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "ichiro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Atmosphere Of January　 　　一月の気配",
+ "releasedate": "2014-01-13"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "MUSIC FOR FREE USE",
+ "artist_name": "ANtarcticbreeze",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210825/mp32/",
+ "duration": 272,
+ "id": "1210825",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "adventure",
+    "sport",
+    "energetic",
+    "free"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "High Voltage - FREE MUSIC",
+ "releasedate": "2015-03-23"
+}

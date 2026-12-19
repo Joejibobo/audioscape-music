@@ -1,0 +1,38 @@
+{
+ "album_name": "Metamorphosis",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196209/mp32/",
+ "duration": 252,
+ "id": "1196209",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film",
+    "soundscape",
+    "meditative",
+    "neutral",
+    "ethnik"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Deep in the ancient forest",
+ "releasedate": "2015-03-06"
+}

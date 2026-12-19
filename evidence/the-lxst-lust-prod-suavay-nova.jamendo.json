@@ -1,0 +1,34 @@
+{
+ "album_name": "R.O.H. (Room Of Heartbreak)",
+ "artist_name": "The Lxst",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1081317/mp32/",
+ "duration": 253,
+ "id": "1081317",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "rnb",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "the"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lust [Prod. SuaVay Nova]",
+ "releasedate": "2013-11-19"
+}

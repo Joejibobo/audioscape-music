@@ -1,0 +1,39 @@
+{
+ "album_name": "CYGNUS BO",
+ "artist_name": "ABLAZ X",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1216419/mp32/",
+ "duration": 249,
+ "id": "1216419",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "scifi",
+    "happy",
+    "melancholic",
+    "technoelectro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "kNKT",
+ "releasedate": "2015-04-02"
+}
