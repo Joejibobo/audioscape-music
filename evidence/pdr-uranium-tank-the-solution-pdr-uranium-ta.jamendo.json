@@ -1,0 +1,38 @@
+{
+ "album_name": "Reactor EP",
+ "artist_name": "PDR Uranium Tank",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1243394/mp32/",
+ "duration": 333,
+ "id": "1243394",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "breakbeat"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "pixyg"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Solution (PDR Uranium Tank 2011)",
+ "releasedate": "2015-06-25"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Ways and Waves",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1188712/mp32/",
+ "duration": 301,
+ "id": "1188712",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "magnetic minds",
+ "releasedate": "2015-01-22"
+}

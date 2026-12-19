@@ -1,0 +1,33 @@
+{
+ "album_name": "Jam Session Cuts",
+ "artist_name": "Clair Voyance",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1253338/mp32/",
+ "duration": 176,
+ "id": "1253338",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "heavymetal",
+    "thrashmetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dualstereo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "06  Under The Influence",
+ "releasedate": "2015-07-22"
+}

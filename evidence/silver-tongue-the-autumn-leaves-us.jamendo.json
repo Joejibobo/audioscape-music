@@ -1,0 +1,40 @@
+{
+ "album_name": "Painting You",
+ "artist_name": "Silver Tongue",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1240293/mp32/",
+ "duration": 187,
+ "id": "1240293",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "vocals"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Autumn Leaves Us",
+ "releasedate": "2015-06-14"
+}

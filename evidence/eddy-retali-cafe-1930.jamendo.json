@@ -1,0 +1,38 @@
+{
+ "album_name": "Standards",
+ "artist_name": "Eddy Retali",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1251806/mp32/",
+ "duration": 159,
+ "id": "1251806",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazzfusion",
+    "latin",
+    "classical"
+   ],
+   "instruments": [
+    "bass",
+    "strings"
+   ],
+   "vartags": [
+    "sad",
+    "improvisations"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Café 1930",
+ "releasedate": "2015-07-19"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "SECRETS OF THE LOCKER",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1085679/mp32/",
+ "duration": 218,
+ "id": "1085679",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mediterranean Memories by Steven Booth",
+ "releasedate": "2013-12-08"
+}

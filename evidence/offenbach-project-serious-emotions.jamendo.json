@@ -1,0 +1,36 @@
+{
+ "album_name": "Dream Silence",
+ "artist_name": "Offenbach Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1256831/mp32/",
+ "duration": 240,
+ "id": "1256831",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "neutral",
+    "drumachine"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Serious Emotions",
+ "releasedate": "2015-08-03"
+}

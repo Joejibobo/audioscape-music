@@ -1,0 +1,33 @@
+{
+ "album_name": "Sorrow",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1253754/mp32/",
+ "duration": 192,
+ "id": "1253754",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "illusion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bound In Illusion",
+ "releasedate": "2015-07-24"
+}

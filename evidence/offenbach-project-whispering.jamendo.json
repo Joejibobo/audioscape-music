@@ -1,0 +1,38 @@
+{
+ "album_name": "Dream Silence",
+ "artist_name": "Offenbach Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1256834/mp32/",
+ "duration": 211,
+ "id": "1256834",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drummachine"
+   ],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "neutral",
+    "syntzisers"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Whispering",
+ "releasedate": "2015-08-03"
+}

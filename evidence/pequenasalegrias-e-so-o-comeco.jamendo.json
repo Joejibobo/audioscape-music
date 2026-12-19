@@ -1,0 +1,27 @@
+{
+ "album_name": "the yogurt collection",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1118706/mp32/",
+ "duration": 118,
+ "id": "1118706",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "É só o começo",
+ "releasedate": "2014-04-14"
+}

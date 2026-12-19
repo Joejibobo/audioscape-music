@@ -1,0 +1,35 @@
+{
+ "album_name": "Three Races",
+ "artist_name": "A-D-D-F_Toxic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1252476/mp32/",
+ "duration": 94,
+ "id": "1252476",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "neutral",
+    "melodyassistant"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Strings Ready",
+ "releasedate": "2015-07-18"
+}

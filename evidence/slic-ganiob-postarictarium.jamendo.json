@@ -1,0 +1,35 @@
+{
+ "album_name": "Artech",
+ "artist_name": "Slic Ganiob",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1173953/mp32/",
+ "duration": 331,
+ "id": "1173953",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "trancepsy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Postarictarium",
+ "releasedate": "2014-12-15"
+}

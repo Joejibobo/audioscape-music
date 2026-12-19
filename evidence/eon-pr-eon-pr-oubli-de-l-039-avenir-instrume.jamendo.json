@@ -1,0 +1,34 @@
+{
+ "album_name": "Oubli de l'avenir",
+ "artist_name": "EON-PR",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1254229/mp32/",
+ "duration": 179,
+ "id": "1254229",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "akustik"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "EON-PR Oubli de l&#039;avenir (instrumental  Jamendo mix )",
+ "releasedate": "2015-07-26"
+}

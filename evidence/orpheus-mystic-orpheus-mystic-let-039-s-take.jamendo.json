@@ -1,0 +1,35 @@
+{
+ "album_name": "The King Nerve",
+ "artist_name": "Orpheus Mystic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1244963/mp32/",
+ "duration": 300,
+ "id": "1244963",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "eurodance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "retro",
+    "happy",
+    "retrobotic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Orpheus Mystic  let&#039;s take the rythm",
+ "releasedate": "2015-06-27"
+}

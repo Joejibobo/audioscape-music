@@ -1,0 +1,27 @@
+{
+ "album_name": "Dubstep Of Programming.",
+ "artist_name": "SAVAPROD(Dubstep)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1063801/mp32/",
+ "duration": 257,
+ "id": "1063801",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SAVAPROD-Musical Brain(Original Music)",
+ "releasedate": "2013-09-18"
+}

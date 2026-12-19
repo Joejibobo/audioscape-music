@@ -1,0 +1,28 @@
+{
+ "album_name": "Room With A View",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112526/mp32/",
+ "duration": 339,
+ "id": "112526",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spinner",
+ "releasedate": "2007-11-29"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "MAGIX MUSIC RE-VISITED 2004 (Volume 4) ",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1092477/mp32/",
+ "duration": 401,
+ "id": "1092477",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In the Cave of the Mad Hermit by Steven Booth",
+ "releasedate": "2014-01-02"
+}

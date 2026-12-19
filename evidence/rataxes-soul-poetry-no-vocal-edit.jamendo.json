@@ -1,0 +1,36 @@
+{
+ "album_name": "Soul Poetry",
+ "artist_name": "Rataxes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1063369/mp32/",
+ "duration": 403,
+ "id": "1063369",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "funk",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "housejazz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Soul Poetry [No Vocal Edit]",
+ "releasedate": "2013-09-15"
+}

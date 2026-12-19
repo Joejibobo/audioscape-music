@@ -1,0 +1,27 @@
+{
+ "album_name": "Nowhere Else",
+ "artist_name": "The Dream Pop Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1085476/mp32/",
+ "duration": 144,
+ "id": "1085476",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "On your own",
+ "releasedate": "2013-12-06"
+}

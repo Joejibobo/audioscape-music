@@ -1,0 +1,34 @@
+{
+ "album_name": "Three Races",
+ "artist_name": "A-D-D-F_Toxic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1252472/mp32/",
+ "duration": 110,
+ "id": "1252472",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "melodyassistant"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rock'n'Guitar",
+ "releasedate": "2015-07-18"
+}

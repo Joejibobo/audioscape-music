@@ -1,0 +1,27 @@
+{
+ "album_name": "RED I",
+ "artist_name": "Oscar Rojo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1012867/mp32/",
+ "duration": 86,
+ "id": "1012867",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Something (Somebody) inside my head",
+ "releasedate": "2013-03-04"
+}

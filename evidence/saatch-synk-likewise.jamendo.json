@@ -1,0 +1,37 @@
+{
+ "album_name": "The path it is",
+ "artist_name": "Saatch Synk",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1189492/mp32/",
+ "duration": 425,
+ "id": "1189492",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "psytrance"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "clicks"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Likewise",
+ "releasedate": "2015-01-24"
+}

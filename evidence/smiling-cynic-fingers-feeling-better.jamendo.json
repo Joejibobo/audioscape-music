@@ -1,0 +1,36 @@
+{
+ "album_name": "Single",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1087141/mp32/",
+ "duration": 172,
+ "id": "1087141",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "funk"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "free"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "fingers feeling better",
+ "releasedate": "2013-12-14"
+}

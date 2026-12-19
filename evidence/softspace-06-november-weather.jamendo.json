@@ -1,0 +1,31 @@
+{
+ "album_name": "Evening Shadows",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112350/mp32/",
+ "duration": 360,
+ "id": "112350",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "visual"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "06 - November Weather",
+ "releasedate": "2007-11-29"
+}

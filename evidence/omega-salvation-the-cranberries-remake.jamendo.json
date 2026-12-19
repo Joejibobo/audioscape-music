@@ -1,0 +1,36 @@
+{
+ "album_name": "ElectronicEdition",
+ "artist_name": "Omega+",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065727/mp32/",
+ "duration": 250,
+ "id": "1065727",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "remake"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Salvation (The Cranberries remake)",
+ "releasedate": "2013-09-26"
+}

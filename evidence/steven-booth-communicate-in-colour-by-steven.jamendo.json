@@ -1,0 +1,27 @@
+{
+ "album_name": "MAGIX MUSIC RE-VISITED 2004 [volume 3]",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1091411/mp32/",
+ "duration": 204,
+ "id": "1091411",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Communicate In Colour by Steven Booth",
+ "releasedate": "2013-12-30"
+}

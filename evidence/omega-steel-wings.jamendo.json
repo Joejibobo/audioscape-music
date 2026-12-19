@@ -1,0 +1,31 @@
+{
+ "album_name": "ElectronicEdition",
+ "artist_name": "Omega+",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065724/mp32/",
+ "duration": 247,
+ "id": "1065724",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Steel Wings",
+ "releasedate": "2013-09-26"
+}

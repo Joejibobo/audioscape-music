@@ -1,0 +1,35 @@
+{
+ "album_name": "World eyes",
+ "artist_name": "Orpheus Mystic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1248143/mp32/",
+ "duration": 208,
+ "id": "1248143",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electropop",
+    "dancehall",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dan"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Orpheus Mystic  best for you 2",
+ "releasedate": "2015-07-06"
+}

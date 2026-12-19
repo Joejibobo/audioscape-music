@@ -1,0 +1,27 @@
+{
+ "album_name": "Por Mujeres Como Tú",
+ "artist_name": "Oscar Silva",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1068549/mp32/",
+ "duration": 202,
+ "id": "1068549",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Toros y Coplas HD",
+ "releasedate": "2013-10-07"
+}

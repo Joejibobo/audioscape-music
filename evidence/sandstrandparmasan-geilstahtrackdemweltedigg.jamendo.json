@@ -1,0 +1,33 @@
+{
+ "album_name": "MuschiomlettemitStrandgurkensalatdiggahwaslosEP",
+ "artist_name": "SandstrandParmasan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1211325/mp32/",
+ "duration": 195,
+ "id": "1211325",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "pastral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "geilstahträckdemweltediggaahhyoaufdiefresse",
+ "releasedate": "2015-03-23"
+}

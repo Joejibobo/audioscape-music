@@ -1,0 +1,36 @@
+{
+ "album_name": "Dhammapada  (EP)",
+ "artist_name": "Ostenvegr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1135854/mp32/",
+ "duration": 202,
+ "id": "1135854",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "evocative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Niraya-Vaggo  (The Downward Course)",
+ "releasedate": "2014-07-12"
+}

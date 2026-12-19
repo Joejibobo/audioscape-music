@@ -1,0 +1,37 @@
+{
+ "album_name": "Холодное утро",
+ "artist_name": "NAE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1253133/mp32/",
+ "duration": 165,
+ "id": "1253133",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "happy",
+    "добрый"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "06. NAE - Дом",
+ "releasedate": "2015-07-21"
+}

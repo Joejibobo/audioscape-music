@@ -1,0 +1,34 @@
+{
+ "album_name": "Oubli de l'avenir",
+ "artist_name": "EON-PR",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1254228/mp32/",
+ "duration": 382,
+ "id": "1254228",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "eonpr"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "EON-PR - Avoir Le Temps (Trance edit)",
+ "releasedate": "2015-07-26"
+}

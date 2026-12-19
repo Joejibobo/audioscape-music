@@ -1,0 +1,36 @@
+{
+ "album_name": "Music Inside",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1252668/mp32/",
+ "duration": 437,
+ "id": "1252668",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "hardcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "clubing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "06 Destroy ( Club Mix )",
+ "releasedate": "2015-07-19"
+}

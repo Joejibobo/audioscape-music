@@ -1,0 +1,27 @@
+{
+ "album_name": "Penance",
+ "artist_name": "Nocturnes & dreamscapes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1037982/mp32/",
+ "duration": 175,
+ "id": "1037982",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Purge",
+ "releasedate": "2013-06-01"
+}

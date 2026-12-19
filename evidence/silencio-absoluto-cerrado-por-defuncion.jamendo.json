@@ -1,0 +1,35 @@
+{
+ "album_name": "Decisión Imposible - O Tapal",
+ "artist_name": "Silencio Absoluto",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1134968/mp32/",
+ "duration": 250,
+ "id": "1134968",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "punkpop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cerrado por defunción",
+ "releasedate": "2014-07-05"
+}

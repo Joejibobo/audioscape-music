@@ -1,0 +1,35 @@
+{
+ "album_name": "STARTER",
+ "artist_name": "REC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199517/mp32/",
+ "duration": 205,
+ "id": "1199517",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "house",
+    "breakbeat"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "california"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Mamas & The Papas",
+ "releasedate": "2015-02-21"
+}

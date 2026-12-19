@@ -1,0 +1,39 @@
+{
+ "album_name": "Red Moonlight",
+ "artist_name": "Pokki DJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1237336/mp32/",
+ "duration": 240,
+ "id": "1237336",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "electropop"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "summer",
+    "party",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Red Moonlight ( Extended Mix )",
+ "releasedate": "2015-06-04"
+}

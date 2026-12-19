@@ -1,0 +1,34 @@
+{
+ "album_name": "ecstasy",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1201635/mp32/",
+ "duration": 274,
+ "id": "1201635",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "dance"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "everything",
+ "releasedate": "2015-02-24"
+}

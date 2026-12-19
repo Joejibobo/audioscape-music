@@ -1,0 +1,34 @@
+{
+ "album_name": "Sorrow",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1253752/mp32/",
+ "duration": 253,
+ "id": "1253752",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "sorrow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reign Of Sorrow",
+ "releasedate": "2015-07-24"
+}

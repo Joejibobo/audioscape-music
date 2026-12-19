@@ -1,0 +1,27 @@
+{
+ "album_name": "MACKARENA",
+ "artist_name": "SANCHEZ MENDEZ GERARDO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1008145/mp32/",
+ "duration": 164,
+ "id": "1008145",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mackarenawmv",
+ "releasedate": "2013-02-13"
+}

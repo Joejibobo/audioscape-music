@@ -1,0 +1,38 @@
+{
+ "album_name": "Dream Silence",
+ "artist_name": "Offenbach Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1256835/mp32/",
+ "duration": 229,
+ "id": "1256835",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drummachine"
+   ],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "neutral",
+    "syntesizers"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Avalanche",
+ "releasedate": "2015-08-03"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "arginine-méthylais",
+ "artist_name": "Ferdinand Raillefer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1259605/mp32/",
+ "duration": 237,
+ "id": "1259605",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "nature",
+    "neutral",
+    "washer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tronget",
+ "releasedate": "2015-08-08"
+}

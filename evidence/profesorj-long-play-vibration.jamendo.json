@@ -1,0 +1,26 @@
+{
+ "album_name": "Long Play Vibration",
+ "artist_name": "ProfesorJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1151476/mp32/",
+ "duration": 380,
+ "id": "1151476",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LONG PLAY  VIBRATION",
+ "releasedate": "2014-09-06"
+}

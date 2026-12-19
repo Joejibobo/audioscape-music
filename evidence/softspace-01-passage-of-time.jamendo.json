@@ -1,0 +1,30 @@
+{
+ "album_name": "Evening Shadows",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112311/mp32/",
+ "duration": 337,
+ "id": "112311",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "visual"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "01 - Passage of Time",
+ "releasedate": "2007-11-29"
+}

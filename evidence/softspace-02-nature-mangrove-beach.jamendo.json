@@ -1,0 +1,34 @@
+{
+ "album_name": "Evening Shadows",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112324/mp32/",
+ "duration": 413,
+ "id": "112324",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "visual"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02 - Nature (Mangrove Beach)",
+ "releasedate": "2007-11-29"
+}

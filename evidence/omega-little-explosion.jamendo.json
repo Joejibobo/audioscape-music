@@ -1,0 +1,36 @@
+{
+ "album_name": "ElectronicEdition",
+ "artist_name": "Omega+",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1065723/mp32/",
+ "duration": 173,
+ "id": "1065723",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "miku"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "(little explosion)",
+ "releasedate": "2013-09-26"
+}

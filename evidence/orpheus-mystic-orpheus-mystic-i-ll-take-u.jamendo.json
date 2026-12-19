@@ -1,0 +1,33 @@
+{
+ "album_name": "Cyclical Resonance",
+ "artist_name": "Orpheus Mystic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1244641/mp32/",
+ "duration": 301,
+ "id": "1244641",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Orpheus Mystic I'll take u",
+ "releasedate": "2015-06-27"
+}
