@@ -1,0 +1,38 @@
+{
+ "album_name": "My Swag Deluxe",
+ "artist_name": "SLIM MARION",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1212579/mp32/",
+ "duration": 215,
+ "id": "1212579",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "rnb",
+    "soul"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "neutral",
+    "grandpiano"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "My Swag (Instrumental piano)",
+ "releasedate": "2015-03-26"
+}

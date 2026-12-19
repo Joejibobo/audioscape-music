@@ -1,0 +1,39 @@
+{
+ "album_name": "Through The Gaps",
+ "artist_name": "Quad",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1214847/mp32/",
+ "duration": 351,
+ "id": "1214847",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "latin"
+   ],
+   "instruments": [
+    "percussion",
+    "vocoder"
+   ],
+   "vartags": [
+    "groovy",
+    "happy",
+    "12stringguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Estado Del Revolver",
+ "releasedate": "2015-03-29"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Reino em minha mente",
+ "artist_name": "Léo Lago",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1215456/mp32/",
+ "duration": 225,
+ "id": "1215456",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "folk",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "traditional",
+    "neutral",
+    "cowboy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Red River Valley",
+ "releasedate": "2015-03-31"
+}

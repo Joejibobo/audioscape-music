@@ -1,0 +1,36 @@
+{
+ "album_name": "THE NEXT DIMENSION",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1215019/mp32/",
+ "duration": 201,
+ "id": "1215019",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "psycedelic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mystery Awaits",
+ "releasedate": "2015-03-30"
+}

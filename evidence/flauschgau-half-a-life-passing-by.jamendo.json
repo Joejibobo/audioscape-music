@@ -1,0 +1,37 @@
+{
+ "album_name": "Flauschamination",
+ "artist_name": "FlauschGAU",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1177813/mp32/",
+ "duration": 187,
+ "id": "1177813",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "atmospheric",
+    "dreamy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Half a Life passing by",
+ "releasedate": "2014-12-22"
+}

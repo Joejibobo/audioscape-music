@@ -1,0 +1,36 @@
+{
+ "album_name": "the hallucinogen experiment",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1213972/mp32/",
+ "duration": 141,
+ "id": "1213972",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "indie"
+   ],
+   "instruments": [
+    "drummachine",
+    "guitar"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Chita (my favorite monkey girl)",
+ "releasedate": "2015-03-28"
+}

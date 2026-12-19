@@ -1,0 +1,34 @@
+{
+ "album_name": "Harpe celtique et flute",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1128297/mp32/",
+ "duration": 200,
+ "id": "1128297",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "celtic"
+   ],
+   "instruments": [
+    "harp",
+    "wind"
+   ],
+   "vartags": [
+    "adragante"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A-sun and shadow",
+ "releasedate": "2014-05-27"
+}

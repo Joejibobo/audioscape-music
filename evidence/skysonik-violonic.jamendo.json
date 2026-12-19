@@ -1,0 +1,38 @@
+{
+ "album_name": "1er TEST",
+ "artist_name": "SkySonik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1178203/mp32/",
+ "duration": 177,
+ "id": "1178203",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "cello",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "medievel"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Violonic",
+ "releasedate": "2014-12-23"
+}

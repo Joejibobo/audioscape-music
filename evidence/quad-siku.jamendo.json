@@ -1,0 +1,38 @@
+{
+ "album_name": "Through The Gaps",
+ "artist_name": "Quad",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1214850/mp32/",
+ "duration": 276,
+ "id": "1214850",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "electronic",
+    "latin"
+   ],
+   "instruments": [
+    "flute"
+   ],
+   "vartags": [
+    "strange",
+    "sad",
+    "unreal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Siku",
+ "releasedate": "2015-03-29"
+}

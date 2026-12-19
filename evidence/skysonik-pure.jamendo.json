@@ -1,0 +1,38 @@
+{
+ "album_name": "1er TEST",
+ "artist_name": "SkySonik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1178215/mp32/",
+ "duration": 132,
+ "id": "1178215",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "tribal"
+   ],
+   "instruments": [
+    "conga",
+    "bongo"
+   ],
+   "vartags": [
+    "neutral",
+    "battery"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pure",
+ "releasedate": "2014-12-23"
+}

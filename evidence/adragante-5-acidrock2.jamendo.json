@@ -1,0 +1,36 @@
+{
+ "album_name": "Space Heart",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1174882/mp32/",
+ "duration": 133,
+ "id": "1174882",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "lmms"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "5-AcidRock2",
+ "releasedate": "2014-12-17"
+}

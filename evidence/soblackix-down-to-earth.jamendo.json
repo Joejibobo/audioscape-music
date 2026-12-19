@@ -1,0 +1,33 @@
+{
+ "album_name": "Starting A New Chapter",
+ "artist_name": "SoBlackix",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210790/mp32/",
+ "duration": 174,
+ "id": "1210790",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "folk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Down To Earth",
+ "releasedate": "2015-03-23"
+}

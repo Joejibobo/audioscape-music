@@ -1,0 +1,36 @@
+{
+ "album_name": "THE NEXT DIMENSION",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1215041/mp32/",
+ "duration": 195,
+ "id": "1215041",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "reggaerock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Brightness Will Burn",
+ "releasedate": "2015-03-30"
+}

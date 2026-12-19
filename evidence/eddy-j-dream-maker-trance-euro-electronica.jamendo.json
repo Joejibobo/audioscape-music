@@ -1,0 +1,30 @@
+{
+ "album_name": "ELECTROPHANTASMAGORIA",
+ "artist_name": "Eddy J",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1208882/mp32/",
+ "duration": 405,
+ "id": "1208882",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dream Maker - Trance Euro Electronica",
+ "releasedate": "2015-03-16"
+}

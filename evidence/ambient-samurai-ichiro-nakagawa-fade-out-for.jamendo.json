@@ -1,0 +1,34 @@
+{
+ "album_name": "Icebergs Of Memories 薄れいく記憶の中で氷山とすれ違う",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1120680/mp32/",
+ "duration": 142,
+ "id": "1120680",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "ichiro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fade-out For Icebergs Of Memories",
+ "releasedate": "2014-04-20"
+}

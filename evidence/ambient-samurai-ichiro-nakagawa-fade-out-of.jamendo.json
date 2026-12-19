@@ -1,0 +1,34 @@
+{
+ "album_name": "2013/12/28  Part I　　 Ichiro NAKAGAWA At Studio Cat’s Eye, Urawa,",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1092894/mp32/",
+ "duration": 101,
+ "id": "1092894",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "echo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fade　out　Of Echoes Of Concepts",
+ "releasedate": "2014-01-03"
+}

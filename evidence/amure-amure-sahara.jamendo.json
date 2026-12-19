@@ -1,0 +1,34 @@
+{
+ "album_name": "Seventh 2015",
+ "artist_name": "Amure",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1211251/mp32/",
+ "duration": 386,
+ "id": "1211251",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "amure"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Amure-Sahara",
+ "releasedate": "2015-03-30"
+}

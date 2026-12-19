@@ -1,0 +1,38 @@
+{
+ "album_name": "Gerontophobia",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1214385/mp32/",
+ "duration": 353,
+ "id": "1214385",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "industrial",
+    "gothic",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "malevoals"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Blow",
+ "releasedate": "2015-03-28"
+}

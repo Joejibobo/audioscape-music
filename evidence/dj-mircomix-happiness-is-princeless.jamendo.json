@@ -1,0 +1,35 @@
+{
+ "album_name": "Siberia",
+ "artist_name": "DJ Mircomix",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1208463/mp32/",
+ "duration": 250,
+ "id": "1208463",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "dreamy",
+    "allegro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Happiness is princeless",
+ "releasedate": "2015-03-15"
+}
