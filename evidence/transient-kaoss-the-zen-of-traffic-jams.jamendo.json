@@ -1,0 +1,36 @@
+{
+ "album_name": "The Zen of Traffic Jams",
+ "artist_name": "transient kaoss",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1178431/mp32/",
+ "duration": 159,
+ "id": "1178431",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "sampler"
+   ],
+   "vartags": [
+    "neutral",
+    "kaossilator"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Zen of Traffic Jams",
+ "releasedate": "2014-12-24"
+}

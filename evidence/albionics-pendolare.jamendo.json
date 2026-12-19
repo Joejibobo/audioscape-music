@@ -1,0 +1,40 @@
+{
+ "album_name": "Natante Volante",
+ "artist_name": "Albionics",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1222843/mp32/",
+ "duration": 258,
+ "id": "1222843",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "it",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "folk",
+    "singersongwriter"
+   ],
+   "instruments": [
+    "tambourine"
+   ],
+   "vartags": [
+    "comedy",
+    "sad",
+    "demenziale"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pendolare",
+ "releasedate": "2015-04-22"
+}

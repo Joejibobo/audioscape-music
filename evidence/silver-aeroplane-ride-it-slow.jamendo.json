@@ -1,0 +1,37 @@
+{
+ "album_name": "WELCOME ABOARD",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1223996/mp32/",
+ "duration": 206,
+ "id": "1223996",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ride It Slow",
+ "releasedate": "2015-04-27"
+}

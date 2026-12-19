@@ -1,0 +1,38 @@
+{
+ "album_name": "Full Coverage",
+ "artist_name": "Grumsling",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1221493/mp32/",
+ "duration": 160,
+ "id": "1221493",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "classicrock"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SGS",
+ "releasedate": "2015-04-18"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Корова-live/Corova-live/Cow-live 2014",
+ "artist_name": "БЕЛЫЕ КРЫЛЬЯ/WHITE WINGS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1219328/mp32/",
+ "duration": 236,
+ "id": "1219328",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "medieval"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "rammstein"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Тевтон-SS-кий марш/Tevton-SS-ky march (bonus)",
+ "releasedate": "2015-04-10"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "It is HIP-HOP trap!",
+ "artist_name": "Afrozi",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1221938/mp32/",
+ "duration": 152,
+ "id": "1221938",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "fls"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Oh-p",
+ "releasedate": "2015-04-20"
+}

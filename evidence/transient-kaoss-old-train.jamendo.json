@@ -1,0 +1,36 @@
+{
+ "album_name": "The Zen of Traffic Jams",
+ "artist_name": "transient kaoss",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1178432/mp32/",
+ "duration": 287,
+ "id": "1178432",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "sampler"
+   ],
+   "vartags": [
+    "neutral",
+    "kaossilator"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Old Train",
+ "releasedate": "2014-12-24"
+}
