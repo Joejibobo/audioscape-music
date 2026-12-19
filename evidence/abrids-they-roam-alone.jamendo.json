@@ -1,0 +1,36 @@
+{
+ "album_name": "5",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1134763/mp32/",
+ "duration": 107,
+ "id": "1134763",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "they-roam-alone",
+ "releasedate": "2014-07-04"
+}

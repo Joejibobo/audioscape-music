@@ -1,0 +1,34 @@
+{
+ "album_name": "Forgiveness",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1117926/mp32/",
+ "duration": 214,
+ "id": "1117926",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "energetic",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "After You Forgive",
+ "releasedate": "2014-04-11"
+}

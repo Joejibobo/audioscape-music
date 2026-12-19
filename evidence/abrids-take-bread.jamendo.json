@@ -1,0 +1,38 @@
+{
+ "album_name": "Octopuss Wheeler",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1205917/mp32/",
+ "duration": 78,
+ "id": "1205917",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "take bread",
+ "releasedate": "2015-03-07"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "The Habit",
+ "artist_name": "A-D-D-F_Toxic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1218702/mp32/",
+ "duration": 88,
+ "id": "1218702",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "videogame",
+    "neutral",
+    "midi"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Damn...",
+ "releasedate": "2015-04-23"
+}

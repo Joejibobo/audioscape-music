@@ -1,0 +1,26 @@
+{
+ "album_name": "MARINE",
+ "artist_name": "ALISA MIRONOVA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1062509/mp32/",
+ "duration": 175,
+ "id": "1062509",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ROCKET",
+ "releasedate": "2013-09-10"
+}

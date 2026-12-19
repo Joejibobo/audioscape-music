@@ -1,0 +1,32 @@
+{
+ "album_name": "7",
+ "artist_name": "Abrids",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1142720/mp32/",
+ "duration": 94,
+ "id": "1142720",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "above-the-coins",
+ "releasedate": "2014-08-04"
+}

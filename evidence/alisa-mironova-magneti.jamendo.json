@@ -1,0 +1,27 @@
+{
+ "album_name": "MARINE",
+ "artist_name": "ALISA MIRONOVA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1062512/mp32/",
+ "duration": 136,
+ "id": "1062512",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "MAGNETI",
+ "releasedate": "2013-09-10"
+}

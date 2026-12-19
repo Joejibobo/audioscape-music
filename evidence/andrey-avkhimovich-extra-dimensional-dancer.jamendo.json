@@ -1,0 +1,33 @@
+{
+ "album_name": "Wargames",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1082114/mp32/",
+ "duration": 207,
+ "id": "1082114",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Extra Dimensional Dancer (No Voice)",
+ "releasedate": "2013-11-23"
+}

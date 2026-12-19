@@ -1,0 +1,34 @@
+{
+ "album_name": "Wargames",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1082107/mp32/",
+ "duration": 264,
+ "id": "1082107",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "dnbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wargames",
+ "releasedate": "2013-11-23"
+}

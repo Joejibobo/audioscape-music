@@ -1,0 +1,35 @@
+{
+ "album_name": "YET ANOTHER COMPILATION.!!!",
+ "artist_name": "Viln",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1232922/mp32/",
+ "duration": 250,
+ "id": "1232922",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "moodrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Short Fuzz",
+ "releasedate": "2015-05-22"
+}

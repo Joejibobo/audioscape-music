@@ -1,0 +1,27 @@
+{
+ "album_name": "L'heure bleue",
+ "artist_name": "Atsub",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1080901/mp32/",
+ "duration": 476,
+ "id": "1080901",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Frottage",
+ "releasedate": "2013-11-18"
+}

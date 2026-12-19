@@ -1,0 +1,28 @@
+{
+ "album_name": "Live At Absolutely Unknown Birthday Party -- 2013-10-19 Ekoda, T",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1076695/mp32/",
+ "duration": 67,
+ "id": "1076695",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "lang": "ja",
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Unknown Travelers",
+ "releasedate": "2013-11-03"
+}

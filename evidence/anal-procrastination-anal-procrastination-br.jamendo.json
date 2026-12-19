@@ -1,0 +1,27 @@
+{
+ "album_name": "I Am The Gingerbread",
+ "artist_name": "Anal Procrastination",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1015923/mp32/",
+ "duration": 109,
+ "id": "1015923",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Anal Procrastination - Brain Singing In A Buttblack Hole",
+ "releasedate": "2013-03-15"
+}

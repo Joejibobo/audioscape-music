@@ -1,0 +1,35 @@
+{
+ "album_name": "Mental Masturbation",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233315/mp32/",
+ "duration": 152,
+ "id": "1233315",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "subway"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Like Subway Suicide",
+ "releasedate": "2015-05-24"
+}

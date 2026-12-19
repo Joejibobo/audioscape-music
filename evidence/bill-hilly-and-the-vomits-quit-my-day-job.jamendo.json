@@ -1,0 +1,27 @@
+{
+ "album_name": "Bonny Assizes",
+ "artist_name": "Bill Hilly and the Vomits",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1043131/mp32/",
+ "duration": 219,
+ "id": "1043131",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Quit My Day Job",
+ "releasedate": "2013-06-21"
+}

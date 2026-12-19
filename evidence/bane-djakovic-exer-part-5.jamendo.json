@@ -1,0 +1,36 @@
+{
+ "album_name": "eXer",
+ "artist_name": "Bane Djakovic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1179080/mp32/",
+ "duration": 223,
+ "id": "1179080",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "breakbeat"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "voices"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "eXer - part 5",
+ "releasedate": "2014-12-27"
+}

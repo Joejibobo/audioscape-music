@@ -1,0 +1,35 @@
+{
+ "album_name": "Misery - Single",
+ "artist_name": "VITNE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1225956/mp32/",
+ "duration": 248,
+ "id": "1225956",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "romantic",
+    "sad",
+    "breakup"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Misery (Instrumental)",
+ "releasedate": "2015-05-03"
+}

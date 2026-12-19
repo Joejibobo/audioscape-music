@@ -1,0 +1,35 @@
+{
+ "album_name": "Seventh 2015",
+ "artist_name": "Amure",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1211253/mp32/",
+ "duration": 337,
+ "id": "1211253",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "amure"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Amure-Expedition",
+ "releasedate": "2015-03-30"
+}

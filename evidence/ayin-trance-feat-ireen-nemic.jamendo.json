@@ -1,0 +1,36 @@
+{
+ "album_name": "Surreal Distortion",
+ "artist_name": "Ayin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1228210/mp32/",
+ "duration": 151,
+ "id": "1228210",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "iron"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Trance (feat. Ireen Nemić)",
+ "releasedate": "2015-05-10"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Memories",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1232769/mp32/",
+ "duration": 151,
+ "id": "1232769",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "passion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Breathe",
+ "releasedate": "2015-05-22"
+}

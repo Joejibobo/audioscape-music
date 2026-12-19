@@ -1,0 +1,35 @@
+{
+ "album_name": "MUSIC FOR FREE USE",
+ "artist_name": "ANtarcticbreeze",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210827/mp32/",
+ "duration": 84,
+ "id": "1210827",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "rockandroll"
+   ],
+   "instruments": [],
+   "vartags": [
+    "retro",
+    "energetic",
+    "upbeat",
+    "free"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night City - FREE MUSIC",
+ "releasedate": "2015-03-23"
+}

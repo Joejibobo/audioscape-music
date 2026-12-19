@@ -1,0 +1,27 @@
+{
+ "album_name": "C'est un debut",
+ "artist_name": "Baylicrew",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/110699/mp32/",
+ "duration": 84,
+ "id": "110699",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mbr-gadjo de leo",
+ "releasedate": "2007-11-25"
+}

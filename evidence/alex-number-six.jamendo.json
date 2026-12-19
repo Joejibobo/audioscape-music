@@ -1,0 +1,36 @@
+{
+ "album_name": "AUTHENTIC  EXORCISM",
+ "artist_name": "ALEX",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1134866/mp32/",
+ "duration": 119,
+ "id": "1134866",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "blackmetal",
+    "deathmetal"
+   ],
+   "instruments": [
+    "bass",
+    "drummachine"
+   ],
+   "vartags": [
+    "darkmetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "NUMBER SIX",
+ "releasedate": "2014-07-05"
+}

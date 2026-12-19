@@ -1,0 +1,36 @@
+{
+ "album_name": "Mental Masturbation",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233311/mp32/",
+ "duration": 220,
+ "id": "1233311",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral",
+    "schizophrenia"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Schizophrenia",
+ "releasedate": "2015-05-24"
+}

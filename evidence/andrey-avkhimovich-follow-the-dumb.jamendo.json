@@ -1,0 +1,35 @@
+{
+ "album_name": "Not Anymore",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199575/mp32/",
+ "duration": 153,
+ "id": "1199575",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dumb"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Follow The Dumb",
+ "releasedate": "2015-02-21"
+}

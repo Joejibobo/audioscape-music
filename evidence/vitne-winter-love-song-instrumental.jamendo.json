@@ -1,0 +1,36 @@
+{
+ "album_name": "Winter Love Song - Single",
+ "artist_name": "VITNE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1227243/mp32/",
+ "duration": 224,
+ "id": "1227243",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "singersongwriter"
+   ],
+   "instruments": [],
+   "vartags": [
+    "holiday",
+    "christmas",
+    "romantic",
+    "surreal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Winter Love Song (Instrumental)",
+ "releasedate": "2015-05-06"
+}

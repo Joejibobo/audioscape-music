@@ -1,0 +1,33 @@
+{
+ "album_name": "Bring Back The Fallen",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1164676/mp32/",
+ "duration": 140,
+ "id": "1164676",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "break"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "My Demise [Demo Version]",
+ "releasedate": "2014-11-04"
+}

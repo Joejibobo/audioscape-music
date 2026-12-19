@@ -1,0 +1,34 @@
+{
+ "album_name": "Memories",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1232770/mp32/",
+ "duration": 224,
+ "id": "1232770",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "emotional",
+    "sad",
+    "away"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Take The Pain Away",
+ "releasedate": "2015-05-22"
+}

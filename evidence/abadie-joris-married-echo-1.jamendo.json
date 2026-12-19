@@ -1,0 +1,33 @@
+{
+ "album_name": "Married echo 3 souffles",
+ "artist_name": "Abadie joris",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1052388/mp32/",
+ "duration": 300,
+ "id": "1052388",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "abadiejo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "married-echo-1",
+ "releasedate": "2013-07-28"
+}

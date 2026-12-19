@@ -1,0 +1,33 @@
+{
+ "album_name": "T1",
+ "artist_name": "Afrozi",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1221926/mp32/",
+ "duration": 66,
+ "id": "1221926",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "mobile"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shuik",
+ "releasedate": "2015-04-19"
+}

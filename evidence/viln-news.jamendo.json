@@ -1,0 +1,33 @@
+{
+ "album_name": "YET ANOTHER COMPILATION.!!!",
+ "artist_name": "Viln",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1232869/mp32/",
+ "duration": 215,
+ "id": "1232869",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "hour"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "News",
+ "releasedate": "2015-05-22"
+}
