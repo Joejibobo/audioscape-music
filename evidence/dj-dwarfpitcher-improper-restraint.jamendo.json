@@ -1,0 +1,38 @@
+{
+ "album_name": "Firehawk EP",
+ "artist_name": "Dj dwarfpitcher",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1240475/mp32/",
+ "duration": 276,
+ "id": "1240475",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "party",
+    "neutral",
+    "hardbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Improper Restraint",
+ "releasedate": "2015-06-14"
+}

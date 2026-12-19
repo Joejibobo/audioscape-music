@@ -1,0 +1,33 @@
+{
+ "album_name": "Somewhere between",
+ "artist_name": "BlackBadBlood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1235794/mp32/",
+ "duration": 269,
+ "id": "1235794",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dub",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "6. Lite - Happiness",
+ "releasedate": "2015-05-30"
+}

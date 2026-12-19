@@ -1,0 +1,32 @@
+{
+ "album_name": "Journey",
+ "artist_name": "Doxent Zsigmond",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1058127/mp32/",
+ "duration": 224,
+ "id": "1058127",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Journey",
+ "releasedate": "2013-08-23"
+}

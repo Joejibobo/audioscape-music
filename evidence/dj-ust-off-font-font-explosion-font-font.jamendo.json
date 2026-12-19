@@ -1,0 +1,34 @@
+{
+ "album_name": "TherraMorph",
+ "artist_name": "DJ UST-OFF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1055910/mp32/",
+ "duration": 285,
+ "id": "1055910",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "drummnbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "<font><font>Explosion</font></font>",
+ "releasedate": "2013-08-13"
+}

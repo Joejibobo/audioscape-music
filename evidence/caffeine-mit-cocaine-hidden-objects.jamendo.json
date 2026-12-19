@@ -1,0 +1,36 @@
+{
+ "album_name": "Cocaine Beat",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1204911/mp32/",
+ "duration": 366,
+ "id": "1204911",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm",
+    "ebm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "eletronic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hidden Objects",
+ "releasedate": "2015-03-03"
+}

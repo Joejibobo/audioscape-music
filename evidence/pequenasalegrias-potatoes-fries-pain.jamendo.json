@@ -1,0 +1,37 @@
+{
+ "album_name": "Chinese Smile",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1239089/mp32/",
+ "duration": 162,
+ "id": "1239089",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "avantgarde",
+    "heavymetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "distortied"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Potatoes fries pain",
+ "releasedate": "2015-06-10"
+}

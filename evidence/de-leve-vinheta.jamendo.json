@@ -1,0 +1,27 @@
+{
+ "album_name": "Rastejando entre cogumelos",
+ "artist_name": "De Leve",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1033478/mp32/",
+ "duration": 74,
+ "id": "1033478",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vinheta",
+ "releasedate": "2013-05-14"
+}

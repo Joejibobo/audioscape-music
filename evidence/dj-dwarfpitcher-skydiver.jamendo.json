@@ -1,0 +1,38 @@
+{
+ "album_name": "Firehawk EP",
+ "artist_name": "Dj dwarfpitcher",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1240472/mp32/",
+ "duration": 306,
+ "id": "1240472",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "party",
+    "happy",
+    "hardbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Skydiver",
+ "releasedate": "2015-06-14"
+}

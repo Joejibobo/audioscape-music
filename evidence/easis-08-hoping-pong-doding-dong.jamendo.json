@@ -1,0 +1,35 @@
+{
+ "album_name": "Realeyeze Xzehnder",
+ "artist_name": "easis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233462/mp32/",
+ "duration": 241,
+ "id": "1233462",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "trance",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "tenorion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "08.hoping-pong doding-dong",
+ "releasedate": "2015-05-27"
+}

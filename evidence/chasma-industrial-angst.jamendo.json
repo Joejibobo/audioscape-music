@@ -1,0 +1,32 @@
+{
+ "album_name": "Industrial Hymn",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1192207/mp32/",
+ "duration": 243,
+ "id": "1192207",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hardcore",
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [],
+   "vartags": [
+    "drumandnbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Industrial Angst",
+ "releasedate": "2015-01-31"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Those who dare truly live",
+ "artist_name": "Cobat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1209008/mp32/",
+ "duration": 215,
+ "id": "1209008",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "breakbeat"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "symphonical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2080",
+ "releasedate": "2015-03-16"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Those who dare truly live",
+ "artist_name": "Cobat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1209002/mp32/",
+ "duration": 121,
+ "id": "1209002",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop",
+    "progressiverock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "plucked"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Euphoria III",
+ "releasedate": "2015-03-16"
+}

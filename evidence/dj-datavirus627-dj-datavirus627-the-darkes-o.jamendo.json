@@ -1,0 +1,30 @@
+{
+ "album_name": "dj-datavirus627",
+ "artist_name": "dj-datavirus627",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1069923/mp32/",
+ "duration": 198,
+ "id": "1069923",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "dj-datavirus627 the  darkes of ages hardstyle",
+ "releasedate": "2013-10-12"
+}

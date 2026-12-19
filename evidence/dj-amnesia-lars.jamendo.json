@@ -1,0 +1,35 @@
+{
+ "album_name": "Feelings",
+ "artist_name": "DJ Ларс",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1236490/mp32/",
+ "duration": 359,
+ "id": "1236490",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "dance",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "reason"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Amnesia    (LARS)",
+ "releasedate": "2015-06-01"
+}

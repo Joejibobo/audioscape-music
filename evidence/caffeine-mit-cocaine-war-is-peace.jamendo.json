@@ -1,0 +1,36 @@
+{
+ "album_name": "Cocaine Beat",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1204908/mp32/",
+ "duration": 287,
+ "id": "1204908",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "darktrance"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "War Is Peace",
+ "releasedate": "2015-03-03"
+}

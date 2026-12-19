@@ -1,0 +1,36 @@
+{
+ "album_name": "Until the End",
+ "artist_name": "Concrete Foundation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1195722/mp32/",
+ "duration": 353,
+ "id": "1195722",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "concretefoundation"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Until The End",
+ "releasedate": "2015-02-11"
+}

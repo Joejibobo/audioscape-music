@@ -1,0 +1,36 @@
+{
+ "album_name": "Rédemption",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1244714/mp32/",
+ "duration": 345,
+ "id": "1244714",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "5-La porte du ciel",
+ "releasedate": "2015-06-26"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Best of CazZ Vol. 1",
+ "artist_name": "CazZ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1123603/mp32/",
+ "duration": 188,
+ "id": "1123603",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Chilling Down 2",
+ "releasedate": "2014-05-03"
+}

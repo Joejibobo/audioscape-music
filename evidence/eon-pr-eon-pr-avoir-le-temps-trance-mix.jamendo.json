@@ -1,0 +1,34 @@
+{
+ "album_name": "Avoir le temps",
+ "artist_name": "EON-PR",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1224346/mp32/",
+ "duration": 478,
+ "id": "1224346",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "progressivetrance"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "EON-PR - avoir le temps (trance mix)",
+ "releasedate": "2015-04-27"
+}

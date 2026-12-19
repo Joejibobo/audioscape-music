@@ -1,0 +1,35 @@
+{
+ "album_name": "Dj Toz Volume 7",
+ "artist_name": "Dj Toz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1225787/mp32/",
+ "duration": 244,
+ "id": "1225787",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "synrh"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the games are over",
+ "releasedate": "2015-05-01"
+}

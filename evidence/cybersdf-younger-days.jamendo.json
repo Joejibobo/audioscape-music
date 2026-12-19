@@ -1,0 +1,29 @@
+{
+ "album_name": "Squall",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1160627/mp32/",
+ "duration": 199,
+ "id": "1160627",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Younger days",
+ "releasedate": "2014-10-16"
+}

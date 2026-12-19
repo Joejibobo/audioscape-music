@@ -1,0 +1,27 @@
+{
+ "album_name": "Edhelmar",
+ "artist_name": "Edhelmar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1014238/mp32/",
+ "duration": 401,
+ "id": "1014238",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ReSong",
+ "releasedate": "2013-03-11"
+}

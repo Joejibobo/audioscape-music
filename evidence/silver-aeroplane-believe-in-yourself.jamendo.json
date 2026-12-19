@@ -1,0 +1,37 @@
+{
+ "album_name": "MOVING IN TIME",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1238507/mp32/",
+ "duration": 222,
+ "id": "1238507",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "guitarsolo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Believe In Yourself",
+ "releasedate": "2015-06-08"
+}

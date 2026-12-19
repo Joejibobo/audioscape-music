@@ -1,0 +1,27 @@
+{
+ "album_name": "TURMOIL",
+ "artist_name": "DreamSwan & WonderCrow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1071492/mp32/",
+ "duration": 255,
+ "id": "1071492",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "fetid placenta",
+ "releasedate": "2013-10-17"
+}

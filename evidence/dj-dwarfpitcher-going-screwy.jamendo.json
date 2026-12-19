@@ -1,0 +1,36 @@
+{
+ "album_name": "Incredible Feeling EP",
+ "artist_name": "Dj dwarfpitcher",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1183290/mp32/",
+ "duration": 228,
+ "id": "1183290",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "treibend"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Going screwy",
+ "releasedate": "2015-01-09"
+}

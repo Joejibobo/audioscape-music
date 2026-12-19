@@ -1,0 +1,29 @@
+{
+ "album_name": "Realize",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1170202/mp32/",
+ "duration": 186,
+ "id": "1170202",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eye-opener",
+ "releasedate": "2014-11-28"
+}

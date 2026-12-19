@@ -1,0 +1,38 @@
+{
+ "album_name": "Cocaine Beat",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1204907/mp32/",
+ "duration": 276,
+ "id": "1204907",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electrofunk",
+    "acidhouse"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "electroindustrial"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cocaine Beat (EDIT)",
+ "releasedate": "2015-03-03"
+}

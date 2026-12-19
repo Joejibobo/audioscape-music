@@ -1,0 +1,32 @@
+{
+ "album_name": "LENTO VIOLENTO VOL.2",
+ "artist_name": "Djvictor",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1030187/mp32/",
+ "duration": 217,
+ "id": "1030187",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [],
+   "vartags": [
+    "aggressive",
+    "slowstyle"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "- Dj ViCtOr - Burn It Up ( Album Lento Violento Vol.2 )  2O13",
+ "releasedate": "2013-04-28"
+}

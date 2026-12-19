@@ -1,0 +1,38 @@
+{
+ "album_name": "Firehawk EP",
+ "artist_name": "Dj dwarfpitcher",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1240458/mp32/",
+ "duration": 334,
+ "id": "1240458",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "party",
+    "happy",
+    "treibend"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Firehawk",
+ "releasedate": "2015-06-14"
+}

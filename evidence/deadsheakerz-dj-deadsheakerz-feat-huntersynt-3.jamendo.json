@@ -1,0 +1,35 @@
+{
+ "album_name": "Preoccupied in Thoughts (The Remixes)",
+ "artist_name": "deadsheakerz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1197002/mp32/",
+ "duration": 341,
+ "id": "1197002",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "flstudio"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ DeadSheakerz feat. HunterSynth - Preoccupied In Thoughts (Pasha Shock Remix)",
+ "releasedate": "2015-02-14"
+}

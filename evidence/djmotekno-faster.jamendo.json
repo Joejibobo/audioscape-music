@@ -1,0 +1,27 @@
+{
+ "album_name": "no life",
+ "artist_name": "Djmotekno",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1014126/mp32/",
+ "duration": 403,
+ "id": "1014126",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "faster",
+ "releasedate": "2013-03-08"
+}

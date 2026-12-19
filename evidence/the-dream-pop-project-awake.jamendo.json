@@ -1,0 +1,35 @@
+{
+ "album_name": "Inner Parts (EP)",
+ "artist_name": "The Dream Pop Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1241074/mp32/",
+ "duration": 72,
+ "id": "1241074",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dreamy",
+    "sad",
+    "dreamyinstrumental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Awake",
+ "releasedate": "2015-06-16"
+}

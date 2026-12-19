@@ -1,0 +1,36 @@
+{
+ "album_name": "A morsi e pugni EP",
+ "artist_name": "Coraggio Dell'Incoscienza",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1244125/mp32/",
+ "duration": 113,
+ "id": "1244125",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "it",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "punk",
+    "hardcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "italianpunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Coraggio Dell'Incoscienza - VOLO",
+ "releasedate": "2015-06-24"
+}

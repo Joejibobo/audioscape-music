@@ -1,0 +1,39 @@
+{
+ "album_name": "We'll Find Out, I Guess",
+ "artist_name": "Damn Hands",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1238693/mp32/",
+ "duration": 146,
+ "id": "1238693",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indiepop",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "fun",
+    "neutral",
+    "austin"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Instrumental",
+ "releasedate": "2015-06-08"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Realeyeze Xzehnder",
+ "artist_name": "easis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233455/mp32/",
+ "duration": 273,
+ "id": "1233455",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "trance",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "01.from A to E",
+ "releasedate": "2015-05-27"
+}

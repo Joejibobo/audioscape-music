@@ -1,0 +1,33 @@
+{
+ "album_name": "Strange signals",
+ "artist_name": "Detaltactic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1057406/mp32/",
+ "duration": 326,
+ "id": "1057406",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop",
+    "indietronica"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Detaltactic - With the lights out",
+ "releasedate": "2013-08-20"
+}

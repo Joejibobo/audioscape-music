@@ -1,0 +1,30 @@
+{
+ "album_name": "dj-datavirus627",
+ "artist_name": "dj-datavirus627",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1069921/mp32/",
+ "duration": 271,
+ "id": "1069921",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "dj-datavirus627 The September Reng",
+ "releasedate": "2013-10-12"
+}

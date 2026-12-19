@@ -1,0 +1,32 @@
+{
+ "album_name": "Unquintessence",
+ "artist_name": "Dust Harvesting",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1054211/mp32/",
+ "duration": 150,
+ "id": "1054211",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Stasis",
+ "releasedate": "2013-08-06"
+}

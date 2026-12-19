@@ -1,0 +1,35 @@
+{
+ "album_name": "Realeyeze Xzehnder",
+ "artist_name": "easis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233460/mp32/",
+ "duration": 304,
+ "id": "1233460",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "psytrance",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "bigbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "06.Xsight B (Xi bet win)",
+ "releasedate": "2015-05-27"
+}

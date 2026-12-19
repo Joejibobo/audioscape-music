@@ -1,0 +1,32 @@
+{
+ "album_name": "LENTO VIOLENTO Gold Edition Vol.4",
+ "artist_name": "Djvictor",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1062018/mp32/",
+ "duration": 244,
+ "id": "1062018",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "slowstyle"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "5.- Dj ViCtOr - Fuck  t(·_·t) ( Gold Edition Vol.4 )",
+ "releasedate": "2013-09-10"
+}

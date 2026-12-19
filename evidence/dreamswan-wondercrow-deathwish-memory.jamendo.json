@@ -1,0 +1,27 @@
+{
+ "album_name": "TURMOIL",
+ "artist_name": "DreamSwan & WonderCrow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1071494/mp32/",
+ "duration": 276,
+ "id": "1071494",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "deathwish memory",
+ "releasedate": "2013-10-17"
+}

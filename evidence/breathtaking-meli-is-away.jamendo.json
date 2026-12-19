@@ -1,0 +1,33 @@
+{
+ "album_name": "Barry",
+ "artist_name": "Breathtaking",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1135091/mp32/",
+ "duration": 210,
+ "id": "1135091",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "gender": "female",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [
+    "bass",
+    "electricguitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Meli is away",
+ "releasedate": "2014-07-06"
+}

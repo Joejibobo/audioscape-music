@@ -1,0 +1,27 @@
+{
+ "album_name": "TURMOIL",
+ "artist_name": "DreamSwan & WonderCrow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1071490/mp32/",
+ "duration": 363,
+ "id": "1071490",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "nothing you do is good enough",
+ "releasedate": "2013-10-17"
+}

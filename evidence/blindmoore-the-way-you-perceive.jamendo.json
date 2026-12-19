@@ -1,0 +1,33 @@
+{
+ "album_name": "Forgiveness",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1117928/mp32/",
+ "duration": 201,
+ "id": "1117928",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "blindmoore"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Way You Perceive",
+ "releasedate": "2014-04-11"
+}

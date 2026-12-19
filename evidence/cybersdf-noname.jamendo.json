@@ -1,0 +1,28 @@
+{
+ "album_name": "Break out",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1165979/mp32/",
+ "duration": 208,
+ "id": "1165979",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "unknown"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "NoName",
+ "releasedate": "2014-11-10"
+}

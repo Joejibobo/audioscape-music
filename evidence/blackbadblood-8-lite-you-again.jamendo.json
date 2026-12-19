@@ -1,0 +1,34 @@
+{
+ "album_name": "Somewhere between",
+ "artist_name": "BlackBadBlood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1235790/mp32/",
+ "duration": 254,
+ "id": "1235790",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dub",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "depressive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "8. Lite - You again",
+ "releasedate": "2015-05-30"
+}

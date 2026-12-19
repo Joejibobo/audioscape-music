@@ -1,0 +1,34 @@
+{
+ "album_name": "AMB",
+ "artist_name": "BrunoXe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1081803/mp32/",
+ "duration": 104,
+ "id": "1081803",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "classical",
+    "experimental"
+   ],
+   "instruments": [
+    "cello",
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sin título 8",
+ "releasedate": "2013-11-22"
+}

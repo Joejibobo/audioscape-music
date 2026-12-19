@@ -1,0 +1,34 @@
+{
+ "album_name": "Singles",
+ "artist_name": "EON-PR",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1187954/mp32/",
+ "duration": 282,
+ "id": "1187954",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "electroprogressive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "EON-PR -PSD (Original mix)",
+ "releasedate": "2015-01-20"
+}

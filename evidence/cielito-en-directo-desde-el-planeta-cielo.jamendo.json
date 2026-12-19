@@ -1,0 +1,27 @@
+{
+ "album_name": "impulsos electromusicales",
+ "artist_name": "Cielito",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1005097/mp32/",
+ "duration": 286,
+ "id": "1005097",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "en directo desde el planeta Cielo",
+ "releasedate": "2013-03-21"
+}

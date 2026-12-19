@@ -1,0 +1,37 @@
+{
+ "album_name": "Industrial Hymn",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1192214/mp32/",
+ "duration": 337,
+ "id": "1192214",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "industrial"
+   ],
+   "instruments": [
+    "drummachine"
+   ],
+   "vartags": [
+    "neutral",
+    "drumsbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Industrial Mayhem",
+ "releasedate": "2015-01-31"
+}

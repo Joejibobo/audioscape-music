@@ -1,0 +1,35 @@
+{
+ "album_name": "Elatheria",
+ "artist_name": "Densle",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1200111/mp32/",
+ "duration": 274,
+ "id": "1200111",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "sad",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Stormy Sky",
+ "releasedate": "2015-02-22"
+}

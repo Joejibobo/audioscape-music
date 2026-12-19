@@ -1,0 +1,30 @@
+{
+ "album_name": "LENTO VIOLENTO ESPECIAL EDITION VOL.5",
+ "artist_name": "Djvictor",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1079112/mp32/",
+ "duration": 192,
+ "id": "1079112",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "aggressive",
+    "lento"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "- Dj ViCtOr - Its Smash (Album Especial Edition Vol.5)",
+ "releasedate": "2013-11-11"
+}

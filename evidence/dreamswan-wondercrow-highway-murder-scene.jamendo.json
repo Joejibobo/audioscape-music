@@ -1,0 +1,26 @@
+{
+ "album_name": "WHY",
+ "artist_name": "DreamSwan & WonderCrow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1007761/mp32/",
+ "duration": 311,
+ "id": "1007761",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "highway murder scene",
+ "releasedate": "2013-02-12"
+}

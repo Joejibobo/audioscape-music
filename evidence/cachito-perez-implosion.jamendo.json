@@ -1,0 +1,34 @@
+{
+ "album_name": "Under Effect",
+ "artist_name": "Cachito Perez",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1198252/mp32/",
+ "duration": 172,
+ "id": "1198252",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "soundwavesofficial"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Implosion",
+ "releasedate": "2015-02-19"
+}

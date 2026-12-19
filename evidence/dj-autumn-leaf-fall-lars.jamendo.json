@@ -1,0 +1,35 @@
+{
+ "album_name": "Feelings",
+ "artist_name": "DJ Ларс",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1236494/mp32/",
+ "duration": 285,
+ "id": "1236494",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "reason"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Autumn leaf fall    (LARS)",
+ "releasedate": "2015-06-01"
+}

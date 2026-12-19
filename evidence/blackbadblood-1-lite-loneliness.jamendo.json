@@ -1,0 +1,35 @@
+{
+ "album_name": "Somewhere between",
+ "artist_name": "BlackBadBlood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1235784/mp32/",
+ "duration": 157,
+ "id": "1235784",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dub",
+    "edm",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1. Lite - Loneliness",
+ "releasedate": "2015-05-30"
+}

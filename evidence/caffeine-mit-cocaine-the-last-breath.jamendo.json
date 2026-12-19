@@ -1,0 +1,36 @@
+{
+ "album_name": "One Black Coffee Please",
+ "artist_name": "Caffeine Mit Cocaine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1187887/mp32/",
+ "duration": 182,
+ "id": "1187887",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "dark",
+    "sad",
+    "ritualwave"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Last Breath",
+ "releasedate": "2015-01-21"
+}

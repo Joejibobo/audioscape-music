@@ -1,0 +1,39 @@
+{
+ "album_name": "Illusions",
+ "artist_name": "Deanmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1180947/mp32/",
+ "duration": 296,
+ "id": "1180947",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "progressiverock",
+    "progressivemetal",
+    "mathcore"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "progrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Untouchable",
+ "releasedate": "2015-01-02"
+}

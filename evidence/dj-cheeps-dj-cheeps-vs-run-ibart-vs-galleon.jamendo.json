@@ -1,0 +1,36 @@
+{
+ "album_name": "fabulous song",
+ "artist_name": "dj cheeps",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1238881/mp32/",
+ "duration": 320,
+ "id": "1238881",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dancer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "dj cheeps vs Run Ibart vs Galleon rmx decadance",
+ "releasedate": "2015-06-09"
+}

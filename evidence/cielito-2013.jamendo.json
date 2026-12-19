@@ -1,0 +1,27 @@
+{
+ "album_name": "impulsos electromusicales",
+ "artist_name": "Cielito",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1007407/mp32/",
+ "duration": 314,
+ "id": "1007407",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2013",
+ "releasedate": "2013-03-21"
+}
