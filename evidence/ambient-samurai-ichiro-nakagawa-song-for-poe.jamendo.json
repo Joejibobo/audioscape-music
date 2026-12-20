@@ -1,0 +1,37 @@
+{
+ "album_name": "For Poetry Corners 2015-12-12 Part 2 at Urawa Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1302275/mp32/",
+ "duration": 251,
+ "id": "1302275",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "newage",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "zoomr16"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Poetry Corners",
+ "releasedate": "2015-12-23"
+}

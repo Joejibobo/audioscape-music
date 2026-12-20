@@ -1,0 +1,35 @@
+{
+ "album_name": "psycho energy",
+ "artist_name": "BODZIO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1300434/mp32/",
+ "duration": 221,
+ "id": "1300434",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "beginning",
+ "releasedate": "2015-12-18"
+}

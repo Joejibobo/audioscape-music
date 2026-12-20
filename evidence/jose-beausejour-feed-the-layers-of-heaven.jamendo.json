@@ -1,0 +1,37 @@
+{
+ "album_name": "Chiapas",
+ "artist_name": "Jose Beausejour",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301987/mp32/",
+ "duration": 293,
+ "id": "1301987",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "soundscape",
+    "cinematic",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Feed the layers of heaven",
+ "releasedate": "2015-12-22"
+}

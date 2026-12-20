@@ -1,0 +1,36 @@
+{
+ "album_name": "Dark Wars",
+ "artist_name": "Les Zin Zin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1300992/mp32/",
+ "duration": 317,
+ "id": "1300992",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock",
+    "darkwave",
+    "darkambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "noisy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DARK WARS2",
+ "releasedate": "2015-12-19"
+}

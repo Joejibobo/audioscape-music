@@ -1,0 +1,33 @@
+{
+ "album_name": "Sky Tracks",
+ "artist_name": "Mortok",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1300425/mp32/",
+ "duration": 253,
+ "id": "1300425",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electropop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "literature"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Don`t Think I`m Lev Tolstoj",
+ "releasedate": "2015-12-18"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Unreleased 2",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1108742/mp32/",
+ "duration": 181,
+ "id": "1108742",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "tracker"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Beep the Swarm",
+ "releasedate": "2014-03-10"
+}

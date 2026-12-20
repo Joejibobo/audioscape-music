@@ -1,0 +1,35 @@
+{
+ "album_name": "to sit back",
+ "artist_name": "BODZIO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301183/mp32/",
+ "duration": 281,
+ "id": "1301183",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "inspirational",
+    "neutral",
+    "chilllout"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A wreck of a man (ruina człowieka)",
+ "releasedate": "2015-12-20"
+}

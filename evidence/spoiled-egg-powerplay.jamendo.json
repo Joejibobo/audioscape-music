@@ -1,0 +1,35 @@
+{
+ "album_name": "Wiedergutmachungsschnitzel",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301128/mp32/",
+ "duration": 105,
+ "id": "1301128",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "ebm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "germany"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Powerplay",
+ "releasedate": "2015-12-20"
+}

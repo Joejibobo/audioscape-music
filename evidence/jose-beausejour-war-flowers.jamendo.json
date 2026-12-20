@@ -1,0 +1,39 @@
+{
+ "album_name": "Chiapas",
+ "artist_name": "Jose Beausejour",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301913/mp32/",
+ "duration": 92,
+ "id": "1301913",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "percussion"
+   ],
+   "vartags": [
+    "cinematic",
+    "horror",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "War-flowers",
+ "releasedate": "2015-12-22"
+}

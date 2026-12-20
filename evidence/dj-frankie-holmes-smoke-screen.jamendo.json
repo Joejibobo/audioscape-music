@@ -1,0 +1,36 @@
+{
+ "album_name": "Smoke Screen - Disc 1",
+ "artist_name": "DJ Frankie Holmes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1287202/mp32/",
+ "duration": 168,
+ "id": "1287202",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "party",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Smoke Screen",
+ "releasedate": "2015-10-31"
+}

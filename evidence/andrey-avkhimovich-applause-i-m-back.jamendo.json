@@ -1,0 +1,36 @@
+{
+ "album_name": "Rise Like a Phoenix",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1299681/mp32/",
+ "duration": 149,
+ "id": "1299681",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "funk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "applause"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Applause, I'm Back!",
+ "releasedate": "2015-12-16"
+}

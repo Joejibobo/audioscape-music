@@ -1,0 +1,32 @@
+{
+ "album_name": "Sky Tracks",
+ "artist_name": "Mortok",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1300424/mp32/",
+ "duration": 293,
+ "id": "1300424",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "sad",
+    "sun"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Skydreamer",
+ "releasedate": "2015-12-18"
+}

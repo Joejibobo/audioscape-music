@@ -1,0 +1,35 @@
+{
+ "album_name": "Space Funk",
+ "artist_name": "Prospect Of Idiots",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199608/mp32/",
+ "duration": 88,
+ "id": "1199608",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "funk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "dontknow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "04. I Do Not Know",
+ "releasedate": "2015-02-21"
+}

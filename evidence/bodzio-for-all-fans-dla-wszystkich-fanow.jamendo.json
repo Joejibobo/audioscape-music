@@ -1,0 +1,35 @@
+{
+ "album_name": "to sit back",
+ "artist_name": "BODZIO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301184/mp32/",
+ "duration": 260,
+ "id": "1301184",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "inspiraton"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "For all fans (dla wszystkich fanów)",
+ "releasedate": "2015-12-20"
+}

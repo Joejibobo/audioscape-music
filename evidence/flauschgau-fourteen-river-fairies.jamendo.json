@@ -1,0 +1,35 @@
+{
+ "album_name": "Flauschutation",
+ "artist_name": "FlauschGAU",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301999/mp32/",
+ "duration": 431,
+ "id": "1301999",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "atmospheric",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fourteen River Fairies",
+ "releasedate": "2015-12-22"
+}

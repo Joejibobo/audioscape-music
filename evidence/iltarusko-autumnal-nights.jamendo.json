@@ -1,0 +1,37 @@
+{
+ "album_name": "In The Realm Of Emptiness",
+ "artist_name": "Iltarusko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1301555/mp32/",
+ "duration": 303,
+ "id": "1301555",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "bluesrock",
+    "psychedelicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Autumnal Nights",
+ "releasedate": "2015-12-22"
+}

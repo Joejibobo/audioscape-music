@@ -1,0 +1,33 @@
+{
+ "album_name": "Wargames",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1082109/mp32/",
+ "duration": 233,
+ "id": "1082109",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "8bits"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Something Are People Too",
+ "releasedate": "2013-11-23"
+}

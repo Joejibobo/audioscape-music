@@ -1,0 +1,35 @@
+{
+ "album_name": "psycho energy",
+ "artist_name": "BODZIO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1300451/mp32/",
+ "duration": 253,
+ "id": "1300451",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "energetic",
+    "neutral",
+    "progresive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "time of anxiety",
+ "releasedate": "2015-12-18"
+}

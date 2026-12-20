@@ -1,0 +1,36 @@
+{
+ "album_name": "In the Sunset",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1298245/mp32/",
+ "duration": 180,
+ "id": "1298245",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "love",
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Strangelove Song",
+ "releasedate": "2015-12-10"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "the hallucinogen experiment",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1213974/mp32/",
+ "duration": 147,
+ "id": "1213974",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lunar flowers",
+ "releasedate": "2015-03-28"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "SEPPUKU MASTER",
+ "artist_name": "JMAA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1220837/mp32/",
+ "duration": 74,
+ "id": "1220837",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "nes"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "THE GRANDEST OF DADS",
+ "releasedate": "2015-04-15"
+}

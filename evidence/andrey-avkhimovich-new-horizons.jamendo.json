@@ -1,0 +1,35 @@
+{
+ "album_name": "Music For Trees",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1104703/mp32/",
+ "duration": 128,
+ "id": "1104703",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "percussion"
+   ],
+   "vartags": [
+    "hangdrum"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "New Horizons",
+ "releasedate": "2014-02-20"
+}
