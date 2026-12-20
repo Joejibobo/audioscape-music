@@ -1,0 +1,36 @@
+{
+ "album_name": "Repackaged",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274441/mp32/",
+ "duration": 152,
+ "id": "1274441",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "indie"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "between worlds",
+ "releasedate": "2015-09-19"
+}

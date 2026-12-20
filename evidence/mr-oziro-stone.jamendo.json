@@ -1,0 +1,35 @@
+{
+ "album_name": "PLANET",
+ "artist_name": "Mr Oziro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1245864/mp32/",
+ "duration": 293,
+ "id": "1245864",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "STONE",
+ "releasedate": "2015-06-29"
+}

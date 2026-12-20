@@ -1,0 +1,38 @@
+{
+ "album_name": "Matter Of Time",
+ "artist_name": "Hott Zaaq",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1282489/mp32/",
+ "duration": 254,
+ "id": "1282489",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rap",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "upbeat",
+    "neutral",
+    "pophiphop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hott Zaaq x FiveSeventy",
+ "releasedate": "2015-10-16"
+}

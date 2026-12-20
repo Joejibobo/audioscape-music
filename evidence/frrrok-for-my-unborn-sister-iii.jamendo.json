@@ -1,0 +1,35 @@
+{
+ "album_name": "For My Unborn Sister",
+ "artist_name": "Frrrok",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275948/mp32/",
+ "duration": 70,
+ "id": "1275948",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "avantgarde"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "div"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "For My Unborn Sister III",
+ "releasedate": "2015-09-24"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "The Space Travel of Ostenvegr",
+ "artist_name": "Ostenvegr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1129342/mp32/",
+ "duration": 301,
+ "id": "1129342",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "space",
+    "travel",
+    "ostenvegr"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Crossing the Threshold of Cosmos",
+ "releasedate": "2014-06-01"
+}

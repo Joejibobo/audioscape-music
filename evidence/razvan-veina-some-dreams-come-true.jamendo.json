@@ -1,0 +1,38 @@
+{
+ "album_name": "The Piano Collection",
+ "artist_name": "Razvan Veina",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275152/mp32/",
+ "duration": 208,
+ "id": "1275152",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "sad",
+    "orchester"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Some Dreams Come True",
+ "releasedate": "2015-09-22"
+}

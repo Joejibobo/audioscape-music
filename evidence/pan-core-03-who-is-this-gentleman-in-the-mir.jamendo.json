@@ -1,0 +1,35 @@
+{
+ "album_name": "day 13.731",
+ "artist_name": "pan:core",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1279747/mp32/",
+ "duration": 116,
+ "id": "1279747",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "funk",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "power"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03_who is this gentleman in the mirror there? ^^",
+ "releasedate": "2015-10-09"
+}

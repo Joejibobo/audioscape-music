@@ -1,0 +1,35 @@
+{
+ "album_name": "day 13.731",
+ "artist_name": "pan:core",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1279758/mp32/",
+ "duration": 219,
+ "id": "1279758",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "dronewave"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "11_dont falling asleep - i hate you, mr coffee!",
+ "releasedate": "2015-10-09"
+}

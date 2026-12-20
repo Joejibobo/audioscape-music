@@ -1,0 +1,34 @@
+{
+ "album_name": "Star Meridian",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274553/mp32/",
+ "duration": 264,
+ "id": "1274553",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "80s",
+    "action",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "100 strong bike",
+ "releasedate": "2015-09-19"
+}

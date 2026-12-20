@@ -1,0 +1,34 @@
+{
+ "album_name": "THE ONCE　Live 　at Music /　Poetry　Sphere　1  2015/2/7",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1195373/mp32/",
+ "duration": 386,
+ "id": "1195373",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "echo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For No Closing Ceremony 流れ解散の歌",
+ "releasedate": "2015-02-10"
+}

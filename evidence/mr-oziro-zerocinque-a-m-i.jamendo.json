@@ -1,0 +1,36 @@
+{
+ "album_name": "PLANET",
+ "artist_name": "Mr Oziro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1245859/mp32/",
+ "duration": 213,
+ "id": "1245859",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ZEROCINQUE A.M. (I)",
+ "releasedate": "2015-06-29"
+}

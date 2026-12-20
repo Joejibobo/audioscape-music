@@ -1,0 +1,36 @@
+{
+ "album_name": "Dreams Of A Poet  Be A Poet  2015-8-23 Part1 at Studio Cat's Eye",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274763/mp32/",
+ "duration": 215,
+ "id": "1274763",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "silentguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "3 Song For  A Poet Be A Poet",
+ "releasedate": "2015-09-20"
+}

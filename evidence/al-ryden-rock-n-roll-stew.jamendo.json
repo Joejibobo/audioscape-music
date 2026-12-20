@@ -1,0 +1,33 @@
+{
+ "album_name": "have to go no matter what",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1263703/mp32/",
+ "duration": 281,
+ "id": "1263703",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "action",
+    "neutral",
+    "gitarrensolo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rock ' n ' roll STEW",
+ "releasedate": "2015-08-13"
+}

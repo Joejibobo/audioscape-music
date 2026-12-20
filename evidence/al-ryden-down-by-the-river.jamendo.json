@@ -1,0 +1,36 @@
+{
+ "album_name": "Star Meridian",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274557/mp32/",
+ "duration": 223,
+ "id": "1274557",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "bluesrock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "80s",
+    "action",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Down by the river",
+ "releasedate": "2015-09-19"
+}

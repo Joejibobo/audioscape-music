@@ -1,0 +1,41 @@
+{
+ "album_name": "noaccordion",
+ "artist_name": "noaccordion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1183569/mp32/",
+ "duration": 176,
+ "id": "1183569",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "blues",
+    "electropop"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "80s",
+    "happy",
+    "funny",
+    "lowfemalevocals"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Unconditional Lover",
+ "releasedate": "2015-01-10"
+}

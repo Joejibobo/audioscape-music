@@ -1,0 +1,33 @@
+{
+ "album_name": "Resistance",
+ "artist_name": "Mesut Kaya",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1246664/mp32/",
+ "duration": 118,
+ "id": "1246664",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "90s",
+    "darkpunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "09. Challenge",
+ "releasedate": "2015-07-05"
+}

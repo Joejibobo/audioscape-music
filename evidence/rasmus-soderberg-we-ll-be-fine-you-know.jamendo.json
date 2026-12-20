@@ -1,0 +1,36 @@
+{
+ "album_name": "All I Want Us To Know Pt.1",
+ "artist_name": "Rasmus Söderberg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1273421/mp32/",
+ "duration": 220,
+ "id": "1273421",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "We'll Be Fine, You Know",
+ "releasedate": "2015-09-16"
+}

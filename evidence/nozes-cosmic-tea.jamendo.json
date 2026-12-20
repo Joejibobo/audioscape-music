@@ -1,0 +1,27 @@
+{
+ "album_name": "Senseless",
+ "artist_name": "Nozes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1136934/mp32/",
+ "duration": 62,
+ "id": "1136934",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cosmic Tea",
+ "releasedate": "2014-07-18"
+}

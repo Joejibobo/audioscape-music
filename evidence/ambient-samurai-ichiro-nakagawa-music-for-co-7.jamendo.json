@@ -1,0 +1,34 @@
+{
+ "album_name": "For Cloud Of Absorbing   2015/9/27",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1280315/mp32/",
+ "duration": 427,
+ "id": "1280315",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "zoomr16"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Colors Of Fall",
+ "releasedate": "2015-10-10"
+}

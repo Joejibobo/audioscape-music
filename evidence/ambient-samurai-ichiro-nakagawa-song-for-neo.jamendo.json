@@ -1,0 +1,36 @@
+{
+ "album_name": "Urawa Ambient Music 2015/1/31 part 2 Comunale Urawa",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1195592/mp32/",
+ "duration": 128,
+ "id": "1195592",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "echo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Neon Signs Shining In  The Daytime",
+ "releasedate": "2015-02-13"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "For My Unborn Sister",
+ "artist_name": "Frrrok",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275949/mp32/",
+ "duration": 73,
+ "id": "1275949",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "avantgarde"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "div"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Verena [1984]",
+ "releasedate": "2015-09-24"
+}

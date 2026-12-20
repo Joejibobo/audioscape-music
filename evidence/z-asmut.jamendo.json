@@ -1,0 +1,36 @@
+{
+ "album_name": "Sound images IV",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1284999/mp32/",
+ "duration": 337,
+ "id": "1284999",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "neutral",
+    "ambiances"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Усталая природа",
+ "releasedate": "2015-10-24"
+}

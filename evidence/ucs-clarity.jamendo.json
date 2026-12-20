@@ -1,0 +1,35 @@
+{
+ "album_name": "Clarity",
+ "artist_name": "UCS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1284230/mp32/",
+ "duration": 360,
+ "id": "1284230",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "happy",
+    "abletonlive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "clarity",
+ "releasedate": "2015-11-05"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Nebula",
+ "artist_name": "Neocrey",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1115219/mp32/",
+ "duration": 156,
+ "id": "1115219",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "postrock"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nightwind",
+ "releasedate": "2014-03-30"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Полёт",
+ "artist_name": "Igor Baranovsky",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1284585/mp32/",
+ "duration": 422,
+ "id": "1284585",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "космос"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "К центру Вселенной",
+ "releasedate": "2015-10-23"
+}

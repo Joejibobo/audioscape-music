@@ -1,0 +1,37 @@
+{
+ "album_name": "Sound images IV",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1285021/mp32/",
+ "duration": 239,
+ "id": "1285021",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "lofi",
+    "electronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "nature",
+    "neutral",
+    "illbient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tribe of water",
+ "releasedate": "2015-10-24"
+}

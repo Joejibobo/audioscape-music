@@ -1,0 +1,36 @@
+{
+ "album_name": "Repackaged",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274444/mp32/",
+ "duration": 240,
+ "id": "1274444",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electropop",
+    "indie"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "fun",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "egoist",
+ "releasedate": "2015-09-19"
+}

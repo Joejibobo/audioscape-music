@@ -1,0 +1,32 @@
+{
+ "album_name": "Astrum",
+ "artist_name": "LenCar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1179246/mp32/",
+ "duration": 425,
+ "id": "1179246",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Cybernetic Life",
+ "releasedate": "2014-12-27"
+}

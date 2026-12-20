@@ -1,0 +1,35 @@
+{
+ "album_name": "Gettin` Wild",
+ "artist_name": "Ole Tunn",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1223823/mp32/",
+ "duration": 151,
+ "id": "1223823",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "neutral",
+    "poprck"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "07. ARLANDA",
+ "releasedate": "2015-04-26"
+}

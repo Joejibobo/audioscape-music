@@ -1,0 +1,41 @@
+{
+ "album_name": "Community",
+ "artist_name": "noaccordion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1279229/mp32/",
+ "duration": 272,
+ "id": "1279229",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "accordion"
+   ],
+   "vartags": [
+    "space",
+    "strange",
+    "neutral",
+    "mystic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Stellar Transmission",
+ "releasedate": "2015-10-06"
+}

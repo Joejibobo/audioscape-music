@@ -1,0 +1,37 @@
+{
+ "album_name": "Sweet Friday",
+ "artist_name": "howserg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1277167/mp32/",
+ "duration": 90,
+ "id": "1277167",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "happy",
+    "energetic",
+    "happeness"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fresh Morning",
+ "releasedate": "2015-09-29"
+}

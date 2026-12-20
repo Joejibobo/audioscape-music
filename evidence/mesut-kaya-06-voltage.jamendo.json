@@ -1,0 +1,34 @@
+{
+ "album_name": "Resistance",
+ "artist_name": "Mesut Kaya",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1246661/mp32/",
+ "duration": 206,
+ "id": "1246661",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "90s",
+    "darkpunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "06. Voltage",
+ "releasedate": "2015-07-05"
+}

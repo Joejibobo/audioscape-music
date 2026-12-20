@@ -1,0 +1,35 @@
+{
+ "album_name": "EON-PR - Review Of Trance 2015",
+ "artist_name": "EON-PR",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1285136/mp32/",
+ "duration": 250,
+ "id": "1285136",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "eonpr"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "EON-PR - Humor (Trance edit remont)",
+ "releasedate": "2015-10-25"
+}

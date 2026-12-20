@@ -1,0 +1,36 @@
+{
+ "album_name": "43°C",
+ "artist_name": "FREY",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275378/mp32/",
+ "duration": 192,
+ "id": "1275378",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "breakcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "maschine"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "TRAMADOL",
+ "releasedate": "2015-09-22"
+}

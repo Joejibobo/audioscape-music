@@ -1,0 +1,35 @@
+{
+ "album_name": "Star Meridian",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274554/mp32/",
+ "duration": 257,
+ "id": "1274554",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "bluesrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "action",
+    "neutral",
+    "gitarregesang"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The roads we choose",
+ "releasedate": "2015-09-19"
+}

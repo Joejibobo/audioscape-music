@@ -1,0 +1,33 @@
+{
+ "album_name": "Star Meridian",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274556/mp32/",
+ "duration": 300,
+ "id": "1274556",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "action",
+    "neutral",
+    "blueslent"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dance of the snowflakes",
+ "releasedate": "2015-09-19"
+}
