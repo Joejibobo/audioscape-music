@@ -1,0 +1,36 @@
+{
+ "album_name": "The Universe In A Clock  2015-6-13 part 2",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1242286/mp32/",
+ "duration": 189,
+ "id": "1242286",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "zoomr16"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Scenery Shaking In The Corner Of Dry World",
+ "releasedate": "2015-06-20"
+}

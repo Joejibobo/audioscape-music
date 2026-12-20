@@ -1,0 +1,37 @@
+{
+ "album_name": "Dark God",
+ "artist_name": "Brudywr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288213/mp32/",
+ "duration": 361,
+ "id": "1288213",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "blackmetal",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "sorrow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I Am To Feed The Shadows",
+ "releasedate": "2015-11-26"
+}

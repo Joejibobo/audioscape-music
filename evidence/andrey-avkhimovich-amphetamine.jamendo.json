@@ -1,0 +1,34 @@
+{
+ "album_name": "Uncovering Static",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1291330/mp32/",
+ "duration": 137,
+ "id": "1291330",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "amphetamine"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Amphetamine",
+ "releasedate": "2015-11-16"
+}

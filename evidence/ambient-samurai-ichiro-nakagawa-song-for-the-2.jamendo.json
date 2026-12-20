@@ -1,0 +1,36 @@
+{
+ "album_name": "Senses Fading Away -- 2015/5/17 at Urawa Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233294/mp32/",
+ "duration": 101,
+ "id": "1233294",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "nakagawa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For The Distance",
+ "releasedate": "2015-05-30"
+}

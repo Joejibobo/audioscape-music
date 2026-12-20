@@ -1,0 +1,32 @@
+{
+ "album_name": "Look At Me",
+ "artist_name": "enry",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1293487/mp32/",
+ "duration": 200,
+ "id": "1293487",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop",
+    "electropop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "tecnopop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Party Girl",
+ "releasedate": "2015-11-24"
+}

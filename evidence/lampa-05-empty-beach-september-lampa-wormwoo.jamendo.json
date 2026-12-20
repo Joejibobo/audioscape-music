@@ -1,0 +1,33 @@
+{
+ "album_name": "Wormwood",
+ "artist_name": "LAMPA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1174489/mp32/",
+ "duration": 190,
+ "id": "1174489",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "upbeat",
+    "easy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05-Empty beach.September - LAMPA - Wormwood (2014)",
+ "releasedate": "2014-12-16"
+}

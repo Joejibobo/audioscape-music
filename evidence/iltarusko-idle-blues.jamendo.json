@@ -1,0 +1,35 @@
+{
+ "album_name": "Heat Of Time",
+ "artist_name": "Iltarusko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1247093/mp32/",
+ "duration": 165,
+ "id": "1247093",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues",
+    "bluesrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Idle Blues",
+ "releasedate": "2015-07-02"
+}

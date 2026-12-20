@@ -1,0 +1,36 @@
+{
+ "album_name": "Konstantin Dugov - Following Thoughts",
+ "artist_name": "Konstantin Dugov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1286897/mp32/",
+ "duration": 180,
+ "id": "1286897",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "soft",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Imagination",
+ "releasedate": "2015-10-29"
+}

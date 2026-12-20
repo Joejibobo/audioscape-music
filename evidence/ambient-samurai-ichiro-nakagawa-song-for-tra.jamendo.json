@@ -1,0 +1,36 @@
+{
+ "album_name": "For Travelers Of Autonomy 2015-8-30-2 part 2 at Cat's Eye",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1272542/mp32/",
+ "duration": 136,
+ "id": "1272542",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "silentguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Traveler Of Autonomy",
+ "releasedate": "2015-09-18"
+}

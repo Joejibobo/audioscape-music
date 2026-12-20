@@ -1,0 +1,34 @@
+{
+ "album_name": "Brazilian Suite (1999)",
+ "artist_name": "Gabriel Garcea-Hofmann: MusicComposer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/129236/mp32/",
+ "duration": 82,
+ "id": "129236",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "bass",
+    "flute"
+   ],
+   "vartags": [
+    "sambacancao"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "OCSERF a.k.a. FRESCO (Gabriel Garcea-Hofmann, 1999)",
+ "releasedate": "2008-01-26"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Chakras",
+ "artist_name": "Depressive Motive",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1291877/mp32/",
+ "duration": 212,
+ "id": "1291877",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "chakras - Dollars",
+ "releasedate": "2015-11-18"
+}

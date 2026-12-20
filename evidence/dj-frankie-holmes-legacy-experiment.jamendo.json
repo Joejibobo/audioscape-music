@@ -1,0 +1,36 @@
+{
+ "album_name": "Various Songs",
+ "artist_name": "DJ Frankie Holmes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1287309/mp32/",
+ "duration": 80,
+ "id": "1287309",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "party",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Legacy Experiment",
+ "releasedate": "2015-10-31"
+}

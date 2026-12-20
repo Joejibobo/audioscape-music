@@ -1,0 +1,37 @@
+{
+ "album_name": "Standards",
+ "artist_name": "Eddy Retali",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1251803/mp32/",
+ "duration": 98,
+ "id": "1251803",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "bass",
+    "strings"
+   ],
+   "vartags": [
+    "improvisation",
+    "neutral",
+    "improvisations"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Shadow Of Your Smile",
+ "releasedate": "2015-07-19"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Life at War",
+ "artist_name": "Ant_DK",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1290627/mp32/",
+ "duration": 216,
+ "id": "1290627",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "action",
+    "sad",
+    "hate"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Napalm of hell",
+ "releasedate": "2015-11-12"
+}

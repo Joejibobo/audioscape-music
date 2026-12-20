@@ -1,0 +1,36 @@
+{
+ "album_name": "Live at Natsu-Fes 2 at What’s Up Uguisudani 2015/9/5",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274399/mp32/",
+ "duration": 61,
+ "id": "1274399",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "zoomr16"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Moving Over Time",
+ "releasedate": "2015-09-19"
+}

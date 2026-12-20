@@ -1,0 +1,34 @@
+{
+ "album_name": "The Fifth Race. Good and Evil.",
+ "artist_name": "Mark Subbotin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1290446/mp32/",
+ "duration": 245,
+ "id": "1290446",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "classicall"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spiritual Sphere",
+ "releasedate": "2015-11-11"
+}

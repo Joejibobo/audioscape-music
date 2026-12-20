@@ -1,0 +1,34 @@
+{
+ "album_name": "Urawa Ambient Music  2015-1-25 Part II　　浦和より",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1189636/mp32/",
+ "duration": 395,
+ "id": "1189636",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "echo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Urawa Ambient Music Part 2",
+ "releasedate": "2015-01-25"
+}

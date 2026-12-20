@@ -1,0 +1,39 @@
+{
+ "album_name": "Dark God",
+ "artist_name": "Brudywr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288214/mp32/",
+ "duration": 343,
+ "id": "1288214",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "blackmetal"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "sorrow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "When The Last Leaf Falls",
+ "releasedate": "2015-11-26"
+}

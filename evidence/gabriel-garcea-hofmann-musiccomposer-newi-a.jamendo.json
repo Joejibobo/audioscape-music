@@ -1,0 +1,36 @@
+{
+ "album_name": "Brazilian Suite (1999)",
+ "artist_name": "Gabriel Garcea-Hofmann: MusicComposer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/129235/mp32/",
+ "duration": 117,
+ "id": "129235",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "waltz"
+   ],
+   "instruments": [
+    "saxophone",
+    "guitar"
+   ],
+   "vartags": [
+    "choro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "NEWI a.k.a. WIEN (Gabriel Garcea-Hofmann, 1999)",
+ "releasedate": "2008-01-26"
+}

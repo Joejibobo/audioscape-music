@@ -1,0 +1,35 @@
+{
+ "album_name": "Streaming Of Music Of Streaming 2015/1/12",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1189186/mp32/",
+ "duration": 133,
+ "id": "1189186",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "echo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Gentle Voices Of Unknown People In the Crowd",
+ "releasedate": "2015-01-24"
+}

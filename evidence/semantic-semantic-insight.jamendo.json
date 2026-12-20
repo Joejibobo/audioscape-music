@@ -1,0 +1,36 @@
+{
+ "album_name": "semantic - spiritual insight",
+ "artist_name": "Semantic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1290234/mp32/",
+ "duration": 209,
+ "id": "1290234",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop",
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "tape"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "semantic - insight",
+ "releasedate": "2015-11-10"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Dans le vent",
+ "artist_name": "Lepellec dominique",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288290/mp32/",
+ "duration": 161,
+ "id": "1288290",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "celtic"
+   ],
+   "instruments": [
+    "harp",
+    "violin"
+   ],
+   "vartags": [
+    "ballad",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "7-AdraHarpe",
+ "releasedate": "2015-11-04"
+}

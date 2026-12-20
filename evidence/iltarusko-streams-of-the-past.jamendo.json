@@ -1,0 +1,35 @@
+{
+ "album_name": "Heat Of Time",
+ "artist_name": "Iltarusko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1247091/mp32/",
+ "duration": 283,
+ "id": "1247091",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues",
+    "bluesrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Streams Of The Past",
+ "releasedate": "2015-07-02"
+}

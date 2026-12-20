@@ -1,0 +1,36 @@
+{
+ "album_name": "Patrons' Selected Pieces - vol.1",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1289106/mp32/",
+ "duration": 209,
+ "id": "1289106",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dubstep"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "wooblebass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ice machine",
+ "releasedate": "2015-11-08"
+}

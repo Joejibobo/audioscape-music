@@ -1,0 +1,38 @@
+{
+ "album_name": "Dans le vent",
+ "artist_name": "Lepellec dominique",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288288/mp32/",
+ "duration": 270,
+ "id": "1288288",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "celtic"
+   ],
+   "instruments": [
+    "strings",
+    "harp"
+   ],
+   "vartags": [
+    "sad",
+    "ballade"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "9- C'est  parti",
+ "releasedate": "2015-11-04"
+}

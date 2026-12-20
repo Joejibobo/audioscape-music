@@ -1,0 +1,34 @@
+{
+ "album_name": "Wormwood",
+ "artist_name": "LAMPA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1174491/mp32/",
+ "duration": 197,
+ "id": "1174491",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02-Lizard.August - LAMPA - Wormwood (2014)",
+ "releasedate": "2014-12-16"
+}

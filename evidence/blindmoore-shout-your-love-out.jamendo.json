@@ -1,0 +1,35 @@
+{
+ "album_name": "The Labyrinth Of You",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288636/mp32/",
+ "duration": 276,
+ "id": "1288636",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "love",
+    "happy",
+    "emotional",
+    "shout"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shout Your Love Out",
+ "releasedate": "2015-11-06"
+}

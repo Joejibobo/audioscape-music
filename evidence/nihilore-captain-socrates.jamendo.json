@@ -1,0 +1,35 @@
+{
+ "album_name": "Titan",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266951/mp32/",
+ "duration": 304,
+ "id": "1266951",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "psytrance",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Captain Socrates",
+ "releasedate": "2015-08-24"
+}

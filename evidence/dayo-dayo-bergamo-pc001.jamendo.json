@@ -1,0 +1,34 @@
+{
+ "album_name": "Bermondsey Kitchen (PC001)",
+ "artist_name": "dayo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1291853/mp32/",
+ "duration": 236,
+ "id": "1291853",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "dayo - Bergamo (PC001)",
+ "releasedate": "2015-11-18"
+}

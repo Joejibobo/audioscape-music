@@ -1,0 +1,38 @@
+{
+ "album_name": "Dans le vent",
+ "artist_name": "Lepellec dominique",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288287/mp32/",
+ "duration": 97,
+ "id": "1288287",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "celtic"
+   ],
+   "instruments": [
+    "harp",
+    "violin"
+   ],
+   "vartags": [
+    "ballad",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "3- L'aventure de lavie",
+ "releasedate": "2015-11-04"
+}

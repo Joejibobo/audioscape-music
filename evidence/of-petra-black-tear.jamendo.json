@@ -1,0 +1,35 @@
+{
+ "album_name": "Of Petra",
+ "artist_name": "Of Petra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1245870/mp32/",
+ "duration": 293,
+ "id": "1245870",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "rock",
+    "progressiverock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "cinematic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Black Tear",
+ "releasedate": "2015-06-29"
+}

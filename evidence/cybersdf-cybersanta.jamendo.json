@@ -1,0 +1,37 @@
+{
+ "album_name": "Patrons' Selected Pieces - vol.1",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1289103/mp32/",
+ "duration": 218,
+ "id": "1289103",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dubstep"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "christmas",
+    "happy",
+    "tunes"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "CyberSANTA",
+ "releasedate": "2015-11-08"
+}

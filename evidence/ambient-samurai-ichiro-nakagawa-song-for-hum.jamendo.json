@@ -1,0 +1,32 @@
+{
+ "album_name": "\"Human Looper\" -- Music Called \"NAKAGAWA\" 2014/11/02 part 2 reco",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1165384/mp32/",
+ "duration": 186,
+ "id": "1165384",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Human Looper",
+ "releasedate": "2014-11-07"
+}

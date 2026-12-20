@@ -1,0 +1,37 @@
+{
+ "album_name": "Fl teste",
+ "artist_name": "Lipster",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1289361/mp32/",
+ "duration": 188,
+ "id": "1289361",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dub",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "instrmental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eletronica modificada (ruvian)",
+ "releasedate": "2015-11-09"
+}

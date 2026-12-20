@@ -1,0 +1,36 @@
+{
+ "album_name": "Dark God",
+ "artist_name": "Brudywr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288203/mp32/",
+ "duration": 277,
+ "id": "1288203",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "lofi",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark God",
+ "releasedate": "2015-11-26"
+}

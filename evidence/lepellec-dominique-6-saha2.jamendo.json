@@ -1,0 +1,38 @@
+{
+ "album_name": "Dans le vent",
+ "artist_name": "Lepellec dominique",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1288289/mp32/",
+ "duration": 282,
+ "id": "1288289",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "celtic"
+   ],
+   "instruments": [
+    "violin"
+   ],
+   "vartags": [
+    "ballad",
+    "sad",
+    "harpmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "6-Saha2",
+ "releasedate": "2015-11-04"
+}

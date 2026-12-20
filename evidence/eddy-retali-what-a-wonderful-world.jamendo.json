@@ -1,0 +1,38 @@
+{
+ "album_name": "Standards",
+ "artist_name": "Eddy Retali",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1251808/mp32/",
+ "duration": 112,
+ "id": "1251808",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "jazz"
+   ],
+   "instruments": [
+    "bass",
+    "strings"
+   ],
+   "vartags": [
+    "improvisation",
+    "neutral",
+    "interpretation"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "What A Wonderful World",
+ "releasedate": "2015-07-19"
+}

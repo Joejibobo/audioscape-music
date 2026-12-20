@@ -1,0 +1,38 @@
+{
+ "album_name": "Electric trips",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1290864/mp32/",
+ "duration": 118,
+ "id": "1290864",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "housemix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Go away...",
+ "releasedate": "2015-11-13"
+}
