@@ -1,0 +1,32 @@
+{
+ "album_name": "Experiments at the Edge of Time",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112768/mp32/",
+ "duration": 298,
+ "id": "112768",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Off Her Lips",
+ "releasedate": "2007-11-30"
+}

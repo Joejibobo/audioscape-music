@@ -1,0 +1,36 @@
+{
+ "album_name": "Synthésic remasterisé vol 3",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304438/mp32/",
+ "duration": 243,
+ "id": "1304438",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chansonfrancaise"
+   ],
+   "instruments": [
+    "synthetiseurs"
+   ],
+   "vartags": [
+    "cubase"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Aimer comme autrefois",
+ "releasedate": "2015-12-31"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Thiago",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1302352/mp32/",
+ "duration": 200,
+ "id": "1302352",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Thiago",
+ "releasedate": "2015-12-23"
+}

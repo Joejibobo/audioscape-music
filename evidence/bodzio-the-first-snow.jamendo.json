@@ -1,0 +1,35 @@
+{
+ "album_name": "chill",
+ "artist_name": "BODZIO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1299521/mp32/",
+ "duration": 210,
+ "id": "1299521",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "neutral",
+    "electonic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The first snow",
+ "releasedate": "2015-12-15"
+}

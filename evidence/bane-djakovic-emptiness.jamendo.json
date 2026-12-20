@@ -1,0 +1,35 @@
+{
+ "album_name": "NEW WORLD",
+ "artist_name": "Bane Djakovic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1305047/mp32/",
+ "duration": 147,
+ "id": "1305047",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "newworld"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Emptiness",
+ "releasedate": "2016-01-02"
+}

@@ -1,0 +1,29 @@
+{
+ "album_name": "10 minutes",
+ "artist_name": "Benjamin Grassineau",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/130440/mp32/",
+ "duration": 65,
+ "id": "130440",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "La vendetta a mal tourné",
+ "releasedate": "2008-01-30"
+}

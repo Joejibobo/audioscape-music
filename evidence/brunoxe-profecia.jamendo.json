@@ -1,0 +1,38 @@
+{
+ "album_name": "7DE",
+ "artist_name": "BrunoXe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1172479/mp32/",
+ "duration": 86,
+ "id": "1172479",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "electronica"
+   ],
+   "instruments": [
+    "strings",
+    "orchestra"
+   ],
+   "vartags": [
+    "neutral",
+    "chorus"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Profecia",
+ "releasedate": "2014-12-10"
+}

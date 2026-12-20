@@ -1,0 +1,35 @@
+{
+ "album_name": "psycho calm",
+ "artist_name": "BODZIO",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1300021/mp32/",
+ "duration": 199,
+ "id": "1300021",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the weary face",
+ "releasedate": "2015-12-17"
+}

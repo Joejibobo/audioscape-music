@@ -1,0 +1,36 @@
+{
+ "album_name": "Synthésic remasterisé vol 3",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304443/mp32/",
+ "duration": 288,
+ "id": "1304443",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "chansonfrancaise"
+   ],
+   "instruments": [
+    "synthetiseurs"
+   ],
+   "vartags": [
+    "cubase"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "L amitIé 1994",
+ "releasedate": "2015-12-31"
+}

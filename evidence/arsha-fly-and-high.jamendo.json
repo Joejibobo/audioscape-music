@@ -1,0 +1,38 @@
+{
+ "album_name": "Down and High",
+ "artist_name": "Arsha",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1272857/mp32/",
+ "duration": 96,
+ "id": "1272857",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "alternativerock"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "peaceful",
+    "happy",
+    "relaxingchill"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fly and high",
+ "releasedate": "2015-09-13"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "In the Flowers Shade",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1303034/mp32/",
+ "duration": 264,
+ "id": "1303034",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral",
+    "without"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lost Without You",
+ "releasedate": "2015-12-26"
+}

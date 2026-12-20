@@ -1,0 +1,32 @@
+{
+ "album_name": "Etudes for String orchestra and piano",
+ "artist_name": "Behrang Shegarfkar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1243080/mp32/",
+ "duration": 90,
+ "id": "1243080",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "atmosheric"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Etude 5",
+ "releasedate": "2015-06-21"
+}

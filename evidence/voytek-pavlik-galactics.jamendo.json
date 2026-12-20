@@ -1,0 +1,33 @@
+{
+ "album_name": "Outer Space",
+ "artist_name": "Voytek Pavlik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1024475/mp32/",
+ "duration": 280,
+ "id": "1024475",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Galactics",
+ "releasedate": "2013-04-08"
+}

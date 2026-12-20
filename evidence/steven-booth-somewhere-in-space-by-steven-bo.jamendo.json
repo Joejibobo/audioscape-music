@@ -1,0 +1,27 @@
+{
+ "album_name": "MAGIX MUSIC RE-VISITED 2004 [volume 3]",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1091416/mp32/",
+ "duration": 273,
+ "id": "1091416",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Somewhere In Space by Steven Booth",
+ "releasedate": "2013-12-30"
+}

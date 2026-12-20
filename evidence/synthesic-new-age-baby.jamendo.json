@@ -1,0 +1,33 @@
+{
+ "album_name": "Synthésic remasterisé vol 2",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1303856/mp32/",
+ "duration": 368,
+ "id": "1303856",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "synthtiseur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "New age baby",
+ "releasedate": "2015-12-30"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Synthésic remasterisé vol 2",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1303860/mp32/",
+ "duration": 223,
+ "id": "1303860",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "synthtiseur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Show biz succes",
+ "releasedate": "2015-12-30"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Straw Fields",
+ "artist_name": "Rolemusic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1150777/mp32/",
+ "duration": 142,
+ "id": "1150777",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "8bits"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Poppies",
+ "releasedate": "2014-09-03"
+}

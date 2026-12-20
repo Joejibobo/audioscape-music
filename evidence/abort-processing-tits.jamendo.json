@@ -1,0 +1,36 @@
+{
+ "album_name": "Thunderline",
+ "artist_name": "Abort Processing",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304541/mp32/",
+ "duration": 172,
+ "id": "1304541",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk",
+    "ska"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tits",
+ "releasedate": "2015-12-31"
+}

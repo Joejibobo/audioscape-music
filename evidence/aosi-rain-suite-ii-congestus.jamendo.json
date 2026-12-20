@@ -1,0 +1,35 @@
+{
+ "album_name": "2.0",
+ "artist_name": "Aosi",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1248537/mp32/",
+ "duration": 479,
+ "id": "1248537",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "soft",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rain Suite II: Congestus",
+ "releasedate": "2015-07-07"
+}

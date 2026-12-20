@@ -1,0 +1,33 @@
+{
+ "album_name": "Straw Fields",
+ "artist_name": "Rolemusic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1150776/mp32/",
+ "duration": 113,
+ "id": "1150776",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "8bits"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Yellow Dust",
+ "releasedate": "2014-09-03"
+}

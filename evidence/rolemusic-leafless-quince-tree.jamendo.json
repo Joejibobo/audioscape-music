@@ -1,0 +1,33 @@
+{
+ "album_name": "Straw Fields",
+ "artist_name": "Rolemusic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1150774/mp32/",
+ "duration": 195,
+ "id": "1150774",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "8bits"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Leafless Quince Tree",
+ "releasedate": "2014-09-03"
+}

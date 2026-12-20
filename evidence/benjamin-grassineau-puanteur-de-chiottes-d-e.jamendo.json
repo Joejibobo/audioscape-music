@@ -1,0 +1,29 @@
+{
+ "album_name": "10 minutes",
+ "artist_name": "Benjamin Grassineau",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/130453/mp32/",
+ "duration": 182,
+ "id": "130453",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Puanteur de chiottes d'égouts de merdes de biques de tampax usagés",
+ "releasedate": "2008-01-30"
+}

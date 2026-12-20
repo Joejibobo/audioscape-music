@@ -1,0 +1,34 @@
+{
+ "album_name": "Synthésic remasterisé vol 2",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304113/mp32/",
+ "duration": 236,
+ "id": "1304113",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthetiseurs"
+   ],
+   "vartags": [
+    "cubase"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Boy",
+ "releasedate": "2015-12-30"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Detached EP",
+ "artist_name": "ERRL",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304538/mp32/",
+ "duration": 208,
+ "id": "1304538",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "orchestrall"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Taurus",
+ "releasedate": "2015-12-31"
+}

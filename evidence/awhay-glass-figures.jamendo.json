@@ -1,0 +1,36 @@
+{
+ "album_name": "Forget",
+ "artist_name": "Awhay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1285975/mp32/",
+ "duration": 198,
+ "id": "1285975",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "piano",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Glass Figures",
+ "releasedate": "2015-11-04"
+}

@@ -1,0 +1,32 @@
+{
+ "album_name": "Experiments at the Edge of Time",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112716/mp32/",
+ "duration": 345,
+ "id": "112716",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Candle Flicker",
+ "releasedate": "2007-11-30"
+}

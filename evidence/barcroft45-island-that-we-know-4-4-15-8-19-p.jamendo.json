@@ -1,0 +1,36 @@
+{
+ "album_name": "Island That We Know",
+ "artist_name": "Barcroft45",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1217416/mp32/",
+ "duration": 109,
+ "id": "1217416",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Island That We Know - 4_4_15, 8.19 PM",
+ "releasedate": "2015-04-07"
+}

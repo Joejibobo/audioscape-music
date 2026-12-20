@@ -1,0 +1,29 @@
+{
+ "album_name": "10 minutes",
+ "artist_name": "Benjamin Grassineau",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/130442/mp32/",
+ "duration": 62,
+ "id": "130442",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Evasion sonore",
+ "releasedate": "2008-01-30"
+}

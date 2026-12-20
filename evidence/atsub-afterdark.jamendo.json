@@ -1,0 +1,31 @@
+{
+ "album_name": "L'heure bleue",
+ "artist_name": "Atsub",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1080902/mp32/",
+ "duration": 294,
+ "id": "1080902",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "idm",
+    "ambient",
+    "glitch"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Afterdark",
+ "releasedate": "2013-11-18"
+}

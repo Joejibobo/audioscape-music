@@ -1,0 +1,35 @@
+{
+ "album_name": "Memories",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1232772/mp32/",
+ "duration": 208,
+ "id": "1232772",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "dark",
+    "neutral",
+    "kindness"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Kindness Of The Night",
+ "releasedate": "2015-05-22"
+}

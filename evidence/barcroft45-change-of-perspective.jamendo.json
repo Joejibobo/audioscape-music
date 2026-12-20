@@ -1,0 +1,35 @@
+{
+ "album_name": "Island That We Know",
+ "artist_name": "Barcroft45",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1218179/mp32/",
+ "duration": 102,
+ "id": "1218179",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "developmenta"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Change of Perspective",
+ "releasedate": "2015-04-07"
+}

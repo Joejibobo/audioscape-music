@@ -1,0 +1,36 @@
+{
+ "album_name": "In the Flowers Shade",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1303037/mp32/",
+ "duration": 219,
+ "id": "1303037",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "nature",
+    "neutral",
+    "out"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Our First Winter",
+ "releasedate": "2015-12-26"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Colours EP",
+ "artist_name": "Neocrey",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1115209/mp32/",
+ "duration": 168,
+ "id": "1115209",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [
+    "synthesizer",
+    "classicalguitar"
+   ],
+   "vartags": [
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eat beat",
+ "releasedate": "2014-03-30"
+}

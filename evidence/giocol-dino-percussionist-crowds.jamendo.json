@@ -1,0 +1,37 @@
+{
+ "album_name": "devil in the ciaccarella",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1303966/mp32/",
+ "duration": 196,
+ "id": "1303966",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [
+    "drummachine",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "drumming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dino percussionist crowds",
+ "releasedate": "2015-12-29"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Synthésic remasterisé vol 3",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304442/mp32/",
+ "duration": 428,
+ "id": "1304442",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthetiseurs"
+   ],
+   "vartags": [
+    "happy",
+    "boitearythme"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Internity 1999",
+ "releasedate": "2015-12-31"
+}

@@ -1,0 +1,32 @@
+{
+ "album_name": "Experiments at the Edge of Time",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112765/mp32/",
+ "duration": 157,
+ "id": "112765",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Summer Longings",
+ "releasedate": "2007-11-30"
+}

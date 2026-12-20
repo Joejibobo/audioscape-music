@@ -1,0 +1,38 @@
+{
+ "album_name": "In the Flowers Shade",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1303035/mp32/",
+ "duration": 157,
+ "id": "1303035",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "piano",
+    "electricpiano"
+   ],
+   "vartags": [
+    "neutral",
+    "rhode"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cup of Tea",
+ "releasedate": "2015-12-26"
+}

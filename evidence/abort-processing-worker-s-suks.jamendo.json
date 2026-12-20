@@ -1,0 +1,36 @@
+{
+ "album_name": "Thunderline",
+ "artist_name": "Abort Processing",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304542/mp32/",
+ "duration": 168,
+ "id": "1304542",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "workers"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Worker's suks",
+ "releasedate": "2015-12-31"
+}
