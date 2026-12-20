@@ -1,0 +1,38 @@
+{
+ "album_name": "Fate",
+ "artist_name": "Windpearl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1267164/mp32/",
+ "duration": 349,
+ "id": "1267164",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "sad",
+    "guitaresélectriques"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Winternight",
+ "releasedate": "2015-08-24"
+}

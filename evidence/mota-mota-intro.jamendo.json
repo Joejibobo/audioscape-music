@@ -1,0 +1,34 @@
+{
+ "album_name": "the Astronaut",
+ "artist_name": "MOTA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1272656/mp32/",
+ "duration": 154,
+ "id": "1272656",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "top100"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "MOTA - Intro",
+ "releasedate": "2015-09-13"
+}

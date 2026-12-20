@@ -1,0 +1,36 @@
+{
+ "album_name": "Eletronic vol.1",
+ "artist_name": "DJ Mircomix",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233327/mp32/",
+ "duration": 236,
+ "id": "1233327",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "eurodance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "dreamy",
+    "instrmental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Look in the sky",
+ "releasedate": "2015-05-24"
+}

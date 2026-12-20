@@ -1,0 +1,36 @@
+{
+ "album_name": "Yonaelecro",
+ "artist_name": "Yonael",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265798/mp32/",
+ "duration": 143,
+ "id": "1265798",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "oriental",
+    "acidhouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "batteries"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Oriental",
+ "releasedate": "2015-08-19"
+}

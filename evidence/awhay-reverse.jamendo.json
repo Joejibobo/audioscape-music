@@ -1,0 +1,34 @@
+{
+ "album_name": "Unanimous Mind",
+ "artist_name": "Awhay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266629/mp32/",
+ "duration": 128,
+ "id": "1266629",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "ambience"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reverse",
+ "releasedate": "2015-08-22"
+}

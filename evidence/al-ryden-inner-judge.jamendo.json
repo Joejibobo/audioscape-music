@@ -1,0 +1,35 @@
+{
+ "album_name": "ART ROCK Ten years later",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1241011/mp32/",
+ "duration": 458,
+ "id": "1241011",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "action",
+    "neutral",
+    "gitarrevsbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "inner judge",
+ "releasedate": "2015-06-15"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Titan",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266960/mp32/",
+ "duration": 252,
+ "id": "1266960",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "trippy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Dining Dead",
+ "releasedate": "2015-08-24"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "the Astronaut",
+ "artist_name": "MOTA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1272658/mp32/",
+ "duration": 338,
+ "id": "1272658",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "underground"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "MOTA - Underground",
+ "releasedate": "2015-09-13"
+}

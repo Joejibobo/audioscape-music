@@ -1,0 +1,39 @@
+{
+ "album_name": "etSitara",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/118255/mp32/",
+ "duration": 466,
+ "id": "118255",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "violin"
+   ],
+   "vartags": [
+    "space",
+    "neutral",
+    "requiem"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "mRat",
+ "releasedate": "2007-12-18"
+}

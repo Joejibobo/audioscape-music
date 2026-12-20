@@ -1,0 +1,40 @@
+{
+ "album_name": "Searching for a Note",
+ "artist_name": "Innocence Theory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210753/mp32/",
+ "duration": 205,
+ "id": "1210753",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock",
+    "downtempo",
+    "darkambient"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "space",
+    "soft",
+    "dark",
+    "sad",
+    "delay"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Blissfully Trapped in Solitude",
+ "releasedate": "2015-03-23"
+}

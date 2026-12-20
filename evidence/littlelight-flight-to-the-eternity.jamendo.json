@@ -1,0 +1,34 @@
+{
+ "album_name": "Minimal Background Music EP",
+ "artist_name": "LittleLight",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1035290/mp32/",
+ "duration": 193,
+ "id": "1035290",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "scifi",
+    "backgroundmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flight To The Eternity",
+ "releasedate": "2013-05-22"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "White Wings of Hope",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1244486/mp32/",
+ "duration": 266,
+ "id": "1244486",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "neutral",
+    "gitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Holidays that is always with you",
+ "releasedate": "2015-06-25"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Yonael Patch",
+ "artist_name": "Yonael",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266512/mp32/",
+ "duration": 188,
+ "id": "1266512",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "effets"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "U Metal 2 again",
+ "releasedate": "2015-08-23"
+}

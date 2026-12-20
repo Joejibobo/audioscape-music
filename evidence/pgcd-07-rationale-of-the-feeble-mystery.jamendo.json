@@ -1,0 +1,37 @@
+{
+ "album_name": "A Primer Describing Exotic Feats",
+ "artist_name": "Pgcd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266140/mp32/",
+ "duration": 277,
+ "id": "1266140",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop",
+    "gothic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "philosophy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "07. Rationale of the Feeble Mystery",
+ "releasedate": "2015-08-30"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Titan",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266961/mp32/",
+ "duration": 141,
+ "id": "1266961",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "ambient",
+    "chamber"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Aquamarine, My Distant Blue",
+ "releasedate": "2015-08-24"
+}

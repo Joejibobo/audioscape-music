@@ -1,0 +1,27 @@
+{
+ "album_name": "Prana",
+ "artist_name": "Good kit",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1064137/mp32/",
+ "duration": 376,
+ "id": "1064137",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "nigth of star",
+ "releasedate": "2013-09-18"
+}

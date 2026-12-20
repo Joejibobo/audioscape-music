@@ -1,0 +1,34 @@
+{
+ "album_name": "Grindcore",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1270137/mp32/",
+ "duration": 65,
+ "id": "1270137",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "freejazz",
+    "avantgarde"
+   ],
+   "instruments": [],
+   "vartags": [
+    "improvisation",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "My guitas is a guitar",
+ "releasedate": "2015-09-04"
+}

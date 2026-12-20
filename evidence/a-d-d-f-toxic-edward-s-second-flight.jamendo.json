@@ -1,0 +1,36 @@
+{
+ "album_name": "Dwaine, Edward, and Planes",
+ "artist_name": "A-D-D-F_Toxic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1267720/mp32/",
+ "duration": 72,
+ "id": "1267720",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "epic",
+    "neutral",
+    "midi"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Edward's Second Flight",
+ "releasedate": "2015-08-27"
+}

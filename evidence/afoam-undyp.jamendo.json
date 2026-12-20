@@ -1,0 +1,35 @@
+{
+ "album_name": "byn",
+ "artist_name": "afoam",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266171/mp32/",
+ "duration": 182,
+ "id": "1266171",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "303"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "undyp",
+ "releasedate": "2015-08-20"
+}

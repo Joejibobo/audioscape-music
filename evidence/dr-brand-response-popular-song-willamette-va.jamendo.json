@@ -1,0 +1,26 @@
+{
+ "album_name": "Planet Heeler",
+ "artist_name": "dR-Brand",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1158894/mp32/",
+ "duration": 156,
+ "id": "1158894",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Response -Popular Song- (Willamette Valley Angels)",
+ "releasedate": "2014-10-06"
+}

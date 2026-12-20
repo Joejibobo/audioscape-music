@@ -1,0 +1,36 @@
+{
+ "album_name": "Fate",
+ "artist_name": "Windpearl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1267148/mp32/",
+ "duration": 319,
+ "id": "1267148",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Ages",
+ "releasedate": "2015-08-24"
+}

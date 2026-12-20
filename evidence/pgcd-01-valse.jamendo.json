@@ -1,0 +1,38 @@
+{
+ "album_name": "Never came for me",
+ "artist_name": "Pgcd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1273175/mp32/",
+ "duration": 220,
+ "id": "1273175",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "spiritual",
+    "sad",
+    "melancholic",
+    "dvorak"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "01. Valse",
+ "releasedate": "2015-09-15"
+}

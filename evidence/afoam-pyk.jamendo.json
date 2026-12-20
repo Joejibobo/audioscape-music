@@ -1,0 +1,35 @@
+{
+ "album_name": "byn",
+ "artist_name": "afoam",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266169/mp32/",
+ "duration": 209,
+ "id": "1266169",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "303"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "pyk",
+ "releasedate": "2015-08-20"
+}

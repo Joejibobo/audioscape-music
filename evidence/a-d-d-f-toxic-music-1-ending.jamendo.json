@@ -1,0 +1,34 @@
+{
+ "album_name": "Pinkoo",
+ "artist_name": "A-D-D-F_Toxic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1267721/mp32/",
+ "duration": 226,
+ "id": "1267721",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "videogame",
+    "neutral",
+    "midi"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music 1 (Ending)",
+ "releasedate": "2015-08-27"
+}

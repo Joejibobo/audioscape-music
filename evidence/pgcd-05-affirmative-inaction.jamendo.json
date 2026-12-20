@@ -1,0 +1,36 @@
+{
+ "album_name": "Never came for me",
+ "artist_name": "Pgcd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1273173/mp32/",
+ "duration": 285,
+ "id": "1273173",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "disco",
+    "idm",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "neutral",
+    "repetitive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05. Affirmative inaction",
+ "releasedate": "2015-09-15"
+}

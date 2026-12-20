@@ -1,0 +1,36 @@
+{
+ "album_name": "Yonael Patch",
+ "artist_name": "Yonael",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266816/mp32/",
+ "duration": 82,
+ "id": "1266816",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "synthesizer",
+    "harpsichord"
+   ],
+   "vartags": [
+    "neutral",
+    "synthes"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Premier essai Classical gwenbird",
+ "releasedate": "2015-08-23"
+}
