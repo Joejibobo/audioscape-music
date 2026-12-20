@@ -1,0 +1,40 @@
+{
+ "album_name": "QED (Quantum Electro Dynamics)",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264126/mp32/",
+ "duration": 355,
+ "id": "1264126",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "strings",
+    "synthesizer"
+   ],
+   "vartags": [
+    "crime",
+    "mystery",
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Towards To Me",
+ "releasedate": "2015-08-13"
+}

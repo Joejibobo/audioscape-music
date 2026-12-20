@@ -1,0 +1,35 @@
+{
+ "album_name": "Silver Disc",
+ "artist_name": "Whyman Productions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1224614/mp32/",
+ "duration": 86,
+ "id": "1224614",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "bassguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Silver_Disc",
+ "releasedate": "2015-04-28"
+}

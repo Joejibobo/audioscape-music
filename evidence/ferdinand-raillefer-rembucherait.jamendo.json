@@ -1,0 +1,36 @@
+{
+ "album_name": "arginine-méthylais",
+ "artist_name": "Ferdinand Raillefer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1259620/mp32/",
+ "duration": 237,
+ "id": "1259620",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock",
+    "lofi",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "nature",
+    "happy",
+    "washer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "rembucherait",
+ "releasedate": "2015-08-08"
+}

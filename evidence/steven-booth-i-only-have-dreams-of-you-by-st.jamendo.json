@@ -1,0 +1,27 @@
+{
+ "album_name": "JOYZ OF MAGIX",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1122845/mp32/",
+ "duration": 202,
+ "id": "1122845",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I Only Have Dreams of You by Steven Booth",
+ "releasedate": "2014-04-29"
+}

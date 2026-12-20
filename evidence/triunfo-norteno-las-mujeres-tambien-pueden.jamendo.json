@@ -1,0 +1,27 @@
+{
+ "album_name": "besitos",
+ "artist_name": "triunfo norteño",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1048214/mp32/",
+ "duration": 134,
+ "id": "1048214",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Las mujeres tambien pueden",
+ "releasedate": "2013-07-16"
+}

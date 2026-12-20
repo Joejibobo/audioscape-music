@@ -1,0 +1,39 @@
+{
+ "album_name": "Simple Faith",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1263194/mp32/",
+ "duration": 142,
+ "id": "1263194",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "xylophone",
+    "synthesizer"
+   ],
+   "vartags": [
+    "film",
+    "children",
+    "dreamy",
+    "motivational"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bajo la Luna y el Sol",
+ "releasedate": "2015-08-12"
+}

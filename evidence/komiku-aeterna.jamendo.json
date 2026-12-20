@@ -1,0 +1,36 @@
+{
+ "album_name": "It is time for Adventure",
+ "artist_name": "Komiku",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1262518/mp32/",
+ "duration": 210,
+ "id": "1262518",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "lofi",
+    "filmscore"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Aeterna",
+ "releasedate": "2015-08-12"
+}

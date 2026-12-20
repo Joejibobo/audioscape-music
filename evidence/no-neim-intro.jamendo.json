@@ -1,0 +1,33 @@
+{
+ "album_name": "Después Del Apokalipsis",
+ "artist_name": "NO NEIM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264781/mp32/",
+ "duration": 72,
+ "id": "1264781",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "noneim"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Intro",
+ "releasedate": "2015-08-15"
+}

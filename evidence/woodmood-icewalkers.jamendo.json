@@ -1,0 +1,39 @@
+{
+ "album_name": "Swalestrider",
+ "artist_name": "WooDMooD",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233737/mp32/",
+ "duration": 389,
+ "id": "1233737",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "idm",
+    "ambient"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "horror",
+    "dark",
+    "sad",
+    "powerlead"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Icewalkers",
+ "releasedate": "2015-05-25"
+}

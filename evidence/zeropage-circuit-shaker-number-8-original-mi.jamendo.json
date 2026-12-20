@@ -1,0 +1,36 @@
+{
+ "album_name": "Circuit Shaker 2",
+ "artist_name": "Zeropage",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1135293/mp32/",
+ "duration": 368,
+ "id": "1135293",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "sampler",
+    "synthesizer"
+   ],
+   "vartags": [
+    "performance"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Circuit Shaker - Number 8 (Original Mix)",
+ "releasedate": "2014-07-07"
+}

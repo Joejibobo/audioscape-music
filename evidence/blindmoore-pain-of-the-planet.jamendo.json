@@ -1,0 +1,33 @@
+{
+ "album_name": "Memories",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1232774/mp32/",
+ "duration": 150,
+ "id": "1232774",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "planet"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pain Of The Planet",
+ "releasedate": "2015-05-22"
+}

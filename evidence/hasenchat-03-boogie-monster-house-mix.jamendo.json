@@ -1,0 +1,37 @@
+{
+ "album_name": "Techno Trax - Episode 6",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1246318/mp32/",
+ "duration": 472,
+ "id": "1246318",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "boogie"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 Boogie Monster ( House Mix )",
+ "releasedate": "2015-06-30"
+}

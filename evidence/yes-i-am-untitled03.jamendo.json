@@ -1,0 +1,27 @@
+{
+ "album_name": "Letters to Shereen ",
+ "artist_name": "Yes, I am",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1026729/mp32/",
+ "duration": 479,
+ "id": "1026729",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "untitled03",
+ "releasedate": "2013-04-15"
+}

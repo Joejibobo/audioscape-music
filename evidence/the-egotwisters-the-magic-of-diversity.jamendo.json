@@ -1,0 +1,27 @@
+{
+ "album_name": "The Truth doesn't need Advertisement",
+ "artist_name": "The EGOTWISTERs",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1025546/mp32/",
+ "duration": 227,
+ "id": "1025546",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Magic of Diversity",
+ "releasedate": "2013-04-11"
+}

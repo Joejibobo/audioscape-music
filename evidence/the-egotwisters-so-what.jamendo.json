@@ -1,0 +1,27 @@
+{
+ "album_name": "Limon se Lima con Rima",
+ "artist_name": "The EGOTWISTERs",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1073823/mp32/",
+ "duration": 185,
+ "id": "1073823",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "So What",
+ "releasedate": "2013-10-23"
+}

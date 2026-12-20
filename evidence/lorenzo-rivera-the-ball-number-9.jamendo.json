@@ -1,0 +1,38 @@
+{
+ "album_name": "LAS ESTRELLAS DEL VERANO",
+ "artist_name": "LORENZO RIVERA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265505/mp32/",
+ "duration": 250,
+ "id": "1265505",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "neutral",
+    "sintetizer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The ball number 9",
+ "releasedate": "2015-08-17"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Silver Disc",
+ "artist_name": "Whyman Productions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1224615/mp32/",
+ "duration": 75,
+ "id": "1224615",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "bassguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Could_Be_I_Think",
+ "releasedate": "2015-04-28"
+}

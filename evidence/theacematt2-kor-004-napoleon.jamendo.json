@@ -1,0 +1,27 @@
+{
+ "album_name": "Blu",
+ "artist_name": "Theacematt2",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1171772/mp32/",
+ "duration": 130,
+ "id": "1171772",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "KOR 004 - Napoleon",
+ "releasedate": "2014-12-07"
+}

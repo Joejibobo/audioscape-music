@@ -1,0 +1,34 @@
+{
+ "album_name": "Корова-live/Corova-live/Cow-live 2014",
+ "artist_name": "БЕЛЫЕ КРЫЛЬЯ/WHITE WINGS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1219334/mp32/",
+ "duration": 368,
+ "id": "1219334",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Плавится лёд/Plavitsa lyod/Ice is fusing",
+ "releasedate": "2015-04-10"
+}

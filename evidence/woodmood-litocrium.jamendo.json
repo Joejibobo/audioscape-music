@@ -1,0 +1,35 @@
+{
+ "album_name": "Swalestrider",
+ "artist_name": "WooDMooD",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233738/mp32/",
+ "duration": 258,
+ "id": "1233738",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "granular"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Litocrium",
+ "releasedate": "2015-05-25"
+}

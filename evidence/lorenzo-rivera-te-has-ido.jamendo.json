@@ -1,0 +1,40 @@
+{
+ "album_name": "LAS ESTRELLAS DEL VERANO",
+ "artist_name": "LORENZO RIVERA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265538/mp32/",
+ "duration": 312,
+ "id": "1265538",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "es",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "90s",
+    "sad",
+    "sintetizadores"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Te has ido",
+ "releasedate": "2015-08-17"
+}

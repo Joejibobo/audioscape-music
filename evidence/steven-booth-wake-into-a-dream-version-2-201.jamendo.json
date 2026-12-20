@@ -1,0 +1,27 @@
+{
+ "album_name": "SECRETS OF THE LOCKER",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1085682/mp32/",
+ "duration": 143,
+ "id": "1085682",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wake Into A Dream (Version 2) (2013) by Steven Booth",
+ "releasedate": "2013-12-08"
+}

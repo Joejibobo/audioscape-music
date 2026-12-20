@@ -1,0 +1,27 @@
+{
+ "album_name": "Collapse Into Chaos",
+ "artist_name": "The Stemp",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1016783/mp32/",
+ "duration": 114,
+ "id": "1016783",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Destruction",
+ "releasedate": "2013-03-19"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Blu",
+ "artist_name": "Theacematt2",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1171779/mp32/",
+ "duration": 123,
+ "id": "1171779",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "132 - mildly assembled",
+ "releasedate": "2014-12-07"
+}

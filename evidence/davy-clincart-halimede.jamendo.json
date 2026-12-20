@@ -1,0 +1,36 @@
+{
+ "album_name": "OMNIESSENCE",
+ "artist_name": "Davy Clincart",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1172812/mp32/",
+ "duration": 316,
+ "id": "1172812",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "trippy",
+    "spacemusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Halimede",
+ "releasedate": "2014-12-12"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Breathe EP",
+ "artist_name": "twick prod.",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1243520/mp32/",
+ "duration": 314,
+ "id": "1243520",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [],
+   "vartags": [
+    "drumnbase"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "RL Grime & What So Not – Tell Me (twick Edit)",
+ "releasedate": "2015-06-23"
+}

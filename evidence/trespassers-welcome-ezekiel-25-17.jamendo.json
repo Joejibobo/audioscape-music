@@ -1,0 +1,27 @@
+{
+ "album_name": "Ode to Rusty",
+ "artist_name": "Trespassers Welcome",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1094013/mp32/",
+ "duration": 218,
+ "id": "1094013",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ezekiel 25-17",
+ "releasedate": "2014-01-08"
+}

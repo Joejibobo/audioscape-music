@@ -1,0 +1,36 @@
+{
+ "album_name": "Music from Bottle Rocket Gaming's M-80 Server",
+ "artist_name": "A-D-D-F_Toxic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1252458/mp32/",
+ "duration": 62,
+ "id": "1252458",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "videogame",
+    "neutral",
+    "experimntl"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mutant Creeper Battle (Extended)",
+ "releasedate": "2015-07-18"
+}

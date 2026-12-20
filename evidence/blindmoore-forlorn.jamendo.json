@@ -1,0 +1,35 @@
+{
+ "album_name": "Sorrow",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1253749/mp32/",
+ "duration": 212,
+ "id": "1253749",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "horror",
+    "dark",
+    "sad",
+    "ghosts"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Forlorn",
+ "releasedate": "2015-07-24"
+}

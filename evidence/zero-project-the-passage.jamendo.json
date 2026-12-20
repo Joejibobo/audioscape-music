@@ -1,0 +1,38 @@
+{
+ "album_name": "Metamorphosis",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196208/mp32/",
+ "duration": 264,
+ "id": "1196208",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film",
+    "cinematic",
+    "meditative",
+    "neutral",
+    "ethnik"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The passage",
+ "releasedate": "2015-03-06"
+}

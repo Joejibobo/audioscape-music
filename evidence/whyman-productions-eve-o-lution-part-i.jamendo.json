@@ -1,0 +1,33 @@
+{
+ "album_name": "Eve O' Lution",
+ "artist_name": "Whyman Productions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1054553/mp32/",
+ "duration": 205,
+ "id": "1054553",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eve O' Lution, Part I",
+ "releasedate": "2013-08-08"
+}

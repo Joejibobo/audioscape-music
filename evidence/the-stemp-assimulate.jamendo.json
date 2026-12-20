@@ -1,0 +1,37 @@
+{
+ "album_name": "Hatred Is My Muse",
+ "artist_name": "The Stemp",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264161/mp32/",
+ "duration": 322,
+ "id": "1264161",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "deathmetal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "conformity"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Assimulate",
+ "releasedate": "2015-08-14"
+}

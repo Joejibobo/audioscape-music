@@ -1,0 +1,27 @@
+{
+ "album_name": "Elevation Demo Bonus ",
+ "artist_name": "William Gallery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1033219/mp32/",
+ "duration": 441,
+ "id": "1033219",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "William Gallery- Dolphins Final Part",
+ "releasedate": "2013-05-12"
+}

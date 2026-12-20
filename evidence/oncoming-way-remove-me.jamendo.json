@@ -1,0 +1,38 @@
+{
+ "album_name": "QED (Quantum Electro Dynamics)",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264115/mp32/",
+ "duration": 346,
+ "id": "1264115",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "strings",
+    "synthesizer"
+   ],
+   "vartags": [
+    "documentary",
+    "peaceful",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Remove Me",
+ "releasedate": "2015-08-13"
+}

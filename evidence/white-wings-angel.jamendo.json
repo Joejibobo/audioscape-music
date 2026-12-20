@@ -1,0 +1,35 @@
+{
+ "album_name": "Корова-live/Corova-live/Cow-live 2014",
+ "artist_name": "БЕЛЫЕ КРЫЛЬЯ/WHITE WINGS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1219338/mp32/",
+ "duration": 452,
+ "id": "1219338",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "soul"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ангел/Angel",
+ "releasedate": "2015-04-10"
+}

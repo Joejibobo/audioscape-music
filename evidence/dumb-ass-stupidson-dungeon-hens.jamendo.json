@@ -1,0 +1,38 @@
+{
+ "album_name": "Voodoo Commando OST",
+ "artist_name": "Dumb Ass Stupidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1228023/mp32/",
+ "duration": 85,
+ "id": "1228023",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "funk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "70s",
+    "groovy",
+    "happy",
+    "chicken"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dungeon Hens",
+ "releasedate": "2015-05-09"
+}

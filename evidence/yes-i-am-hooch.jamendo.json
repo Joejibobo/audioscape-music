@@ -1,0 +1,27 @@
+{
+ "album_name": "Living",
+ "artist_name": "Yes, I am",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1020793/mp32/",
+ "duration": 159,
+ "id": "1020793",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "hooch",
+ "releasedate": "2013-03-28"
+}

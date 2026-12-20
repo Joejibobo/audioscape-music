@@ -1,0 +1,36 @@
+{
+ "album_name": "3 Notes",
+ "artist_name": "Victor Prokopov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1202989/mp32/",
+ "duration": 309,
+ "id": "1202989",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vacuum",
+ "releasedate": "2015-02-27"
+}

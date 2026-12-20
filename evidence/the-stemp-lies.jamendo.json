@@ -1,0 +1,39 @@
+{
+ "album_name": "Hatred Is My Muse",
+ "artist_name": "The Stemp",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264160/mp32/",
+ "duration": 303,
+ "id": "1264160",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "deathmetal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "political",
+    "sad",
+    "neutral",
+    "confrontational"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lies",
+ "releasedate": "2015-08-14"
+}

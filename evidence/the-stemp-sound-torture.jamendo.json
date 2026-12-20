@@ -1,0 +1,27 @@
+{
+ "album_name": "Collapse Into Chaos",
+ "artist_name": "The Stemp",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1016786/mp32/",
+ "duration": 164,
+ "id": "1016786",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sound Torture",
+ "releasedate": "2013-03-19"
+}

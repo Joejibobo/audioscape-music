@@ -1,0 +1,37 @@
+{
+ "album_name": "mmx",
+ "artist_name": "afoncore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265488/mp32/",
+ "duration": 256,
+ "id": "1265488",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "idm",
+    "ambient",
+    "glitch"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "sequencer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "klr",
+ "releasedate": "2015-08-17"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Setback",
+ "artist_name": "Tort IV",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1129167/mp32/",
+ "duration": 417,
+ "id": "1129167",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Adeu",
+ "releasedate": "2014-05-31"
+}

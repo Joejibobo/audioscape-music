@@ -1,0 +1,39 @@
+{
+ "album_name": "Simple Faith",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1263198/mp32/",
+ "duration": 258,
+ "id": "1263198",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient"
+   ],
+   "instruments": [
+    "bass",
+    "computer"
+   ],
+   "vartags": [
+    "videogame",
+    "technology",
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Close to the River",
+ "releasedate": "2015-08-12"
+}

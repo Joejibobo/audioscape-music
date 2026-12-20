@@ -1,0 +1,26 @@
+{
+ "album_name": "Collapse Into Chaos",
+ "artist_name": "The Stemp",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1016787/mp32/",
+ "duration": 152,
+ "id": "1016787",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Life Support",
+ "releasedate": "2013-03-19"
+}

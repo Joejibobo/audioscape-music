@@ -1,0 +1,35 @@
+{
+ "album_name": "Lost and Found - Single",
+ "artist_name": "VITNE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1225919/mp32/",
+ "duration": 229,
+ "id": "1225919",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "upbeat",
+    "stoked"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lost and Found (Instrumental)",
+ "releasedate": "2015-05-02"
+}
