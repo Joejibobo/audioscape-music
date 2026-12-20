@@ -1,0 +1,33 @@
+{
+ "album_name": "Path",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1150342/mp32/",
+ "duration": 350,
+ "id": "1150342",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hollow",
+ "releasedate": "2014-09-01"
+}

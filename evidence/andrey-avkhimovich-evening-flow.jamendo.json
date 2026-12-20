@@ -1,0 +1,34 @@
+{
+ "album_name": "Entrance",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1167647/mp32/",
+ "duration": 112,
+ "id": "1167647",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "percussion"
+   ],
+   "vartags": [
+    "hangdrum"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Evening Flow",
+ "releasedate": "2014-11-18"
+}

@@ -1,0 +1,30 @@
+{
+ "album_name": "Netherworld",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1132917/mp32/",
+ "duration": 188,
+ "id": "1132917",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Netherworld Act 14",
+ "releasedate": "2014-06-19"
+}

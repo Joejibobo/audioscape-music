@@ -1,0 +1,35 @@
+{
+ "album_name": "El elefante onírico",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265904/mp32/",
+ "duration": 112,
+ "id": "1265904",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rhythmandblues",
+    "blues",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Take four",
+ "releasedate": "2015-08-19"
+}

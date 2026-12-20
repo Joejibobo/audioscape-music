@@ -1,0 +1,37 @@
+{
+ "album_name": "David Amber and Friends, Vol. 2 Instrumentals",
+ "artist_name": "David Amber",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1297669/mp32/",
+ "duration": 205,
+ "id": "1297669",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "party",
+    "fun",
+    "uplifting",
+    "bubblegum"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Here to Stay (feat. Amanda Droste) ~ Instrumental Version",
+ "releasedate": "2015-12-08"
+}

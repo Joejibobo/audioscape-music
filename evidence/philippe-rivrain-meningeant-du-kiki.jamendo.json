@@ -1,0 +1,37 @@
+{
+ "album_name": "TRANSITIONS",
+ "artist_name": "Philippe Rivrain",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1212648/mp32/",
+ "duration": 167,
+ "id": "1212648",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "experimental"
+   ],
+   "instruments": [
+    "piano",
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "polysymphony"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "meningeant du kiki",
+ "releasedate": "2015-03-26"
+}

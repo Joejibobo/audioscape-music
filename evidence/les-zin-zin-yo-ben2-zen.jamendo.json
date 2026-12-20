@@ -1,0 +1,36 @@
+{
+ "album_name": "PEACE",
+ "artist_name": "Les Zin Zin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1295968/mp32/",
+ "duration": 463,
+ "id": "1295968",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "house",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "perfect"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "yo ben2 zen",
+ "releasedate": "2015-12-03"
+}

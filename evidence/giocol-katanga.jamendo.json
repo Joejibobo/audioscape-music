@@ -1,0 +1,37 @@
+{
+ "album_name": "Gasoline",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1297067/mp32/",
+ "duration": 230,
+ "id": "1297067",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "drumming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "katanga",
+ "releasedate": "2015-12-06"
+}

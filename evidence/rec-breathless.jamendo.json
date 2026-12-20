@@ -1,0 +1,37 @@
+{
+ "album_name": "STARTER",
+ "artist_name": "REC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199520/mp32/",
+ "duration": 324,
+ "id": "1199520",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "deephouse"
+   ],
+   "instruments": [
+    "saxophone"
+   ],
+   "vartags": [
+    "sad",
+    "remix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Breathless",
+ "releasedate": "2015-02-21"
+}

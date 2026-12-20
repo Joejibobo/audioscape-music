@@ -1,0 +1,37 @@
+{
+ "album_name": "Gasoline",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1297054/mp32/",
+ "duration": 200,
+ "id": "1297054",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "drumming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "king kong in f6",
+ "releasedate": "2015-12-06"
+}

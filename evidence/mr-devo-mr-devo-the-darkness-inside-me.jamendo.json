@@ -1,0 +1,37 @@
+{
+ "album_name": "Strottovarious",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1297484/mp32/",
+ "duration": 356,
+ "id": "1297484",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "house",
+    "deephouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mr.DeVo!-The darkness inside me",
+ "releasedate": "2015-12-08"
+}

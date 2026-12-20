@@ -1,0 +1,36 @@
+{
+ "album_name": "Single",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1087140/mp32/",
+ "duration": 179,
+ "id": "1087140",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "jazz",
+    "funk"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "free"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "black tar on an angels hands",
+ "releasedate": "2013-12-14"
+}

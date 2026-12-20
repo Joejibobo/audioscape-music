@@ -1,0 +1,36 @@
+{
+ "album_name": "Нуклеиновые кислоты/Nucleinic acids",
+ "artist_name": "БЕЛЫЕ КРЫЛЬЯ/WHITE WINGS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1218173/mp32/",
+ "duration": 304,
+ "id": "1218173",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "rhythmandblues",
+    "blues"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Вера/Vera/Faith",
+ "releasedate": "2015-04-07"
+}

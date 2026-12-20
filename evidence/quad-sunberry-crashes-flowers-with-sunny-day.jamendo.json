@@ -1,0 +1,34 @@
+{
+ "album_name": "Through The Gaps",
+ "artist_name": "Quad",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1214624/mp32/",
+ "duration": 77,
+ "id": "1214624",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "improvisation",
+    "neutral",
+    "sampled"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sunberry Crashes Flowers With Sunny Days",
+ "releasedate": "2015-03-29"
+}

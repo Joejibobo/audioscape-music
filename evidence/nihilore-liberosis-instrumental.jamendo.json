@@ -1,0 +1,38 @@
+{
+ "album_name": "Misophonia",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1296259/mp32/",
+ "duration": 250,
+ "id": "1296259",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "soft",
+    "melancholic",
+    "neutral",
+    "keyboardsolo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Liberosis (Instrumental)",
+ "releasedate": "2015-12-04"
+}

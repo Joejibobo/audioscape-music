@@ -1,0 +1,36 @@
+{
+ "album_name": "Дорога/Doroga/Road",
+ "artist_name": "БЕЛЫЕ КРЫЛЬЯ/WHITE WINGS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1218201/mp32/",
+ "duration": 442,
+ "id": "1218201",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues",
+    "darkwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Дорога/Doroga/Road",
+ "releasedate": "2015-04-07"
+}

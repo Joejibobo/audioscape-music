@@ -1,0 +1,36 @@
+{
+ "album_name": "С нуля",
+ "artist_name": "Низмены",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1297034/mp32/",
+ "duration": 223,
+ "id": "1297034",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "драйв"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "До утра (bonus track)",
+ "releasedate": "2015-12-06"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "In the Sunset",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1298248/mp32/",
+ "duration": 206,
+ "id": "1298248",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "epic",
+    "neutral",
+    "fist"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ten Thousand Fists",
+ "releasedate": "2015-12-10"
+}

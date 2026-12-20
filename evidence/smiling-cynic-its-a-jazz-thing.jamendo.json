@@ -1,0 +1,35 @@
+{
+ "album_name": "Repackaged",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1274434/mp32/",
+ "duration": 345,
+ "id": "1274434",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop",
+    "jazz",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "chilloutinstrumental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "its a jazz thing",
+ "releasedate": "2015-09-19"
+}

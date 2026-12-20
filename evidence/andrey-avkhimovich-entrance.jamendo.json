@@ -1,0 +1,36 @@
+{
+ "album_name": "Entrance",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1167651/mp32/",
+ "duration": 281,
+ "id": "1167651",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "percussion"
+   ],
+   "vartags": [
+    "neutral",
+    "solo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Entrance",
+ "releasedate": "2014-11-18"
+}

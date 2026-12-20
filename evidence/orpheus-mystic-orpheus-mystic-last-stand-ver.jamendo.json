@@ -1,0 +1,35 @@
+{
+ "album_name": "Cyclical Resonance N°2",
+ "artist_name": "Orpheus Mystic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1296495/mp32/",
+ "duration": 286,
+ "id": "1296495",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "house",
+    "breakbeat"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "joybet"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Orpheus Mystic last stand version 2",
+ "releasedate": "2015-12-04"
+}

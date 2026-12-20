@@ -1,0 +1,37 @@
+{
+ "album_name": "David Amber and Friends, Vol. 2 Instrumentals",
+ "artist_name": "David Amber",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1296793/mp32/",
+ "duration": 201,
+ "id": "1296793",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "disco",
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "love",
+    "happy",
+    "emotional",
+    "nudisco"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Set Me On Fire (feat. Ashley Jana) ~ Instrumental Version",
+ "releasedate": "2015-12-08"
+}

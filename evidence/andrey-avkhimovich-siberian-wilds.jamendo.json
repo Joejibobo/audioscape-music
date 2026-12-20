@@ -1,0 +1,35 @@
+{
+ "album_name": "In the Sunset",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1298244/mp32/",
+ "duration": 113,
+ "id": "1298244",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "snow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Siberian Wilds",
+ "releasedate": "2015-12-10"
+}

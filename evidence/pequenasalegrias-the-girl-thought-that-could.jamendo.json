@@ -1,0 +1,36 @@
+{
+ "album_name": "racer of nothing",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1296758/mp32/",
+ "duration": 119,
+ "id": "1296758",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "freejazz"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "improvisation",
+    "keyboad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the girl thought that could fly",
+ "releasedate": "2015-12-05"
+}

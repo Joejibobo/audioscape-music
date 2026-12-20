@@ -1,0 +1,32 @@
+{
+ "album_name": "Sur le départ",
+ "artist_name": "Détiret",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1295706/mp32/",
+ "duration": 130,
+ "id": "1295706",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "texte"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Outro",
+ "releasedate": "2015-12-02"
+}

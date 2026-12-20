@@ -1,0 +1,35 @@
+{
+ "album_name": "THE COLLAPSE OF THE $ OXONII",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1293831/mp32/",
+ "duration": 299,
+ "id": "1293831",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "hendrix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "THE STONES JUNGLE",
+ "releasedate": "2015-11-24"
+}

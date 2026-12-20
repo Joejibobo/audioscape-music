@@ -1,0 +1,34 @@
+{
+ "album_name": "In the Sunset",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1298246/mp32/",
+ "duration": 145,
+ "id": "1298246",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "ngoni"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In This Moment",
+ "releasedate": "2015-12-10"
+}

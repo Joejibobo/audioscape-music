@@ -1,0 +1,36 @@
+{
+ "album_name": "El elefante onírico",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265905/mp32/",
+ "duration": 152,
+ "id": "1265905",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film",
+    "sad",
+    "soundtrak"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pensión imposible",
+ "releasedate": "2015-08-19"
+}

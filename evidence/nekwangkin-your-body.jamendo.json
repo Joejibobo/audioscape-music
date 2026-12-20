@@ -1,0 +1,34 @@
+{
+ "album_name": "One  big fat lie",
+ "artist_name": "Nekwangkin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1297930/mp32/",
+ "duration": 343,
+ "id": "1297930",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Your body",
+ "releasedate": "2015-12-09"
+}

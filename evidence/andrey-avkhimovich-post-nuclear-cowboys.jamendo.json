@@ -1,0 +1,37 @@
+{
+ "album_name": "In the Sunset",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1298247/mp32/",
+ "duration": 130,
+ "id": "1298247",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "cowboy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Post Nuclear Cowboys",
+ "releasedate": "2015-12-10"
+}

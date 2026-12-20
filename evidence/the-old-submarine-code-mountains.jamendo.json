@@ -1,0 +1,35 @@
+{
+ "album_name": "Early Bronze",
+ "artist_name": "The Old Submarine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1250871/mp32/",
+ "duration": 79,
+ "id": "1250871",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "alternatives"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Code Mountains",
+ "releasedate": "2015-07-13"
+}
