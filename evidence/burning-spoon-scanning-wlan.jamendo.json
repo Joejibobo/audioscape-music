@@ -1,0 +1,36 @@
+{
+ "album_name": "walk alone",
+ "artist_name": "burning spoon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1209013/mp32/",
+ "duration": 131,
+ "id": "1209013",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "scanning wlan",
+ "releasedate": "2015-03-16"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Senses Fading Away -- 2015/5/17 at Urawa Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233303/mp32/",
+ "duration": 291,
+ "id": "1233303",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "zoomr16"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Winds Of Morning",
+ "releasedate": "2015-05-30"
+}

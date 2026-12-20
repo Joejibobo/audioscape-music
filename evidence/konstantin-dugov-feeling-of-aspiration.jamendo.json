@@ -1,0 +1,36 @@
+{
+ "album_name": "Konstantin Dugov - Following Thoughts",
+ "artist_name": "Konstantin Dugov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1286928/mp32/",
+ "duration": 207,
+ "id": "1286928",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "lounge",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Feeling Of Aspiration",
+ "releasedate": "2015-10-29"
+}

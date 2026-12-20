@@ -1,0 +1,36 @@
+{
+ "album_name": "Now Here Being Manifest   2015/3/29 at Urawa Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1217232/mp32/",
+ "duration": 153,
+ "id": "1217232",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "stereo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Transition Of Now Here Being",
+ "releasedate": "2015-04-05"
+}

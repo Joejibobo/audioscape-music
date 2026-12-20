@@ -1,0 +1,37 @@
+{
+ "album_name": "Future Upheaval",
+ "artist_name": "DJ Frankie Holmes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1286347/mp32/",
+ "duration": 105,
+ "id": "1286347",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "party",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dopatonik",
+ "releasedate": "2015-10-28"
+}

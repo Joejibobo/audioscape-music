@@ -1,0 +1,31 @@
+{
+ "album_name": "By the Waterside",
+ "artist_name": "Aaron Spiro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1257692/mp32/",
+ "duration": 63,
+ "id": "1257692",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "blues"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fall Nights",
+ "releasedate": "2015-08-06"
+}

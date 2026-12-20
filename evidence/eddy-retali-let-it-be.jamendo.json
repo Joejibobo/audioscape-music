@@ -1,0 +1,37 @@
+{
+ "album_name": "Standards",
+ "artist_name": "Eddy Retali",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1251783/mp32/",
+ "duration": 119,
+ "id": "1251783",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "jazz"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "improvisation",
+    "happy",
+    "interpretation"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Let It Be",
+ "releasedate": "2015-07-19"
+}

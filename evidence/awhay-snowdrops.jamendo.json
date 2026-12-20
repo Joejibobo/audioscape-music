@@ -1,0 +1,35 @@
+{
+ "album_name": "Forget",
+ "artist_name": "Awhay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1285969/mp32/",
+ "duration": 168,
+ "id": "1285969",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "viola"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Snowdrops",
+ "releasedate": "2015-11-04"
+}

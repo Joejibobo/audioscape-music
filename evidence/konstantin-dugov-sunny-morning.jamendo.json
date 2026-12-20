@@ -1,0 +1,36 @@
+{
+ "album_name": "Konstantin Dugov - Following Thoughts",
+ "artist_name": "Konstantin Dugov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1286926/mp32/",
+ "duration": 201,
+ "id": "1286926",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "lounge",
+    "soft",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sunny Morning",
+ "releasedate": "2015-10-29"
+}

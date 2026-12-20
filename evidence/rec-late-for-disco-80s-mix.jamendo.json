@@ -1,0 +1,35 @@
+{
+ "album_name": "STARTER",
+ "artist_name": "REC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1199525/mp32/",
+ "duration": 385,
+ "id": "1199525",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "disco",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "discohouse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Late For Disco (80s Mix)",
+ "releasedate": "2015-02-21"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Andrew Taranto Trio Demo 2015",
+ "artist_name": "Andrew Taranto",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1283677/mp32/",
+ "duration": 90,
+ "id": "1283677",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "acousticbass"
+   ],
+   "vartags": [
+    "neutral",
+    "uprightbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gnome Ale",
+ "releasedate": "2015-10-20"
+}

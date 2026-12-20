@@ -1,0 +1,34 @@
+{
+ "album_name": "Live at \"Na Tsu Fes　Kari”　on 2014-8-9　at Legendary Live Bar -- W",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1144298/mp32/",
+ "duration": 327,
+ "id": "1144298",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "nakagawa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Sparkling Moments Part 1 -- はい",
+ "releasedate": "2014-08-11"
+}
