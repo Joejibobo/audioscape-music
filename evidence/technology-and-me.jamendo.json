@@ -1,0 +1,35 @@
+{
+ "album_name": "G)))",
+ "artist_name": "++)))",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1310341/mp32/",
+ "duration": 102,
+ "id": "1310341",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "glitch"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "ambientrance"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Technology and me",
+ "releasedate": "2016-01-19"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Katram",
+ "artist_name": "rebéelot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1308094/mp32/",
+ "duration": 224,
+ "id": "1308094",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "cambodian"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "01 - Silenzio",
+ "releasedate": "2016-01-11"
+}

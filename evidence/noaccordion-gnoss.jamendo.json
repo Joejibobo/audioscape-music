@@ -1,0 +1,35 @@
+{
+ "album_name": "Mentals",
+ "artist_name": "noaccordion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1313234/mp32/",
+ "duration": 398,
+ "id": "1313234",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "ericsatie"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "GNOSS",
+ "releasedate": "2016-01-29"
+}

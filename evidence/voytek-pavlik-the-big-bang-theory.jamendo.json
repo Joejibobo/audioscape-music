@@ -1,0 +1,42 @@
+{
+ "album_name": "Outer Space",
+ "artist_name": "Voytek Pavlik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1024468/mp32/",
+ "duration": 167,
+ "id": "1024468",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [
+    "computer",
+    "guitar"
+   ],
+   "vartags": [
+    "space",
+    "spiritual",
+    "happy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The big bang theory",
+ "releasedate": "2013-04-08"
+}

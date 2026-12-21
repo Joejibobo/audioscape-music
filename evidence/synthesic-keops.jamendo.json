@@ -1,0 +1,35 @@
+{
+ "album_name": "Synthésic remasterisé vol 5",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1307296/mp32/",
+ "duration": 443,
+ "id": "1307296",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newwave"
+   ],
+   "instruments": [
+    "synthetiseurs"
+   ],
+   "vartags": [
+    "happy",
+    "boitearythme"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Keops",
+ "releasedate": "2016-01-09"
+}

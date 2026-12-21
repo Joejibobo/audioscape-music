@@ -1,0 +1,34 @@
+{
+ "album_name": "Greeen moon",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1027110/mp32/",
+ "duration": 160,
+ "id": "1027110",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "depressive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut - Psychosis",
+ "releasedate": "2013-04-17"
+}

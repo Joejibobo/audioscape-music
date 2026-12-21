@@ -1,0 +1,35 @@
+{
+ "album_name": "Greeen moon",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1027112/mp32/",
+ "duration": 170,
+ "id": "1027112",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "noiseambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z Asmut - Green moon",
+ "releasedate": "2013-04-17"
+}

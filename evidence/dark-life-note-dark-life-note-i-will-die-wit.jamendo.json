@@ -1,0 +1,36 @@
+{
+ "album_name": "Escape To The Stars",
+ "artist_name": "Dark Life Note",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1311818/mp32/",
+ "duration": 129,
+ "id": "1311818",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "music"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Life Note - i Will Die Without You (Bonus Track)",
+ "releasedate": "2016-01-24"
+}

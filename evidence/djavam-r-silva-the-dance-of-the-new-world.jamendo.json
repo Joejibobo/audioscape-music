@@ -1,0 +1,34 @@
+{
+ "album_name": "Ilusions Of Lost Future",
+ "artist_name": "Djavam R. Silva",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1306690/mp32/",
+ "duration": 114,
+ "id": "1306690",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "ambiancemelodique"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the dance of the New World",
+ "releasedate": "2016-01-07"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "3748",
+ "artist_name": "Duration of life",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1311139/mp32/",
+ "duration": 330,
+ "id": "1311139",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop",
+    "electronic"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "abstract",
+    "neutral",
+    "eindhoven"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "530",
+ "releasedate": "2016-01-22"
+}

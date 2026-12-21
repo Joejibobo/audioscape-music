@@ -1,0 +1,34 @@
+{
+ "album_name": "Ilusions Of Lost Future",
+ "artist_name": "Djavam R. Silva",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1306689/mp32/",
+ "duration": 298,
+ "id": "1306689",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "celtic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "ambientsilence"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rain time memories.",
+ "releasedate": "2016-01-07"
+}

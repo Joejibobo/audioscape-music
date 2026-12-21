@@ -1,0 +1,31 @@
+{
+ "album_name": "Свободная страна",
+ "artist_name": "Neverwork",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1308786/mp32/",
+ "duration": 218,
+ "id": "1308786",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "drunkpunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "01. C21H25CIN2O4S",
+ "releasedate": "2016-01-14"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Escape To The Stars",
+ "artist_name": "Dark Life Note",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1311819/mp32/",
+ "duration": 151,
+ "id": "1311819",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "neoclassiccal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Life Note - Where Do We Go?",
+ "releasedate": "2016-01-24"
+}

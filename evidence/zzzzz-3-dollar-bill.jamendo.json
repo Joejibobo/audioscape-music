@@ -1,0 +1,38 @@
+{
+ "album_name": "Your life sucks because you complain",
+ "artist_name": "ZZZZZ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1308620/mp32/",
+ "duration": 403,
+ "id": "1308620",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "mrdevo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "3 dollar bill",
+ "releasedate": "2016-01-13"
+}

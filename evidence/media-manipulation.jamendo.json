@@ -1,0 +1,35 @@
+{
+ "album_name": "G)))",
+ "artist_name": "++)))",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1310342/mp32/",
+ "duration": 77,
+ "id": "1310342",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "naturaleza"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "media manipulation",
+ "releasedate": "2016-01-19"
+}

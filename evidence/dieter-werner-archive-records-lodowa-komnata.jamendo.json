@@ -1,0 +1,38 @@
+{
+ "album_name": "Electronic Music from Year 1995",
+ "artist_name": "Dieter Werner Archive Records",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1207327/mp32/",
+ "duration": 147,
+ "id": "1207327",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "trumpet"
+   ],
+   "vartags": [
+    "nature",
+    "dark",
+    "sad",
+    "ice"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lodowa komnata",
+ "releasedate": "2015-03-11"
+}

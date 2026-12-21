@@ -1,0 +1,38 @@
+{
+ "album_name": "Detached EP",
+ "artist_name": "ERRL",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304540/mp32/",
+ "duration": 184,
+ "id": "1304540",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "soft",
+    "kick"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Leo",
+ "releasedate": "2015-12-31"
+}

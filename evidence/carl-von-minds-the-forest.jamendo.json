@@ -1,0 +1,35 @@
+{
+ "album_name": "Ambient",
+ "artist_name": "Carl von minds",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1256603/mp32/",
+ "duration": 359,
+ "id": "1256603",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "jeanmicheljarre"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The forest",
+ "releasedate": "2015-08-02"
+}

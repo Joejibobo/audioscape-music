@@ -1,0 +1,36 @@
+{
+ "album_name": "Realeyeze Xzehnder",
+ "artist_name": "easis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233463/mp32/",
+ "duration": 275,
+ "id": "1233463",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "psytrance",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "meditative",
+    "neutral",
+    "songs"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "09.realeyeze Xzehnder (sonic-inspyred)",
+ "releasedate": "2015-05-27"
+}

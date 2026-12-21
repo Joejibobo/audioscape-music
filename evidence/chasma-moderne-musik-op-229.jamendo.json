@@ -1,0 +1,35 @@
+{
+ "album_name": "Moderne Musik",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304866/mp32/",
+ "duration": 444,
+ "id": "1304866",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "atonal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Moderne Musik op. 229",
+ "releasedate": "2016-01-02"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "20231",
+ "name": "Ambient Voyager",
+ "artist_name": "Zeropage",
+ "album_name": "Ambient Pills",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "releasedate": "2006-09-16",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/20231/mp32/",
+ "duration": 235,
+ "musicinfo": {
+  "vocalinstrumental": "instrumental",
+  "gender": "neutral",
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "peaceful"
+   ]
+  }
+ },
+ "licenses": {
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "prolicensing": "true",
+  "probackground": "true",
+  "cc": "true"
+ }
+}

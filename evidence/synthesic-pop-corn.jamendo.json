@@ -1,0 +1,34 @@
+{
+ "album_name": "Synthésic remasterisé vol 5",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1307289/mp32/",
+ "duration": 398,
+ "id": "1307289",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthetiseurs"
+   ],
+   "vartags": [
+    "boitearythme"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pop corn",
+ "releasedate": "2016-01-09"
+}

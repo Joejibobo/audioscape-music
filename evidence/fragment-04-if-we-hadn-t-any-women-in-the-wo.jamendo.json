@@ -1,0 +1,38 @@
+{
+ "album_name": "Fragment (EP)",
+ "artist_name": "Fragment",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1310099/mp32/",
+ "duration": 336,
+ "id": "1310099",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "folk",
+    "celtic"
+   ],
+   "instruments": [
+    "piano",
+    "fiddle"
+   ],
+   "vartags": [
+    "retro",
+    "30s"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "04. If We Hadn't Any Women In The World",
+ "releasedate": "2016-01-18"
+}

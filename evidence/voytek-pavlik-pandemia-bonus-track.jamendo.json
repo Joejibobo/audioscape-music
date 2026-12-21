@@ -1,0 +1,33 @@
+{
+ "album_name": "Outer Space",
+ "artist_name": "Voytek Pavlik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1024476/mp32/",
+ "duration": 281,
+ "id": "1024476",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pandemia (Bonus Track)",
+ "releasedate": "2013-04-08"
+}

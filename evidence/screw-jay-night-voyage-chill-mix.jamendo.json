@@ -1,0 +1,34 @@
+{
+ "album_name": "Night Voyage - Maxi",
+ "artist_name": "Screw-Jay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1306035/mp32/",
+ "duration": 226,
+ "id": "1306035",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "backgroundmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night Voyage (Chill Mix)",
+ "releasedate": "2016-01-04"
+}

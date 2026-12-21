@@ -1,0 +1,29 @@
+{
+ "album_name": "Le vampire",
+ "artist_name": "Benjamin Grassineau",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/130656/mp32/",
+ "duration": 295,
+ "id": "130656",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Néfertiti",
+ "releasedate": "2008-01-30"
+}

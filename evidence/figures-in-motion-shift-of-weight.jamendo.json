@@ -1,0 +1,30 @@
+{
+ "album_name": "Confusion Will Pass",
+ "artist_name": "Figures in Motion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1115153/mp32/",
+ "duration": 296,
+ "id": "1115153",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shift Of Weight",
+ "releasedate": "2014-03-30"
+}

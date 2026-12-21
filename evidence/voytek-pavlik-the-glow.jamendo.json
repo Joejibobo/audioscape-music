@@ -1,0 +1,37 @@
+{
+ "album_name": "Outer Space",
+ "artist_name": "Voytek Pavlik",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1024469/mp32/",
+ "duration": 285,
+ "id": "1024469",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "religious",
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Glow",
+ "releasedate": "2013-04-08"
+}

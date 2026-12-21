@@ -1,0 +1,35 @@
+{
+ "album_name": "Feel the Beats",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1219948/mp32/",
+ "duration": 224,
+ "id": "1219948",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "electrotechno"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 - Late night",
+ "releasedate": "2015-04-11"
+}

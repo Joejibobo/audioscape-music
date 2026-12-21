@@ -1,0 +1,31 @@
+{
+ "album_name": "Свободная страна",
+ "artist_name": "Neverwork",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1308801/mp32/",
+ "duration": 132,
+ "id": "1308801",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "punks"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "15. Bonus Псина (unpag)",
+ "releasedate": "2016-01-14"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Feel the Beats",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1219949/mp32/",
+ "duration": 181,
+ "id": "1219949",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "techno"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "technobeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05 - Gone",
+ "releasedate": "2015-04-11"
+}

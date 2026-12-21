@@ -1,0 +1,38 @@
+{
+ "album_name": "Electronic Music from Year 1995",
+ "artist_name": "Dieter Werner Archive Records",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1207335/mp32/",
+ "duration": 211,
+ "id": "1207335",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "minimal",
+    "peaceful",
+    "neutral",
+    "mediative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dolina miodu",
+ "releasedate": "2015-03-11"
+}
