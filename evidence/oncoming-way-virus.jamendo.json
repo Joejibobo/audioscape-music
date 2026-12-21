@@ -1,0 +1,35 @@
+{
+ "album_name": "Simple Faith",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1263199/mp32/",
+ "duration": 204,
+ "id": "1263199",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "oncomingway"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Virus",
+ "releasedate": "2015-08-12"
+}

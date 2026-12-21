@@ -1,0 +1,36 @@
+{
+ "album_name": "Pacification",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1322204/mp32/",
+ "duration": 100,
+ "id": "1322204",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "children",
+    "meditative",
+    "neutral",
+    "glocken"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music Box 3",
+ "releasedate": "2016-02-27"
+}

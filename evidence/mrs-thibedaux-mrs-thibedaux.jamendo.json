@@ -1,0 +1,35 @@
+{
+ "album_name": "WE ALL HAD  SOME EYES",
+ "artist_name": "MRS.THIBEDAUX",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1208064/mp32/",
+ "duration": 60,
+ "id": "1208064",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ambient",
+    "newwave",
+    "rockandroll"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "femalesinger"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "mrs.Thibedaux",
+ "releasedate": "2015-03-14"
+}

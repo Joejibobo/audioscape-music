@@ -1,0 +1,35 @@
+{
+ "album_name": "QED (Quantum Electro Dynamics)",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264113/mp32/",
+ "duration": 247,
+ "id": "1264113",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "oncomingway"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Devices",
+ "releasedate": "2015-08-13"
+}

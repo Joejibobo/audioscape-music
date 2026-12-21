@@ -1,0 +1,37 @@
+{
+ "album_name": "Rock Poesie",
+ "artist_name": "Jürgen Köster",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1322624/mp32/",
+ "duration": 247,
+ "id": "1322624",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [
+    "piano",
+    "violin"
+   ],
+   "vartags": [
+    "groovy",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hemiolicus",
+ "releasedate": "2016-02-29"
+}

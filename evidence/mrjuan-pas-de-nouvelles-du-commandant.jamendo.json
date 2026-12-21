@@ -1,0 +1,37 @@
+{
+ "album_name": "Tic Tac Party",
+ "artist_name": "MrJuan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1197399/mp32/",
+ "duration": 143,
+ "id": "1197399",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "funk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "70s",
+    "peaceful",
+    "happy",
+    "garageband"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pas de nouvelles du commandant",
+ "releasedate": "2015-02-17"
+}

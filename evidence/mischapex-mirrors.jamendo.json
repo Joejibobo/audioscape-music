@@ -1,0 +1,36 @@
+{
+ "album_name": "Mirrors",
+ "artist_name": "Mischapex",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1327888/mp32/",
+ "duration": 258,
+ "id": "1327888",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "wobble"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mirrors",
+ "releasedate": "2016-03-15"
+}

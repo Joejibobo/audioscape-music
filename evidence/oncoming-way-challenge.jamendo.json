@@ -1,0 +1,35 @@
+{
+ "album_name": "Simple Faith",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1263190/mp32/",
+ "duration": 301,
+ "id": "1263190",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "oncomingway"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Challenge",
+ "releasedate": "2015-08-12"
+}

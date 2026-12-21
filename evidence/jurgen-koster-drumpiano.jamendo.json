@@ -1,0 +1,36 @@
+{
+ "album_name": "Rock Poesie",
+ "artist_name": "Jürgen Köster",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1322616/mp32/",
+ "duration": 346,
+ "id": "1322616",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "improvisation",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Drumpiano",
+ "releasedate": "2016-02-29"
+}

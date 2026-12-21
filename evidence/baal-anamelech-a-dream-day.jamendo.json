@@ -1,0 +1,34 @@
+{
+ "album_name": "BEYOND BORDERS",
+ "artist_name": "BAAL ANAMELECH",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1326336/mp32/",
+ "duration": 279,
+ "id": "1326336",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "happy",
+    "pops"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A DREAM DAY",
+ "releasedate": "2016-03-10"
+}

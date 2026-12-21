@@ -1,0 +1,35 @@
+{
+ "album_name": "Nakagawa-Side at O To Shi Ku Kan 2 音詩空間2 2016/2/21",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1324667/mp32/",
+ "duration": 279,
+ "id": "1324667",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "newage",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "yamahasiletguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For The Dancer Margatica",
+ "releasedate": "2016-03-06"
+}

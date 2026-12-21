@@ -1,0 +1,36 @@
+{
+ "album_name": "Rock Poesie",
+ "artist_name": "Jürgen Köster",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1322640/mp32/",
+ "duration": 253,
+ "id": "1322640",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [
+    "piano",
+    "flute"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sonntagsstimmung",
+ "releasedate": "2016-02-29"
+}

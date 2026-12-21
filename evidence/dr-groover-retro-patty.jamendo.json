@@ -1,0 +1,34 @@
+{
+ "album_name": "Kaleidoscope",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1324956/mp32/",
+ "duration": 255,
+ "id": "1324956",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "pophouse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Retro patty",
+ "releasedate": "2016-03-06"
+}

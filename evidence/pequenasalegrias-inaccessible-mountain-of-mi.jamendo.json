@@ -1,0 +1,36 @@
+{
+ "album_name": "selflove",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1248870/mp32/",
+ "duration": 73,
+ "id": "1248870",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "delay"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Inaccessible mountain of mind",
+ "releasedate": "2015-07-08"
+}

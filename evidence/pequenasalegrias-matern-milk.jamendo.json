@@ -1,0 +1,34 @@
+{
+ "album_name": "selflove",
+ "artist_name": "PequenasAlegrias",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1248876/mp32/",
+ "duration": 120,
+ "id": "1248876",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "delay"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Matern milk",
+ "releasedate": "2015-07-08"
+}

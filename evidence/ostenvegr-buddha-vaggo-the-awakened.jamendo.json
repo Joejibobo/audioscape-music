@@ -1,0 +1,36 @@
+{
+ "album_name": "Dhammapada  (EP)",
+ "artist_name": "Ostenvegr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1135858/mp32/",
+ "duration": 266,
+ "id": "1135858",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "sampler",
+    "computer"
+   ],
+   "vartags": [
+    "peaceful",
+    "meditative",
+    "naturebirds"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Buddha-Vaggo  (The Awakened)",
+ "releasedate": "2014-07-12"
+}

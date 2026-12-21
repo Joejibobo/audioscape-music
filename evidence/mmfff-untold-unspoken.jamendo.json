@@ -1,0 +1,38 @@
+{
+ "album_name": "Untold, unspoken",
+ "artist_name": "MMFFF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1270986/mp32/",
+ "duration": 137,
+ "id": "1270986",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "flute",
+    "bells"
+   ],
+   "vartags": [
+    "minimal",
+    "sad",
+    "asiatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Untold, unspoken",
+ "releasedate": "2015-09-07"
+}

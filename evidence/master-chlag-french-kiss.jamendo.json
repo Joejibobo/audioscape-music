@@ -1,0 +1,38 @@
+{
+ "album_name": "Threesome",
+ "artist_name": "Master Chlag",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1326829/mp32/",
+ "duration": 394,
+ "id": "1326829",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "beatbox",
+    "jewsharp"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "triplets"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "French Kiss",
+ "releasedate": "2016-03-11"
+}

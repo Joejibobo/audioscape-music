@@ -1,0 +1,35 @@
+{
+ "album_name": "El elefante onírico",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265934/mp32/",
+ "duration": 100,
+ "id": "1265934",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "filmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "La tortuga",
+ "releasedate": "2015-08-19"
+}

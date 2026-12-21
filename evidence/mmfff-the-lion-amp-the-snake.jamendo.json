@@ -1,0 +1,38 @@
+{
+ "album_name": "Untold, unspoken",
+ "artist_name": "MMFFF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1270997/mp32/",
+ "duration": 148,
+ "id": "1270997",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "short"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Lion &amp; The Snake",
+ "releasedate": "2015-09-07"
+}

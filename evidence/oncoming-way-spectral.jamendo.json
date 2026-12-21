@@ -1,0 +1,35 @@
+{
+ "album_name": "QED (Quantum Electro Dynamics)",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1264120/mp32/",
+ "duration": 317,
+ "id": "1264120",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "oncomingway"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spectral",
+ "releasedate": "2015-08-13"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Chilllax",
+ "artist_name": "cyberjay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1323424/mp32/",
+ "duration": 269,
+ "id": "1323424",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "instrmental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "6..Free at last",
+ "releasedate": "2016-03-02"
+}

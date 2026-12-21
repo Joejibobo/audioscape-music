@@ -1,0 +1,38 @@
+{
+ "album_name": "Sex, Drugs and a homemade cookie",
+ "artist_name": "Mini Mouse",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1327048/mp32/",
+ "duration": 407,
+ "id": "1327048",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "idm"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "gent"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pikanto",
+ "releasedate": "2016-03-12"
+}

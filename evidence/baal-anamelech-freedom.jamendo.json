@@ -1,0 +1,34 @@
+{
+ "album_name": "BEYOND BORDERS",
+ "artist_name": "BAAL ANAMELECH",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1326338/mp32/",
+ "duration": 289,
+ "id": "1326338",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "happy",
+    "atmospher"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FREEDOM",
+ "releasedate": "2016-03-10"
+}
