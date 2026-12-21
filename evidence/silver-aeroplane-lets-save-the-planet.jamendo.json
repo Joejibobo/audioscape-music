@@ -1,0 +1,38 @@
+{
+ "album_name": "THIS WAS TOMORROW",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314642/mp32/",
+ "duration": 212,
+ "id": "1314642",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "psychedelic",
+    "neutral",
+    "retrorock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lets Save The Planet",
+ "releasedate": "2016-02-03"
+}

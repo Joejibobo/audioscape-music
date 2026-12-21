@@ -1,0 +1,35 @@
+{
+ "album_name": "Good Morning glow 777",
+ "artist_name": "Guizmoliveset",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314470/mp32/",
+ "duration": 313,
+ "id": "1314470",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "vert"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "morning glow 7",
+ "releasedate": "2016-02-03"
+}

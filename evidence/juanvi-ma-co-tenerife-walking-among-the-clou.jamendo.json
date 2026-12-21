@@ -1,0 +1,36 @@
+{
+ "album_name": "De todo corazón",
+ "artist_name": "Juanvi Ma Co Tenerife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1313923/mp32/",
+ "duration": 294,
+ "id": "1313923",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "bajos"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Walking among the clouds",
+ "releasedate": "2016-01-31"
+}

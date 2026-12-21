@@ -1,0 +1,36 @@
+{
+ "album_name": "Smooth Jazz",
+ "artist_name": "Juanvi Ma Co Tenerife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314116/mp32/",
+ "duration": 338,
+ "id": "1314116",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "sinte"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sabes que eres mi amor",
+ "releasedate": "2016-02-01"
+}

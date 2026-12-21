@@ -1,0 +1,35 @@
+{
+ "album_name": "Good Morning glow 777",
+ "artist_name": "Guizmoliveset",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314468/mp32/",
+ "duration": 293,
+ "id": "1314468",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "reggae",
+    "breakbeat",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "vertjaunerouge"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "morning glow 5",
+ "releasedate": "2016-02-03"
+}

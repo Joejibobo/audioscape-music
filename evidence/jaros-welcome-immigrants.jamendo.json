@@ -1,0 +1,36 @@
+{
+ "album_name": "Teacher Chillout",
+ "artist_name": "Jaros",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304454/mp32/",
+ "duration": 300,
+ "id": "1304454",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "ethno",
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Welcome Immigrants",
+ "releasedate": "2015-12-31"
+}

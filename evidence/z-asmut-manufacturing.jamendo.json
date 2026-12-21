@@ -1,0 +1,35 @@
+{
+ "album_name": "Technogenic part2",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1316067/mp32/",
+ "duration": 111,
+ "id": "1316067",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "industiral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Manufacturing",
+ "releasedate": "2016-02-20"
+}

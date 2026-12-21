@@ -1,0 +1,38 @@
+{
+ "album_name": "Mysteries of the universe",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314302/mp32/",
+ "duration": 327,
+ "id": "1314302",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "sinth"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dorado",
+ "releasedate": "2016-02-01"
+}

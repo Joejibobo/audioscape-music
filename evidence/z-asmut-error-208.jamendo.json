@@ -1,0 +1,34 @@
+{
+ "album_name": "Technogenic part2",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1316066/mp32/",
+ "duration": 128,
+ "id": "1316066",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "noiseambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Error_208",
+ "releasedate": "2016-02-20"
+}

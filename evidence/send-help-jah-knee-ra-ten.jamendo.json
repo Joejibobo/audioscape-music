@@ -1,0 +1,34 @@
+{
+ "album_name": "Some Damage Can't Be Repaired demo",
+ "artist_name": "Send Help",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314410/mp32/",
+ "duration": 252,
+ "id": "1314410",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "burnedout"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "jah knee ra ten",
+ "releasedate": "2016-02-02"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "35:44",
+ "artist_name": "X-Mindset",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314737/mp32/",
+ "duration": 362,
+ "id": "1314737",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "ballad",
+    "happy",
+    "energetic",
+    "shred"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "9 Pavel Z - About Wind",
+ "releasedate": "2016-02-03"
+}

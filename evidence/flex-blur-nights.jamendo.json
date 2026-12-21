@@ -1,0 +1,36 @@
+{
+ "album_name": "wait (EP)",
+ "artist_name": "Flex Blur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1189407/mp32/",
+ "duration": 229,
+ "id": "1189407",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "idm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "dark",
+    "sad",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nights",
+ "releasedate": "2015-01-24"
+}

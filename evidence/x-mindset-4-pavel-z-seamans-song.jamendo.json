@@ -1,0 +1,37 @@
+{
+ "album_name": "35:44",
+ "artist_name": "X-Mindset",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314742/mp32/",
+ "duration": 268,
+ "id": "1314742",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "shred"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "4 Pavel Z - Seamans Song",
+ "releasedate": "2016-02-03"
+}

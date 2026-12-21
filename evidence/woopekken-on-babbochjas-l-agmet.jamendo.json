@@ -1,0 +1,35 @@
+{
+ "album_name": "Recycling the past",
+ "artist_name": "Woopekken on Babbochjas",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1313648/mp32/",
+ "duration": 299,
+ "id": "1313648",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "(L)agmet",
+ "releasedate": "2016-01-30"
+}

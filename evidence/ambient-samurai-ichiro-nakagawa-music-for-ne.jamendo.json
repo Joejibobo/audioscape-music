@@ -1,0 +1,35 @@
+{
+ "album_name": "Ichiro NAKAGAWA at Waku Waku Shin Nen Kai 2016-1-16",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1313540/mp32/",
+ "duration": 407,
+ "id": "1313540",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "newage",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "nakgawa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For New Year Festival",
+ "releasedate": "2016-02-14"
+}

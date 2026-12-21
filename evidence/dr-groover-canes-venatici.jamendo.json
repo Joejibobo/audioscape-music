@@ -1,0 +1,36 @@
+{
+ "album_name": "Harmony heaven",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1317215/mp32/",
+ "duration": 312,
+ "id": "1317215",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "space",
+    "neutral",
+    "flight"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Canes Venatici",
+ "releasedate": "2016-02-11"
+}

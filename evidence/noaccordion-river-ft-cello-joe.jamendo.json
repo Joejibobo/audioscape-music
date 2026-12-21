@@ -1,0 +1,39 @@
+{
+ "album_name": "Mentals",
+ "artist_name": "noaccordion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1313236/mp32/",
+ "duration": 310,
+ "id": "1313236",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "cello"
+   ],
+   "vartags": [
+    "atmospheric",
+    "strange",
+    "happy",
+    "cellojoe"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "RIVER ft Cello Joe",
+ "releasedate": "2016-01-29"
+}

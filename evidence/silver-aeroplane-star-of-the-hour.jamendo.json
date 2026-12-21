@@ -1,0 +1,38 @@
+{
+ "album_name": "THIS WAS TOMORROW",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314648/mp32/",
+ "duration": 214,
+ "id": "1314648",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "psychedelic",
+    "neutral",
+    "rockin"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Star Of The Hour",
+ "releasedate": "2016-02-03"
+}

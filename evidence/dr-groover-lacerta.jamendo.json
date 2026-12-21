@@ -1,0 +1,39 @@
+{
+ "album_name": "Harmony heaven",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1317219/mp32/",
+ "duration": 300,
+ "id": "1317219",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "space",
+    "neutral",
+    "flight"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lacerta",
+ "releasedate": "2016-02-11"
+}

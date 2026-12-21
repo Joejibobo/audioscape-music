@@ -1,0 +1,36 @@
+{
+ "album_name": "Harmony heaven",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1317217/mp32/",
+ "duration": 382,
+ "id": "1317217",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "flight"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reticulum",
+ "releasedate": "2016-02-11"
+}

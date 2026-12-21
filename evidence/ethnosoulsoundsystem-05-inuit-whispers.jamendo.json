@@ -1,0 +1,37 @@
+{
+ "album_name": "Greenland Saga",
+ "artist_name": "EthnoSoulSoundSystem",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1314983/mp32/",
+ "duration": 401,
+ "id": "1314983",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "soundscape",
+    "neutral",
+    "ambinent"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05 Inuit Whispers",
+ "releasedate": "2016-02-04"
+}

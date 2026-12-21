@@ -1,0 +1,36 @@
+{
+ "album_name": "Hardcore Scm - 2014",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1196223/mp32/",
+ "duration": 445,
+ "id": "1196223",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "happy",
+    "plonky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alexanders Band [trance]",
+ "releasedate": "2015-02-13"
+}

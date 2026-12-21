@@ -1,0 +1,38 @@
+{
+ "album_name": "First Bite of the Apple",
+ "artist_name": "Jake Evans Producer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1197203/mp32/",
+ "duration": 137,
+ "id": "1197203",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "drumnbass"
+   ],
+   "instruments": [
+    "piano",
+    "orchestra"
+   ],
+   "vartags": [
+    "dark",
+    "happy",
+    "bar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Piano - DnB",
+ "releasedate": "2015-02-15"
+}

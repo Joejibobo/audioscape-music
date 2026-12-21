@@ -1,0 +1,38 @@
+{
+ "album_name": "Christmas Notes",
+ "artist_name": "Gerry Baird",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1198562/mp32/",
+ "duration": 190,
+ "id": "1198562",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "holiday",
+    "christmas",
+    "happy",
+    "holidaymusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Away in a Manger",
+ "releasedate": "2015-02-19"
+}

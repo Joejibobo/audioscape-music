@@ -1,0 +1,37 @@
+{
+ "album_name": "Ichiro NAKAGAWA at Waku Waku Shin Nen Kai 2016-1-16",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1313542/mp32/",
+ "duration": 176,
+ "id": "1313542",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "newage",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "nakagawa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Far Northern Lights",
+ "releasedate": "2016-02-14"
+}

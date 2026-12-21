@@ -1,0 +1,39 @@
+{
+ "album_name": "To the Black Sea",
+ "artist_name": "Portrayal",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1317783/mp32/",
+ "duration": 141,
+ "id": "1317783",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "indie",
+    "chillwave"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "air"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Out of Light",
+ "releasedate": "2016-02-13"
+}

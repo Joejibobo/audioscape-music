@@ -1,0 +1,37 @@
+{
+ "album_name": "Mélodia",
+ "artist_name": "Adragante",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1316581/mp32/",
+ "duration": 217,
+ "id": "1316581",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "newage"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "newages"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02-Mélodia",
+ "releasedate": "2016-02-09"
+}
