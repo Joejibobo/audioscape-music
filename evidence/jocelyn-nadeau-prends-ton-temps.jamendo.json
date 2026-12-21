@@ -1,0 +1,38 @@
+{
+ "album_name": "Growing up",
+ "artist_name": "Jocelyn Nadeau",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1250544/mp32/",
+ "duration": 170,
+ "id": "1250544",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "flute",
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "nature",
+    "neutral",
+    "cordes"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "prends ton temps",
+ "releasedate": "2015-07-25"
+}

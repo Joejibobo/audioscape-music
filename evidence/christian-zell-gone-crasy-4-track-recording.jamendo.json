@@ -1,0 +1,36 @@
+{
+ "album_name": "Many Years",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1319541/mp32/",
+ "duration": 222,
+ "id": "1319541",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "energetic",
+    "neutral",
+    "guitarsolo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gone Crasy (4-Track-Recording-1991)",
+ "releasedate": "2016-02-18"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "nanocost15",
+ "artist_name": "nanocost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1318852/mp32/",
+ "duration": 169,
+ "id": "1318852",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "eo",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "voz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "llibre",
+ "releasedate": "2016-02-15"
+}

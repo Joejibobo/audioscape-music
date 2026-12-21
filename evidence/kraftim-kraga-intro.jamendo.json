@@ -1,0 +1,37 @@
+{
+ "album_name": "etSitara",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/118270/mp32/",
+ "duration": 71,
+ "id": "118270",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "meditative",
+    "neutral",
+    "eastern"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "kRaga Intro",
+ "releasedate": "2007-12-18"
+}

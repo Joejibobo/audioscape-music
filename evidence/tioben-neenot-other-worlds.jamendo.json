@@ -1,0 +1,37 @@
+{
+ "album_name": "Odyssey of Theia",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1320360/mp32/",
+ "duration": 306,
+ "id": "1320360",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "mix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Other Worlds",
+ "releasedate": "2016-02-21"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Nights and Days V2 - RMX TINOU",
+ "artist_name": "Kea182",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1256733/mp32/",
+ "duration": 445,
+ "id": "1256733",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "kea182"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Two 2015",
+ "releasedate": "2015-08-03"
+}

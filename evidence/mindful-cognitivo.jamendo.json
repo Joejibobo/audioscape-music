@@ -1,0 +1,33 @@
+{
+ "album_name": "PACÌFICO",
+ "artist_name": "Mindful",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1090936/mp32/",
+ "duration": 216,
+ "id": "1090936",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "cognitivo",
+ "releasedate": "2013-12-28"
+}

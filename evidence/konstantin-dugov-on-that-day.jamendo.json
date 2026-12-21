@@ -1,0 +1,36 @@
+{
+ "album_name": "Konstantin Dugov - Following Thoughts",
+ "artist_name": "Konstantin Dugov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1286924/mp32/",
+ "duration": 170,
+ "id": "1286924",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "chillout",
+    "classical"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "soft",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "On That Day",
+ "releasedate": "2015-10-29"
+}

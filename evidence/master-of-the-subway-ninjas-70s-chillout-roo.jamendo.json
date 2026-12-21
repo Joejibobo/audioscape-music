@@ -1,0 +1,35 @@
+{
+ "album_name": "Ambient Snippets Volume 3",
+ "artist_name": "Master of the Subway Ninjas",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1257277/mp32/",
+ "duration": 80,
+ "id": "1257277",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "neutral",
+    "psychodelic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "70s Chillout Room",
+ "releasedate": "2015-08-05"
+}

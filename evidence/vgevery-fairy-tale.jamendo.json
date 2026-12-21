@@ -1,0 +1,37 @@
+{
+ "album_name": "Magic",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1320299/mp32/",
+ "duration": 135,
+ "id": "1320299",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "production",
+    "musicbed",
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "cinematic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fairy Tale",
+ "releasedate": "2016-02-21"
+}

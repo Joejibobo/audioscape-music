@@ -1,0 +1,38 @@
+{
+ "album_name": "Electric trips",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1290891/mp32/",
+ "duration": 236,
+ "id": "1290891",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "happy",
+    "housemix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "West side anthem",
+ "releasedate": "2015-11-13"
+}

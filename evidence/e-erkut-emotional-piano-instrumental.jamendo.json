@@ -1,0 +1,38 @@
+{
+ "album_name": "Feeling",
+ "artist_name": "E. Erkut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1320221/mp32/",
+ "duration": 82,
+ "id": "1320221",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues",
+    "chillout"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "peaceful",
+    "sad",
+    "pianostrings"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Emotional  - Piano Instrumental",
+ "releasedate": "2016-02-21"
+}

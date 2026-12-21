@@ -1,0 +1,33 @@
+{
+ "album_name": "the morning warm light",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1320264/mp32/",
+ "duration": 293,
+ "id": "1320264",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "ambients"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "my love beside me",
+ "releasedate": "2016-02-21"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Many Years",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1319544/mp32/",
+ "duration": 102,
+ "id": "1319544",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "guitarefolk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Guitars (4-Track-Recording - 2005)",
+ "releasedate": "2016-02-18"
+}

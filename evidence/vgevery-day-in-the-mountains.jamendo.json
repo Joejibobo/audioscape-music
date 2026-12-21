@@ -1,0 +1,38 @@
+{
+ "album_name": "Inspiration",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1321509/mp32/",
+ "duration": 166,
+ "id": "1321509",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout",
+    "classical"
+   ],
+   "instruments": [
+    "flute",
+    "violin"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "mood"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Day in the Mountains",
+ "releasedate": "2016-02-25"
+}

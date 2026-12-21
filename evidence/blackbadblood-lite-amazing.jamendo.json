@@ -1,0 +1,38 @@
+{
+ "album_name": "Amazing",
+ "artist_name": "BlackBadBlood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1319558/mp32/",
+ "duration": 169,
+ "id": "1319558",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "edm",
+    "african",
+    "trap"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "atmospheric",
+    "happy",
+    "witchhouse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lite - Amazing",
+ "releasedate": "2016-02-18"
+}

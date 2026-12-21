@@ -1,0 +1,36 @@
+{
+ "album_name": "Magic",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1320311/mp32/",
+ "duration": 159,
+ "id": "1320311",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "short"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Home",
+ "releasedate": "2016-02-21"
+}

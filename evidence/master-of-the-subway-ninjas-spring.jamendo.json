@@ -1,0 +1,36 @@
+{
+ "album_name": "Ambient Snippets Volume 3",
+ "artist_name": "Master of the Subway Ninjas",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1257266/mp32/",
+ "duration": 100,
+ "id": "1257266",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "peaceful",
+    "sad",
+    "mood"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spring",
+ "releasedate": "2015-08-05"
+}

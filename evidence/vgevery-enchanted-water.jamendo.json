@@ -1,0 +1,37 @@
+{
+ "album_name": "Inspiration",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1321522/mp32/",
+ "duration": 209,
+ "id": "1321522",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "atmospheric",
+    "meditative",
+    "neutral",
+    "mood"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Enchanted Water",
+ "releasedate": "2016-02-25"
+}

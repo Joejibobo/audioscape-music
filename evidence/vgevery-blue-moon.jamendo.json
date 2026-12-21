@@ -1,0 +1,37 @@
+{
+ "album_name": "Inspiration",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1321519/mp32/",
+ "duration": 107,
+ "id": "1321519",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "classical"
+   ],
+   "instruments": [
+    "synthesizer",
+    "flute"
+   ],
+   "vartags": [
+    "sad",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Blue Moon",
+ "releasedate": "2016-02-25"
+}

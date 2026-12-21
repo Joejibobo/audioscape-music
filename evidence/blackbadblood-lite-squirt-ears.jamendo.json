@@ -1,0 +1,37 @@
+{
+ "album_name": "Amazing",
+ "artist_name": "BlackBadBlood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1319557/mp32/",
+ "duration": 191,
+ "id": "1319557",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "edm",
+    "trap"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "omgwtf"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lite - Squirt ears",
+ "releasedate": "2016-02-18"
+}

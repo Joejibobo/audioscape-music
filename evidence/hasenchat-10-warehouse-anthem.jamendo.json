@@ -1,0 +1,36 @@
+{
+ "album_name": "Techno Trax - Episode 6",
+ "artist_name": "Hasenchat",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1246326/mp32/",
+ "duration": 425,
+ "id": "1246326",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "deephouse",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "anthem",
+    "neutral",
+    "warez"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "10 Warehouse Anthem",
+ "releasedate": "2015-06-30"
+}

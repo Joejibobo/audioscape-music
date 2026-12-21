@@ -1,0 +1,35 @@
+{
+ "album_name": "Three Wishes",
+ "artist_name": "LizZarDino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1207579/mp32/",
+ "duration": 199,
+ "id": "1207579",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "bass",
+    "harp"
+   ],
+   "vartags": [
+    "minimal",
+    "sad",
+    "saxophones"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Wishe # 1",
+ "releasedate": "2015-03-13"
+}

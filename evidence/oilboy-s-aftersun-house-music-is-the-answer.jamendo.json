@@ -1,0 +1,36 @@
+{
+ "album_name": "The cat is out of the bag",
+ "artist_name": "Oilboy's Aftersun",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1321707/mp32/",
+ "duration": 392,
+ "id": "1321707",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "house",
+    "tribal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "summer",
+    "happy",
+    "clubhouse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "House music is the answer",
+ "releasedate": "2016-02-25"
+}

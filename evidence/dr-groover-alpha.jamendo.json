@@ -1,0 +1,37 @@
+{
+ "album_name": "Jump and Jump",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1320857/mp32/",
+ "duration": 276,
+ "id": "1320857",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "action",
+    "happy",
+    "upbeat",
+    "tranceelectronic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alpha",
+ "releasedate": "2016-02-23"
+}

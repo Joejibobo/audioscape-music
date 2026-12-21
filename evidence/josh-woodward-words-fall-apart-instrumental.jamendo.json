@@ -1,0 +1,35 @@
+{
+ "album_name": "Words Fall Apart (Single)",
+ "artist_name": "Josh Woodward",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1160422/mp32/",
+ "duration": 112,
+ "id": "1160422",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "ballad",
+    "children"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Words Fall Apart (Instrumental Mix)",
+ "releasedate": "2014-10-15"
+}

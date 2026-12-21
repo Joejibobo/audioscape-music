@@ -1,0 +1,33 @@
+{
+ "album_name": "Observer",
+ "artist_name": "Detaltactic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1319808/mp32/",
+ "duration": 301,
+ "id": "1319808",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "breakbeat"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "acidbreaks"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Salvation",
+ "releasedate": "2016-02-20"
+}

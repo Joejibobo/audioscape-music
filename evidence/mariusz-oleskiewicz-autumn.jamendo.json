@@ -1,0 +1,35 @@
+{
+ "album_name": "Mariusz Oleskiewicz",
+ "artist_name": "Mariusz Oleskiewicz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1252998/mp32/",
+ "duration": 322,
+ "id": "1252998",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "poland"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Autumn",
+ "releasedate": "2015-07-21"
+}

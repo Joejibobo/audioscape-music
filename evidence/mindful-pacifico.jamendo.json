@@ -1,0 +1,35 @@
+{
+ "album_name": "PACÌFICO",
+ "artist_name": "Mindful",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1090951/mp32/",
+ "duration": 172,
+ "id": "1090951",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "ambientinstrumental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pacìfico",
+ "releasedate": "2013-12-28"
+}
