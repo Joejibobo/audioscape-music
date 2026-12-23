@@ -1,0 +1,31 @@
+{
+ "album_name": "smallbag",
+ "artist_name": "vicolachips44",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1088808/mp32/",
+ "duration": 115,
+ "id": "1088808",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "bagooze",
+ "releasedate": "2013-12-21"
+}

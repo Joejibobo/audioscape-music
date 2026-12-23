@@ -1,0 +1,38 @@
+{
+ "album_name": "Pacification",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1322206/mp32/",
+ "duration": 60,
+ "id": "1322206",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "children",
+    "meditative",
+    "neutral",
+    "slowmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sleepy",
+ "releasedate": "2016-02-27"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Yonaelecro",
+ "artist_name": "Yonael",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1265799/mp32/",
+ "duration": 216,
+ "id": "1265799",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "ragga"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "boitearythme"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ragga one",
+ "releasedate": "2015-08-19"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Nightcats In A Row",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1341466/mp32/",
+ "duration": 188,
+ "id": "1341466",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "funk",
+    "blues"
+   ],
+   "instruments": [
+    "trombone",
+    "wind"
+   ],
+   "vartags": [
+    "happy",
+    "meditative",
+    "nowar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "It's Sunday Now",
+ "releasedate": "2016-05-10"
+}

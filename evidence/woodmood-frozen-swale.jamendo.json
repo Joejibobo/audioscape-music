@@ -1,0 +1,38 @@
+{
+ "album_name": "Swalestrider",
+ "artist_name": "WooDMooD",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1233734/mp32/",
+ "duration": 300,
+ "id": "1233734",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "soft",
+    "sad",
+    "atmosheric"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Frozen Swale",
+ "releasedate": "2015-05-25"
+}

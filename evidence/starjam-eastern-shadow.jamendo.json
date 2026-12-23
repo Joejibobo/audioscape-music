@@ -1,0 +1,35 @@
+{
+ "album_name": "Shadow Drop EP",
+ "artist_name": "Starjam",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1340798/mp32/",
+ "duration": 369,
+ "id": "1340798",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drumnbass"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eastern Shadow",
+ "releasedate": "2016-05-04"
+}

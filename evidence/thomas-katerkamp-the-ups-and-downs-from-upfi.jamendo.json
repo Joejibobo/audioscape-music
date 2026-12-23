@@ -1,0 +1,27 @@
+{
+ "album_name": "Piano Dishes",
+ "artist_name": "Thomas Katerkamp",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1043049/mp32/",
+ "duration": 339,
+ "id": "1043049",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Ups And Downs From Upfield",
+ "releasedate": "2013-06-20"
+}

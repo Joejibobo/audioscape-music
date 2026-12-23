@@ -1,0 +1,36 @@
+{
+ "album_name": "Traveling at night",
+ "artist_name": "Анатолий Дехт",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1282102/mp32/",
+ "duration": 170,
+ "id": "1282102",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano",
+    "orchestra"
+   ],
+   "vartags": [
+    "neutral",
+    "neoclassic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "travelling_at_nigh",
+ "releasedate": "2015-10-15"
+}

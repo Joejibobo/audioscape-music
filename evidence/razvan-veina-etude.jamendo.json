@@ -1,0 +1,36 @@
+{
+ "album_name": "Dreams Can Take You Anywhere",
+ "artist_name": "Razvan Veina",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1338342/mp32/",
+ "duration": 129,
+ "id": "1338342",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Etude",
+ "releasedate": "2016-04-23"
+}

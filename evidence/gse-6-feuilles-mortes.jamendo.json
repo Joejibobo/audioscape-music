@@ -1,0 +1,35 @@
+{
+ "album_name": "FAUSSES DAMES",
+ "artist_name": "GSE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1340387/mp32/",
+ "duration": 228,
+ "id": "1340387",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "pianiste"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "6 FEUILLES MORTES",
+ "releasedate": "2016-05-03"
+}

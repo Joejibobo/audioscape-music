@@ -1,0 +1,38 @@
+{
+ "album_name": "Nightcats In A Row",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1341457/mp32/",
+ "duration": 299,
+ "id": "1341457",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues",
+    "filmscore"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "soft",
+    "cinematic",
+    "food"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Day of the Fast Food",
+ "releasedate": "2016-05-10"
+}

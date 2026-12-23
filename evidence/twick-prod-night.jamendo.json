@@ -1,0 +1,32 @@
+{
+ "album_name": "Breathe EP",
+ "artist_name": "twick prod.",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1243521/mp32/",
+ "duration": 157,
+ "id": "1243521",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "twick"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night",
+ "releasedate": "2015-06-23"
+}

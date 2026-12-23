@@ -1,0 +1,38 @@
+{
+ "album_name": "Elements LP",
+ "artist_name": "Starjam",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1340791/mp32/",
+ "duration": 197,
+ "id": "1340791",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "garage",
+    "dubstep"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "zhengharp"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Malk and Starjam - Arabica",
+ "releasedate": "2016-05-04"
+}

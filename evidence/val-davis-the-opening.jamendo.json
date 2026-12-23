@@ -1,0 +1,35 @@
+{
+ "album_name": "Acoustic Meditation",
+ "artist_name": "Val Davis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1085260/mp32/",
+ "duration": 325,
+ "id": "1085260",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage"
+   ],
+   "instruments": [
+    "synthesizer",
+    "acousticbass"
+   ],
+   "vartags": [
+    "peaceful",
+    "meditative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Opening",
+ "releasedate": "2013-12-05"
+}

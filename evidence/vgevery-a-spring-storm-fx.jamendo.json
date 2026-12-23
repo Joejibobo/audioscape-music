@@ -1,0 +1,37 @@
+{
+ "album_name": "Inspiration",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1321521/mp32/",
+ "duration": 191,
+ "id": "1321521",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "atmospheric",
+    "meditative",
+    "neutral",
+    "storm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A Spring Storm (FX)",
+ "releasedate": "2016-02-25"
+}

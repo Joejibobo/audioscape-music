@@ -1,0 +1,36 @@
+{
+ "album_name": "Shadow Drop EP",
+ "artist_name": "Starjam",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1340796/mp32/",
+ "duration": 297,
+ "id": "1340796",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "trap"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Raindrop",
+ "releasedate": "2016-05-04"
+}

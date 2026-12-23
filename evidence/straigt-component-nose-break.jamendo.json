@@ -1,0 +1,36 @@
+{
+ "album_name": "Tanznacht",
+ "artist_name": "Straigt Component",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1338472/mp32/",
+ "duration": 374,
+ "id": "1338472",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nose break",
+ "releasedate": "2016-04-24"
+}

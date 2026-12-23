@@ -1,0 +1,36 @@
+{
+ "album_name": "The Secret of Shadows",
+ "artist_name": "Dj Quincy Ortiz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1342007/mp32/",
+ "duration": 192,
+ "id": "1342007",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "darkambient",
+    "balkan"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "chilout"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ Quincy Ortiz - love silence",
+ "releasedate": "2016-05-08"
+}

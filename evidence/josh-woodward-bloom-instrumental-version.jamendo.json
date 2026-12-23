@@ -1,0 +1,36 @@
+{
+ "album_name": "Addressed to the Stars (Instrumental Version)",
+ "artist_name": "Josh Woodward (Instrumental Versions)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1341651/mp32/",
+ "duration": 205,
+ "id": "1341651",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "folk",
+    "singersongwriter"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bloom (Instrumental Version)",
+ "releasedate": "2016-05-06"
+}

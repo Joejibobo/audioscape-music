@@ -1,0 +1,38 @@
+{
+ "album_name": "Yonael Patch",
+ "artist_name": "Yonael",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1266510/mp32/",
+ "duration": 227,
+ "id": "1266510",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "symphonic",
+    "experimental"
+   ],
+   "instruments": [
+    "tuba",
+    "cello"
+   ],
+   "vartags": [
+    "neutral",
+    "effets"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "le bolero de lionel",
+ "releasedate": "2015-08-23"
+}

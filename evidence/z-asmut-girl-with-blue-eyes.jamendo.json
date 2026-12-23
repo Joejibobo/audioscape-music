@@ -1,0 +1,35 @@
+{
+ "album_name": "Sound images IV",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1284983/mp32/",
+ "duration": 169,
+ "id": "1284983",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "downtempochillout"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Girl with blue eyes",
+ "releasedate": "2015-10-24"
+}

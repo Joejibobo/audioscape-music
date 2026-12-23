@@ -1,0 +1,36 @@
+{
+ "album_name": "Trance/Progressive Trance/Electro House (2011-2013)",
+ "artist_name": "AlexZavesa",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1336309/mp32/",
+ "duration": 381,
+ "id": "1336309",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "trance",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "energetic",
+    "rhythmic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "AleXZavesa - Deadly depth (Trance Dramatic)",
+ "releasedate": "2016-04-15"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "City Vibes",
+ "artist_name": "XBloome",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1159993/mp32/",
+ "duration": 355,
+ "id": "1159993",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "female",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "elecronic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "City Vibes",
+ "releasedate": "2014-10-13"
+}
