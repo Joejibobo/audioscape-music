@@ -1,0 +1,35 @@
+{
+ "album_name": "14x14",
+ "artist_name": "POA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1154263/mp32/",
+ "duration": 226,
+ "id": "1154263",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "flute"
+   ],
+   "vartags": [
+    "harmony"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "AQZ2XuVymXh3AR",
+ "releasedate": "2014-09-14"
+}

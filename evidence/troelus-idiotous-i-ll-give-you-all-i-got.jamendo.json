@@ -1,0 +1,38 @@
+{
+ "album_name": "Sometimes evil finds you",
+ "artist_name": "Troelus Idiotous",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1331159/mp32/",
+ "duration": 303,
+ "id": "1331159",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "neutral",
+    "antwerp"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I ll give you all I got",
+ "releasedate": "2016-03-28"
+}

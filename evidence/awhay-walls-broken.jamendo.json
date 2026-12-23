@@ -1,0 +1,34 @@
+{
+ "album_name": "Float",
+ "artist_name": "Awhay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1331941/mp32/",
+ "duration": 204,
+ "id": "1331941",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "hihats"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Walls Broken",
+ "releasedate": "2016-03-31"
+}

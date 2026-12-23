@@ -1,0 +1,36 @@
+{
+ "album_name": "Traveling at night",
+ "artist_name": "Анатолий Дехт",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1282095/mp32/",
+ "duration": 79,
+ "id": "1282095",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano",
+    "orchestra"
+   ],
+   "vartags": [
+    "neutral",
+    "neoclassic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "sky_melody",
+ "releasedate": "2015-10-15"
+}

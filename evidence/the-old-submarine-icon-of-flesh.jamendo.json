@@ -1,0 +1,36 @@
+{
+ "album_name": "Flawless",
+ "artist_name": "The Old Submarine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1209965/mp32/",
+ "duration": 210,
+ "id": "1209965",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "atmosheric"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Icon of Flesh",
+ "releasedate": "2015-03-20"
+}

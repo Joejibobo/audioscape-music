@@ -1,0 +1,35 @@
+{
+ "album_name": "Flawless",
+ "artist_name": "The Old Submarine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210119/mp32/",
+ "duration": 141,
+ "id": "1210119",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "atmospherical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "My Heart Is On The Right Side",
+ "releasedate": "2015-03-20"
+}

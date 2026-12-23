@@ -1,0 +1,38 @@
+{
+ "album_name": "The Piano Collection",
+ "artist_name": "Razvan Veina",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275157/mp32/",
+ "duration": 214,
+ "id": "1275157",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "neutral",
+    "orchester"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dreaming of You",
+ "releasedate": "2015-09-22"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Path",
+ "artist_name": "Truckstopdave",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1335511/mp32/",
+ "duration": 216,
+ "id": "1335511",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "instrmental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Path 3",
+ "releasedate": "2016-04-13"
+}

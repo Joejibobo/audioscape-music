@@ -1,0 +1,35 @@
+{
+ "album_name": "Wither",
+ "artist_name": "Temperament",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1324929/mp32/",
+ "duration": 377,
+ "id": "1324929",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "melancholic",
+    "brooding"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Creeping Malaise",
+ "releasedate": "2016-03-05"
+}

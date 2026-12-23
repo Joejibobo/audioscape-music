@@ -1,0 +1,37 @@
+{
+ "album_name": "Painting You",
+ "artist_name": "Silver Tongue",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1240291/mp32/",
+ "duration": 244,
+ "id": "1240291",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "piccolo"
+   ],
+   "vartags": [
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Perpetual Road",
+ "releasedate": "2015-06-14"
+}

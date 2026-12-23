@@ -1,0 +1,34 @@
+{
+ "album_name": "The Piano Collection",
+ "artist_name": "Razvan Veina",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275145/mp32/",
+ "duration": 231,
+ "id": "1275145",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "That's What I'll Always Love",
+ "releasedate": "2015-09-22"
+}

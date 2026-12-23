@@ -1,0 +1,36 @@
+{
+ "album_name": "If you can't handle the truth, face it",
+ "artist_name": "Oilboy's Aftersun",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1334556/mp32/",
+ "duration": 356,
+ "id": "1334556",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "house",
+    "tribal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "summer",
+    "happy",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The beginning part 2(Let the music take control)",
+ "releasedate": "2016-04-10"
+}

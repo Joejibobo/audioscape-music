@@ -1,0 +1,38 @@
+{
+ "album_name": "Music on hold",
+ "artist_name": "Zoop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1335126/mp32/",
+ "duration": 273,
+ "id": "1335126",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "saxophone",
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "city"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sfumato",
+ "releasedate": "2016-04-12"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Progressive Dance",
+ "artist_name": "AlexZavesa",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1333912/mp32/",
+ "duration": 399,
+ "id": "1333912",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "videogame",
+    "strange",
+    "neutral",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "AleXZavesa - Poseidon",
+ "releasedate": "2016-04-07"
+}

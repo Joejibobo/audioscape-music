@@ -1,0 +1,35 @@
+{
+ "album_name": "Wither",
+ "artist_name": "Temperament",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1324930/mp32/",
+ "duration": 401,
+ "id": "1324930",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "melancholic",
+    "frenetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Frenetic Soul",
+ "releasedate": "2016-03-05"
+}

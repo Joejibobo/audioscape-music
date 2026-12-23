@@ -1,0 +1,34 @@
+{
+ "album_name": "Path",
+ "artist_name": "Truckstopdave",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1335510/mp32/",
+ "duration": 185,
+ "id": "1335510",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Path 5",
+ "releasedate": "2016-04-13"
+}

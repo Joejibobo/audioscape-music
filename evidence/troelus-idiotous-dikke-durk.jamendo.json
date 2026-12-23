@@ -1,0 +1,38 @@
+{
+ "album_name": "Sometimes evil finds you",
+ "artist_name": "Troelus Idiotous",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1331164/mp32/",
+ "duration": 421,
+ "id": "1331164",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "neutral",
+    "rude"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dikke Durk",
+ "releasedate": "2016-03-28"
+}

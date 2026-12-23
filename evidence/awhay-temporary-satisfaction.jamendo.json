@@ -1,0 +1,36 @@
+{
+ "album_name": "Float",
+ "artist_name": "Awhay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1331940/mp32/",
+ "duration": 192,
+ "id": "1331940",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "hihats"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Temporary Satisfaction",
+ "releasedate": "2016-03-31"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Music on hold",
+ "artist_name": "Zoop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1335128/mp32/",
+ "duration": 247,
+ "id": "1335128",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "rock"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "news",
+    "action",
+    "neutral",
+    "flashback"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Not so... bad news",
+ "releasedate": "2016-04-12"
+}

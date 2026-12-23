@@ -1,0 +1,36 @@
+{
+ "album_name": "[EP] Journey Through The Universe",
+ "artist_name": "REC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1207848/mp32/",
+ "duration": 302,
+ "id": "1207848",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I Can Be Myself",
+ "releasedate": "2015-03-13"
+}

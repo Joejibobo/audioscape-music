@@ -1,0 +1,39 @@
+{
+ "album_name": "You",
+ "artist_name": "LorD and Master",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1330026/mp32/",
+ "duration": 466,
+ "id": "1330026",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electropop",
+    "synthpop",
+    "eurodance"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "conspiracy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "You - LorD and Master hooked on this remix",
+ "releasedate": "2016-03-23"
+}

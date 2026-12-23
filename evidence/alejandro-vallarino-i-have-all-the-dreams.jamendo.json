@@ -1,0 +1,35 @@
+{
+ "album_name": "Institutional Factory: Humans and Technology",
+ "artist_name": "Alejandro Vallarino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1329469/mp32/",
+ "duration": 152,
+ "id": "1329469",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "motivational",
+    "enterprise"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I have all the dreams",
+ "releasedate": "2016-03-21"
+}

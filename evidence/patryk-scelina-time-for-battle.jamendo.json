@@ -1,0 +1,37 @@
+{
+ "album_name": "Music Tells a Story",
+ "artist_name": "Patryk Scelina",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1332269/mp32/",
+ "duration": 75,
+ "id": "1332269",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "world",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Time for Battle",
+ "releasedate": "2016-04-01"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "THIS IS THE COLOR",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1334266/mp32/",
+ "duration": 227,
+ "id": "1334266",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "groovy",
+    "neutral",
+    "relaxent"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Who Are You",
+ "releasedate": "2016-04-09"
+}

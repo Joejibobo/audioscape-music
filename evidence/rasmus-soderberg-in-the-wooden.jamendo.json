@@ -1,0 +1,37 @@
+{
+ "album_name": "All I Want Us To Know Pt.1",
+ "artist_name": "Rasmus Söderberg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1273428/mp32/",
+ "duration": 246,
+ "id": "1273428",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "singersongwriter"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In The Wooden",
+ "releasedate": "2015-09-16"
+}

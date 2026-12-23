@@ -1,0 +1,34 @@
+{
+ "album_name": "The Piano Collection",
+ "artist_name": "Razvan Veina",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1275156/mp32/",
+ "duration": 255,
+ "id": "1275156",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I Will Always Be Here",
+ "releasedate": "2015-09-22"
+}

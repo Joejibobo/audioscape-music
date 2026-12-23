@@ -1,0 +1,39 @@
+{
+ "album_name": "Music on hold",
+ "artist_name": "Zoop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1335129/mp32/",
+ "duration": 246,
+ "id": "1335129",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "electronic"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "film",
+    "peaceful",
+    "neutral",
+    "easy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spam 15",
+ "releasedate": "2016-04-12"
+}

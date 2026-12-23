@@ -1,0 +1,38 @@
+{
+ "album_name": "Sometimes evil finds you",
+ "artist_name": "Troelus Idiotous",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1331160/mp32/",
+ "duration": 300,
+ "id": "1331160",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "neutral",
+    "antwerp"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "You dont wanna know",
+ "releasedate": "2016-03-28"
+}

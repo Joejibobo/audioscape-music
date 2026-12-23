@@ -1,0 +1,33 @@
+{
+ "album_name": "Synthésic remasterisé vol 4",
+ "artist_name": "SYNTHESIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1304932/mp32/",
+ "duration": 317,
+ "id": "1304932",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "synthtiseur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Je suis venu te dire que je m en vais",
+ "releasedate": "2016-01-02"
+}

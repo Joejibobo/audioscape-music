@@ -1,0 +1,31 @@
+{
+ "album_name": "dog",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1333973/mp32/",
+ "duration": 251,
+ "id": "1333973",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "efaerfaerfearferf"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "9777",
+ "releasedate": "2016-04-07"
+}

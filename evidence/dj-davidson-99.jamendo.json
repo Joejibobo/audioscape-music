@@ -1,0 +1,32 @@
+{
+ "album_name": "groove",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1334151/mp32/",
+ "duration": 227,
+ "id": "1334151",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "rock",
+    "african"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ger"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "99",
+ "releasedate": "2016-04-08"
+}

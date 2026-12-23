@@ -1,0 +1,38 @@
+{
+ "album_name": "Veintitrés cincuenta y nueve",
+ "artist_name": "Shipititez tha Viruz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1332177/mp32/",
+ "duration": 294,
+ "id": "1332177",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "lofi",
+    "experimental"
+   ],
+   "instruments": [
+    "bells",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "midnight"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Veintitrés cincuenta y nueve",
+ "releasedate": "2016-04-01"
+}

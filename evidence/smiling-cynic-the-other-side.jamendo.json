@@ -1,0 +1,35 @@
+{
+ "album_name": "Between Worlds",
+ "artist_name": "Smiling Cynic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1180671/mp32/",
+ "duration": 226,
+ "id": "1180671",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "minimal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the other side",
+ "releasedate": "2014-12-31"
+}

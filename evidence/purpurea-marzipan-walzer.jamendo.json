@@ -1,0 +1,35 @@
+{
+ "album_name": "Schöne, stille Zeit",
+ "artist_name": "Purpurea",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1174046/mp32/",
+ "duration": 356,
+ "id": "1174046",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "classical"
+   ],
+   "instruments": [
+    "piano",
+    "flute"
+   ],
+   "vartags": [
+    "bläser"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Marzipan Walzer",
+ "releasedate": "2014-12-15"
+}

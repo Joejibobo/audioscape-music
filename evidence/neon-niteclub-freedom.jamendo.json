@@ -1,0 +1,40 @@
+{
+ "album_name": "Her",
+ "artist_name": "Neon NiteClub",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1331968/mp32/",
+ "duration": 182,
+ "id": "1331968",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electropop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "retro",
+    "soft",
+    "fun",
+    "happy",
+    "dancey"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Freedom",
+ "releasedate": "2016-03-31"
+}

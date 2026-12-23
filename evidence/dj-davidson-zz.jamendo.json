@@ -1,0 +1,31 @@
+{
+ "album_name": "slidedogs",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1334220/mp32/",
+ "duration": 260,
+ "id": "1334220",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "reggaerock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "zz",
+ "releasedate": "2016-04-08"
+}

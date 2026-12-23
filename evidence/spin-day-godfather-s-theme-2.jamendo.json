@@ -1,0 +1,37 @@
+{
+ "album_name": "Spin Day And The Emotional Godfather",
+ "artist_name": "Spin Day",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1182881/mp32/",
+ "duration": 302,
+ "id": "1182881",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "piano",
+    "guitar"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Godfather's Theme",
+ "releasedate": "2015-01-07"
+}

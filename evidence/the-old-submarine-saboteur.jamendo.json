@@ -1,0 +1,37 @@
+{
+ "album_name": "Flawless",
+ "artist_name": "The Old Submarine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1210122/mp32/",
+ "duration": 116,
+ "id": "1210122",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "atmospherical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Saboteur",
+ "releasedate": "2015-03-20"
+}

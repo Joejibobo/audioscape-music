@@ -1,0 +1,40 @@
+{
+ "album_name": "Music on hold",
+ "artist_name": "Zoop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1335123/mp32/",
+ "duration": 278,
+ "id": "1335123",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "electronic",
+    "idm"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "film",
+    "travel",
+    "neutral",
+    "sky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Trace to the.sky",
+ "releasedate": "2016-04-12"
+}
