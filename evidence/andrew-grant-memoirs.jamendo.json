@@ -1,0 +1,33 @@
+{
+ "album_name": "Beautiful day",
+ "artist_name": "Andrew Grant",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1342830/mp32/",
+ "duration": 101,
+ "id": "1342830",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "disco",
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "clasic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Memoirs",
+ "releasedate": "2016-05-10"
+}

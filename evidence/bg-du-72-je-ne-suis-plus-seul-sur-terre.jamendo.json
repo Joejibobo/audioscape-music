@@ -1,0 +1,38 @@
+{
+ "album_name": "Stress et Paillettes",
+ "artist_name": "BG du 72",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1346512/mp32/",
+ "duration": 171,
+ "id": "1346512",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "je ne suis plus seul sur terre",
+ "releasedate": "2016-05-23"
+}

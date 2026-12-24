@@ -1,0 +1,36 @@
+{
+ "album_name": "Hardcore Scm - 2015",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1348221/mp32/",
+ "duration": 413,
+ "id": "1348221",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Riding The Aurora [Trance]",
+ "releasedate": "2016-05-30"
+}

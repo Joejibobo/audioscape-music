@@ -1,0 +1,33 @@
+{
+ "album_name": "#JUMPUPCREW VOL.1",
+ "artist_name": "jumpupcrew",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1347242/mp32/",
+ "duration": 268,
+ "id": "1347242",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "drumnbass"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "jumpup"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02. Dub Dealer - Change Reality",
+ "releasedate": "2016-05-26"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Stress et Paillettes",
+ "artist_name": "BG du 72",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1346517/mp32/",
+ "duration": 104,
+ "id": "1346517",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "chansonfrancaise",
+    "lofi",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "digitale",
+ "releasedate": "2016-05-23"
+}

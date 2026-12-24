@@ -1,0 +1,39 @@
+{
+ "album_name": "The Little Things",
+ "artist_name": "Mark.Nine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1345185/mp32/",
+ "duration": 282,
+ "id": "1345185",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "idm"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "happy",
+    "energetic",
+    "chorus"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wake Me Up",
+ "releasedate": "2016-05-19"
+}

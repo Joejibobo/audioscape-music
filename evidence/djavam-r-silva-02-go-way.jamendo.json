@@ -1,0 +1,30 @@
+{
+ "album_name": "New Electro",
+ "artist_name": "Djavam R. Silva",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1347731/mp32/",
+ "duration": 350,
+ "id": "1347731",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "housetech"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02_go way",
+ "releasedate": "2016-05-28"
+}

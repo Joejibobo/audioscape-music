@@ -1,0 +1,36 @@
+{
+ "album_name": "Blacklisted(The dirty tracks)",
+ "artist_name": "Practitune",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1346168/mp32/",
+ "duration": 243,
+ "id": "1346168",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "retro",
+    "neutral",
+    "techpop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bastard",
+ "releasedate": "2016-05-22"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "The Little Things",
+ "artist_name": "Mark.Nine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1345181/mp32/",
+ "duration": 284,
+ "id": "1345181",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "haunting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Devil You Know",
+ "releasedate": "2016-05-19"
+}

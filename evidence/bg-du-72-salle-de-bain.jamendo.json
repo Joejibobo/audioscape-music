@@ -1,0 +1,36 @@
+{
+ "album_name": "Stress et Paillettes",
+ "artist_name": "BG du 72",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1346515/mp32/",
+ "duration": 165,
+ "id": "1346515",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "salle de bain",
+ "releasedate": "2016-05-23"
+}

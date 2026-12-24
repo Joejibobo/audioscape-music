@@ -1,0 +1,35 @@
+{
+ "album_name": "The Little Things",
+ "artist_name": "Mark.Nine",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1345180/mp32/",
+ "duration": 207,
+ "id": "1345180",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral",
+    "unique"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ADHDA",
+ "releasedate": "2016-05-19"
+}

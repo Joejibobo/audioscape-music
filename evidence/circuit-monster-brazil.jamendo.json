@@ -1,0 +1,35 @@
+{
+ "album_name": "SILENT GREEN",
+ "artist_name": "Circuit Monster",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1344070/mp32/",
+ "duration": 219,
+ "id": "1344070",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "electronic",
+    "electropop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "newzealand"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Brazil",
+ "releasedate": "2016-05-15"
+}

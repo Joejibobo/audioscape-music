@@ -1,0 +1,36 @@
+{
+ "album_name": "Blacklisted(The dirty tracks)",
+ "artist_name": "Practitune",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1346182/mp32/",
+ "duration": 273,
+ "id": "1346182",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "retro",
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Peter the pumpkin eater",
+ "releasedate": "2016-05-22"
+}
