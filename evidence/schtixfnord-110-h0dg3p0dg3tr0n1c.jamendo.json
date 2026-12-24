@@ -1,0 +1,37 @@
+{
+ "album_name": "sic infit",
+ "artist_name": "schtixfnorD",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1352329/mp32/",
+ "duration": 259,
+ "id": "1352329",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "psychedelic",
+    "sad",
+    "linux"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "110 - h0dg3p0dg3tr0n1c",
+ "releasedate": "2016-06-11"
+}

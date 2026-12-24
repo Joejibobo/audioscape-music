@@ -1,0 +1,35 @@
+{
+ "album_name": "this is free music 2016",
+ "artist_name": "Jetronic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1354475/mp32/",
+ "duration": 245,
+ "id": "1354475",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drumnbass",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "free"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dj CreySis - Flute",
+ "releasedate": "2016-06-18"
+}

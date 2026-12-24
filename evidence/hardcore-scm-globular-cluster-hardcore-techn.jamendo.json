@@ -1,0 +1,33 @@
+{
+ "album_name": "Hardcore Scm - 2015",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1348233/mp32/",
+ "duration": 442,
+ "id": "1348233",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "hardcore",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Globular Cluster [Hardcore Techno]",
+ "releasedate": "2016-05-30"
+}

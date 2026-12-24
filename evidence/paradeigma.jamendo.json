@@ -1,0 +1,33 @@
+{
+ "album_name": "Воскресенье день сомнений",
+ "artist_name": "Paradeigma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1352955/mp32/",
+ "duration": 200,
+ "id": "1352955",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "gondenageofhiphop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Движение в сторону зимы",
+ "releasedate": "2016-06-13"
+}

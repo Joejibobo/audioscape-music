@@ -1,0 +1,36 @@
+{
+ "album_name": "Memories",
+ "artist_name": "Dark Life Note",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1353185/mp32/",
+ "duration": 180,
+ "id": "1353185",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "energetic",
+    "music"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Life Note - It Hurts Me to Let You Go",
+ "releasedate": "2016-06-14"
+}

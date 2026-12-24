@@ -1,0 +1,35 @@
+{
+ "album_name": "nanocost 18",
+ "artist_name": "nanocost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1352498/mp32/",
+ "duration": 131,
+ "id": "1352498",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "punk"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "versioneando",
+ "releasedate": "2016-06-11"
+}

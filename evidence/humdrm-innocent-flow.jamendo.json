@@ -1,0 +1,36 @@
+{
+ "album_name": "Stop playing with my emotions",
+ "artist_name": "Humdrm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1349828/mp32/",
+ "duration": 375,
+ "id": "1349828",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "reggae",
+    "dub",
+    "downtempo"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "neutral",
+    "easy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Innocent flow",
+ "releasedate": "2016-06-04"
+}

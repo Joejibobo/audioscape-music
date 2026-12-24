@@ -1,0 +1,30 @@
+{
+ "album_name": "Flaxas ep",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/135355/mp32/",
+ "duration": 458,
+ "id": "135355",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flaxas 4",
+ "releasedate": "2008-02-12"
+}

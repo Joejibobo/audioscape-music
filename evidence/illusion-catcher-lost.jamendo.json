@@ -1,0 +1,35 @@
+{
+ "album_name": "Cosmogony (2015)",
+ "artist_name": "Illusion Catcher",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1349869/mp32/",
+ "duration": 302,
+ "id": "1349869",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "lofi",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "noway"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lost",
+ "releasedate": "2016-06-05"
+}

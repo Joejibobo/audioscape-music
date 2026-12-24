@@ -1,0 +1,34 @@
+{
+ "album_name": "'I'",
+ "artist_name": "ROZKOL",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1349410/mp32/",
+ "duration": 156,
+ "id": "1349410",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "No Cause for Alarm",
+ "releasedate": "2016-06-03"
+}

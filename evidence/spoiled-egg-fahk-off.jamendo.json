@@ -1,0 +1,35 @@
+{
+ "album_name": "It shouldn't be alive",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1354526/mp32/",
+ "duration": 399,
+ "id": "1354526",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "ebm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "thenetherlands"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fahk off",
+ "releasedate": "2016-06-18"
+}
