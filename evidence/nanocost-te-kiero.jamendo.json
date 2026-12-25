@@ -1,0 +1,36 @@
+{
+ "album_name": "nanocost19",
+ "artist_name": "nanocost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1363675/mp32/",
+ "duration": 115,
+ "id": "1363675",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ska"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "voz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "te kiero",
+ "releasedate": "2016-07-29"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Reach your head",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1359103/mp32/",
+ "duration": 199,
+ "id": "1359103",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "synthpop",
+    "acidhouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "synt"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "fest",
+ "releasedate": "2016-07-09"
+}

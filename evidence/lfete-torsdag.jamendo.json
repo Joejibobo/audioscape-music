@@ -1,0 +1,38 @@
+{
+ "album_name": "Reach your head",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1359107/mp32/",
+ "duration": 196,
+ "id": "1359107",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "trance"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "elpiano"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "torsdag",
+ "releasedate": "2016-07-09"
+}

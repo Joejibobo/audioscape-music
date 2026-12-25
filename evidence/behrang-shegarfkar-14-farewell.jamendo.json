@@ -1,0 +1,34 @@
+{
+ "album_name": "Taranehe Kuchake man-OST",
+ "artist_name": "Behrang Shegarfkar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360445/mp32/",
+ "duration": 130,
+ "id": "1360445",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "stringensemble"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "14.Farewell",
+ "releasedate": "2016-07-15"
+}

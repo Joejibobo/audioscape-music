@@ -1,0 +1,35 @@
+{
+ "album_name": "Eat me",
+ "artist_name": "Zero V",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360652/mp32/",
+ "duration": 268,
+ "id": "1360652",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "hilversum"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Toned",
+ "releasedate": "2016-07-15"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "concordia",
+ "artist_name": "En 3 palabras",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1363737/mp32/",
+ "duration": 170,
+ "id": "1363737",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "ambient",
+    "soul"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "INSTRUMENTAL LA FLOR DE MI JARDIN",
+ "releasedate": "2016-07-29"
+}

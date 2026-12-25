@@ -1,0 +1,30 @@
+{
+ "album_name": "The Lost Files",
+ "artist_name": "HP",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1362766/mp32/",
+ "duration": 192,
+ "id": "1362766",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Soulmate",
+ "releasedate": "2016-07-26"
+}

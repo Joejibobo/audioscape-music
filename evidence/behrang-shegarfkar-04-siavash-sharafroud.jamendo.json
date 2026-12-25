@@ -1,0 +1,34 @@
+{
+ "album_name": "Taranehe Kuchake man-OST",
+ "artist_name": "Behrang Shegarfkar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360432/mp32/",
+ "duration": 65,
+ "id": "1360432",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "reggae",
+    "dance",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "xylophon"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "04.Siavash-sharafroud",
+ "releasedate": "2016-07-15"
+}

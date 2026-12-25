@@ -1,0 +1,37 @@
+{
+ "album_name": "Reach your head",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1359104/mp32/",
+ "duration": 384,
+ "id": "1359104",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "female",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass",
+    "violin"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "laing in the midlle of the road",
+ "releasedate": "2016-07-09"
+}

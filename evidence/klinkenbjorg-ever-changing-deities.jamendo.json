@@ -1,0 +1,34 @@
+{
+ "album_name": "KLINK-EP-BJÖRG",
+ "artist_name": "KLINKENBJÖRG",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360817/mp32/",
+ "duration": 218,
+ "id": "1360817",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "piano",
+    "orchestra"
+   ],
+   "vartags": [
+    "epic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ever Changing Deities",
+ "releasedate": "2016-07-16"
+}

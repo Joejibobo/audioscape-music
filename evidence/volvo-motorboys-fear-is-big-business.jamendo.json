@@ -1,0 +1,35 @@
+{
+ "album_name": "Swedish dessert",
+ "artist_name": "Volvo Motorboys",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364013/mp32/",
+ "duration": 402,
+ "id": "1364013",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "stockholm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fear is big business",
+ "releasedate": "2016-07-30"
+}

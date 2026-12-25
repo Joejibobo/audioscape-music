@@ -1,0 +1,35 @@
+{
+ "album_name": "II",
+ "artist_name": "ROZKOL",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358924/mp32/",
+ "duration": 243,
+ "id": "1358924",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "cavern"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Den",
+ "releasedate": "2016-07-08"
+}

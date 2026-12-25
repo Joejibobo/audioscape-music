@@ -1,0 +1,33 @@
+{
+ "album_name": "Jesus would listen to this 100%",
+ "artist_name": "KLINKENBJÖRG",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360809/mp32/",
+ "duration": 204,
+ "id": "1360809",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "strings",
+    "orchestra"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nostalgic Blunt",
+ "releasedate": "2016-07-16"
+}

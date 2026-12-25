@@ -1,0 +1,37 @@
+{
+ "album_name": "Taranehe Kuchake man-OST",
+ "artist_name": "Behrang Shegarfkar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360438/mp32/",
+ "duration": 117,
+ "id": "1360438",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "synthetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "08.Radio",
+ "releasedate": "2016-07-15"
+}

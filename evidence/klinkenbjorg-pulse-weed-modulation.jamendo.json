@@ -1,0 +1,36 @@
+{
+ "album_name": "Jesus would listen to this 100%",
+ "artist_name": "KLINKENBJÖRG",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360810/mp32/",
+ "duration": 182,
+ "id": "1360810",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dubstep"
+   ],
+   "instruments": [
+    "synthesizer",
+    "harpsichord"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pulse Weed Modulation",
+ "releasedate": "2016-07-16"
+}

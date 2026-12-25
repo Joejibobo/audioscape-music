@@ -1,0 +1,38 @@
+{
+ "album_name": "Reach your head",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1359101/mp32/",
+ "duration": 128,
+ "id": "1359101",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "trance",
+    "newage"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "trompet"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "before dinner",
+ "releasedate": "2016-07-09"
+}

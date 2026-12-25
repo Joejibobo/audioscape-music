@@ -1,0 +1,35 @@
+{
+ "album_name": "KLINK-EP-BJÖRG",
+ "artist_name": "KLINKENBJÖRG",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360849/mp32/",
+ "duration": 245,
+ "id": "1360849",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Congruent Spheres",
+ "releasedate": "2016-07-16"
+}

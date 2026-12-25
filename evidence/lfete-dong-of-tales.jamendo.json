@@ -1,0 +1,38 @@
+{
+ "album_name": "Reach your head",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1359110/mp32/",
+ "duration": 221,
+ "id": "1359110",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "female",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "newage"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "hihat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "dong of tales",
+ "releasedate": "2016-07-09"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Eat me",
+ "artist_name": "Zero V",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360653/mp32/",
+ "duration": 369,
+ "id": "1360653",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "drone",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "neutral",
+    "thenetherlands"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The journeyman joiner",
+ "releasedate": "2016-07-15"
+}

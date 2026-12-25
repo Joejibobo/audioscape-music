@@ -1,0 +1,37 @@
+{
+ "album_name": "Betrays Before Explore",
+ "artist_name": "Zagreb",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1363029/mp32/",
+ "duration": 224,
+ "id": "1363029",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "newwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "want"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Want",
+ "releasedate": "2016-07-26"
+}

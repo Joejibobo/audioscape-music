@@ -1,0 +1,34 @@
+{
+ "album_name": "Swedish dessert",
+ "artist_name": "Volvo Motorboys",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364012/mp32/",
+ "duration": 386,
+ "id": "1364012",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "techno"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "stockholm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Let the rhythm take control",
+ "releasedate": "2016-07-30"
+}

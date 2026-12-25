@@ -1,0 +1,36 @@
+{
+ "album_name": "II",
+ "artist_name": "ROZKOL",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358926/mp32/",
+ "duration": 145,
+ "id": "1358926",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "darkambient"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Split It Apart",
+ "releasedate": "2016-07-08"
+}

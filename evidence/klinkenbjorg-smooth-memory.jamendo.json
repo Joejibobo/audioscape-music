@@ -1,0 +1,35 @@
+{
+ "album_name": "Jesus would listen to this 100%",
+ "artist_name": "KLINKENBJÖRG",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360812/mp32/",
+ "duration": 271,
+ "id": "1360812",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "piano",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Smooth Memory",
+ "releasedate": "2016-07-16"
+}

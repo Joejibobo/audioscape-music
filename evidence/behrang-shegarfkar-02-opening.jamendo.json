@@ -1,0 +1,36 @@
+{
+ "album_name": "Taranehe Kuchake man-OST",
+ "artist_name": "Behrang Shegarfkar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360430/mp32/",
+ "duration": 92,
+ "id": "1360430",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "oriental",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "synthetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02.opening",
+ "releasedate": "2016-07-15"
+}

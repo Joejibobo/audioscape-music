@@ -1,0 +1,33 @@
+{
+ "album_name": "Moon",
+ "artist_name": "Reality Is Candy (except for The Truth)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1363953/mp32/",
+ "duration": 136,
+ "id": "1363953",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "samples"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reality Is Candy - Moon featuring steelyvibe - 18 Shadow Ash",
+ "releasedate": "2016-07-29"
+}

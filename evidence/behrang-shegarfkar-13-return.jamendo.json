@@ -1,0 +1,37 @@
+{
+ "album_name": "Taranehe Kuchake man-OST",
+ "artist_name": "Behrang Shegarfkar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360444/mp32/",
+ "duration": 84,
+ "id": "1360444",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "synthesiseur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "13.Return",
+ "releasedate": "2016-07-15"
+}

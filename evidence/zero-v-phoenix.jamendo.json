@@ -1,0 +1,36 @@
+{
+ "album_name": "Eat me",
+ "artist_name": "Zero V",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360646/mp32/",
+ "duration": 244,
+ "id": "1360646",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "neutral",
+    "thenetherlands"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Phoenix",
+ "releasedate": "2016-07-15"
+}

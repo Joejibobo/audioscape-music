@@ -1,0 +1,31 @@
+{
+ "album_name": "Places For Love",
+ "artist_name": "Dwight Williams",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1360902/mp32/",
+ "duration": 251,
+ "id": "1360902",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dmwmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lost And Found",
+ "releasedate": "2016-07-16"
+}
