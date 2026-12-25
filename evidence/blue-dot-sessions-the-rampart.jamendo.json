@@ -1,0 +1,36 @@
+{
+ "album_name": "Castle Danger",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365620/mp32/",
+ "duration": 163,
+ "id": "1365620",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "thematic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Rampart",
+ "releasedate": "2016-08-04"
+}

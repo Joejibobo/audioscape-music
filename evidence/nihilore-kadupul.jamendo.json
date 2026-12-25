@@ -1,0 +1,35 @@
+{
+ "album_name": "The Hermeneutic Circle",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364890/mp32/",
+ "duration": 221,
+ "id": "1364890",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "blues",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "bluesfunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Kadupul",
+ "releasedate": "2016-08-03"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Caruthersville",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365403/mp32/",
+ "duration": 193,
+ "id": "1365403",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "electricpiano"
+   ],
+   "vartags": [
+    "minimal",
+    "soft",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flitless",
+ "releasedate": "2016-08-04"
+}

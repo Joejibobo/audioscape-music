@@ -1,0 +1,38 @@
+{
+ "album_name": "The Hermeneutic Circle",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364893/mp32/",
+ "duration": 372,
+ "id": "1364893",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "trance",
+    "trap"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "80s",
+    "sad",
+    "synthesis"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "10,000 People Chanting, &quot;I'm an Individual&quot;",
+ "releasedate": "2016-08-03"
+}

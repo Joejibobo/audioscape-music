@@ -1,0 +1,36 @@
+{
+ "album_name": "Overcast Loop",
+ "artist_name": "M D",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364868/mp32/",
+ "duration": 331,
+ "id": "1364868",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "dance",
+    "loop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "dancee"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mayhem (orginal mix)",
+ "releasedate": "2016-08-03"
+}

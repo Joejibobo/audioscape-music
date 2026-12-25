@@ -1,0 +1,36 @@
+{
+ "album_name": "The days we will never have",
+ "artist_name": "Eugene Naumenko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365786/mp32/",
+ "duration": 186,
+ "id": "1365786",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral",
+    "ambent"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The World after Us (feat. Diag)",
+ "releasedate": "2016-08-05"
+}

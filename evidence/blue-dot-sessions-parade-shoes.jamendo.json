@@ -1,0 +1,37 @@
+{
+ "album_name": "Arc and Crescent",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365379/mp32/",
+ "duration": 214,
+ "id": "1365379",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "march",
+    "filmscore"
+   ],
+   "instruments": [
+    "horn"
+   ],
+   "vartags": [
+    "minimal",
+    "neutral",
+    "neworleans"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Parade Shoes",
+ "releasedate": "2016-08-04"
+}

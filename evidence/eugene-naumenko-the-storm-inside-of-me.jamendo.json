@@ -1,0 +1,35 @@
+{
+ "album_name": "The days we will never have",
+ "artist_name": "Eugene Naumenko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365788/mp32/",
+ "duration": 220,
+ "id": "1365788",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "atmospherical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Storm inside of me",
+ "releasedate": "2016-08-05"
+}

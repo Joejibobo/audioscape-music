@@ -1,0 +1,35 @@
+{
+ "album_name": "Overcast Loop",
+ "artist_name": "M D",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364866/mp32/",
+ "duration": 339,
+ "id": "1364866",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "loop",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "sperimentale"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "B24 (original mix)",
+ "releasedate": "2016-08-03"
+}

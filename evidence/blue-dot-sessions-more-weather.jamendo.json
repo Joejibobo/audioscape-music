@@ -1,0 +1,39 @@
+{
+ "album_name": "Albany, NY",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365341/mp32/",
+ "duration": 223,
+ "id": "1365341",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "vibraphone",
+    "percussion"
+   ],
+   "vartags": [
+    "atmospheric",
+    "minimal",
+    "peaceful",
+    "neutral",
+    "tonal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "More Weather",
+ "releasedate": "2016-08-04"
+}

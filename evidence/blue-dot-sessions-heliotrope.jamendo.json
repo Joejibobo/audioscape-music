@@ -1,0 +1,38 @@
+{
+ "album_name": "Aeronaut",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365336/mp32/",
+ "duration": 205,
+ "id": "1365336",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "guitar"
+   ],
+   "vartags": [
+    "minimal",
+    "fun",
+    "happy",
+    "propelled"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heliotrope",
+ "releasedate": "2016-08-04"
+}

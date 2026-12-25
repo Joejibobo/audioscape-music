@@ -1,0 +1,37 @@
+{
+ "album_name": "Caruthersville",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365412/mp32/",
+ "duration": 349,
+ "id": "1365412",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "cajon"
+   ],
+   "vartags": [
+    "minimal",
+    "happy",
+    "inspirational",
+    "subdued"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Waypoint 7",
+ "releasedate": "2016-08-04"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Arc and Crescent",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365381/mp32/",
+ "duration": 159,
+ "id": "1365381",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "brass"
+   ],
+   "vartags": [
+    "minimal",
+    "dirge"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Third in Line",
+ "releasedate": "2016-08-04"
+}

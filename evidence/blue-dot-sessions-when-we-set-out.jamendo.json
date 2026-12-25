@@ -1,0 +1,38 @@
+{
+ "album_name": "Arc and Crescent",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365382/mp32/",
+ "duration": 225,
+ "id": "1365382",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "march",
+    "filmscore"
+   ],
+   "instruments": [
+    "trombone",
+    "brass"
+   ],
+   "vartags": [
+    "minimal",
+    "sad",
+    "understated"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "When We Set Out",
+ "releasedate": "2016-08-04"
+}

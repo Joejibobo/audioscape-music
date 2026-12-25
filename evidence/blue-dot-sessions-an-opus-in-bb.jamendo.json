@@ -1,0 +1,37 @@
+{
+ "album_name": "Blue Nocturnal",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365397/mp32/",
+ "duration": 208,
+ "id": "1365397",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "marimba",
+    "electricpiano"
+   ],
+   "vartags": [
+    "minimal",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "An Opus in Bb",
+ "releasedate": "2016-08-04"
+}

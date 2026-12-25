@@ -1,0 +1,35 @@
+{
+ "album_name": "Chaos",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364631/mp32/",
+ "duration": 172,
+ "id": "1364631",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "neutral",
+    "destruction"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fiend Of Chaos",
+ "releasedate": "2016-08-02"
+}

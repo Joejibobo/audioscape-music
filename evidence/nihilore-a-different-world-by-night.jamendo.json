@@ -1,0 +1,37 @@
+{
+ "album_name": "The Hermeneutic Circle",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364886/mp32/",
+ "duration": 296,
+ "id": "1364886",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "psytrance",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "epic",
+    "epicdrums"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A Different World By Night",
+ "releasedate": "2016-08-03"
+}

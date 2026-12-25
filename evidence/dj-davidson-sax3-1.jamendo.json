@@ -1,0 +1,32 @@
+{
+ "album_name": "jazzpiano",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364477/mp32/",
+ "duration": 210,
+ "id": "1364477",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "green"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "sax3 (1)",
+ "releasedate": "2016-08-01"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "230716",
+ "artist_name": "miba",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364449/mp32/",
+ "duration": 72,
+ "id": "1364449",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "indie",
+    "soul"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "dreams"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "04 - miba - 0518",
+ "releasedate": "2016-08-01"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "The Hermeneutic Circle",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1364888/mp32/",
+ "duration": 258,
+ "id": "1364888",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "eurodance",
+    "tribal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "carribean"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Other",
+ "releasedate": "2016-08-03"
+}

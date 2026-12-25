@@ -1,0 +1,38 @@
+{
+ "album_name": "Bayou Birds",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365390/mp32/",
+ "duration": 203,
+ "id": "1365390",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "ukulele"
+   ],
+   "vartags": [
+    "minimal",
+    "uplifting",
+    "inspirational",
+    "thematic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wingspan",
+ "releasedate": "2016-08-04"
+}
