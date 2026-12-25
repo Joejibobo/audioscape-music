@@ -1,0 +1,38 @@
+{
+ "album_name": "Year of the Twang",
+ "artist_name": "kbongos",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358033/mp32/",
+ "duration": 143,
+ "id": "1358033",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "dance",
+    "country"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "soft",
+    "neutral",
+    "stuff"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mello Jazz Melody",
+ "releasedate": "2016-07-04"
+}

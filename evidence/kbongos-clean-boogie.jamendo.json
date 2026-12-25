@@ -1,0 +1,37 @@
+{
+ "album_name": "Year of the Twang",
+ "artist_name": "kbongos",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358032/mp32/",
+ "duration": 168,
+ "id": "1358032",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "blues",
+    "country"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "etc"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Clean Boogie",
+ "releasedate": "2016-07-04"
+}

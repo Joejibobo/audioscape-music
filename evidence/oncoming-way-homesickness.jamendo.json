@@ -1,0 +1,35 @@
+{
+ "album_name": "Infinities",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358361/mp32/",
+ "duration": 264,
+ "id": "1358361",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "chillambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Homesickness",
+ "releasedate": "2016-07-05"
+}

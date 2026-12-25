@@ -1,0 +1,38 @@
+{
+ "album_name": "Big Island Party Sounds",
+ "artist_name": "BIPS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1357761/mp32/",
+ "duration": 175,
+ "id": "1357761",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "crickets"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cricket Hymn, Pt. III",
+ "releasedate": "2016-07-02"
+}

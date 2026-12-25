@@ -1,0 +1,36 @@
+{
+ "album_name": "Secret Paradise",
+ "artist_name": "Dj Quincy Ortiz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1355567/mp32/",
+ "duration": 335,
+ "id": "1355567",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "happy",
+    "relaxingchill"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ Quincy Ortiz - Your Sweet Taste",
+ "releasedate": "2016-06-23"
+}

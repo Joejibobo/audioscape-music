@@ -1,0 +1,37 @@
+{
+ "album_name": "Are you a man or a mouse?",
+ "artist_name": "Mongrel",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1357527/mp32/",
+ "duration": 363,
+ "id": "1357527",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "breakbeat",
+    "jungle"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "thenetherlands"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Are you a man or a mouse?",
+ "releasedate": "2016-07-01"
+}

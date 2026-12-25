@@ -1,0 +1,32 @@
+{
+ "album_name": "Winner",
+ "artist_name": "Oleg Fokin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1356095/mp32/",
+ "duration": 102,
+ "id": "1356095",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "rock",
+    "funk",
+    "house"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 - Oleg Fokin via Flashback - Blues Funk",
+ "releasedate": "2016-06-26"
+}

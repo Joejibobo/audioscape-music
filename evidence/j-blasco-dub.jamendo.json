@@ -1,0 +1,36 @@
+{
+ "album_name": "Eclipse II",
+ "artist_name": "J.Blasco",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1356208/mp32/",
+ "duration": 269,
+ "id": "1356208",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "trance",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "sintetizadorespluginsflstudio"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "dub",
+ "releasedate": "2016-06-27"
+}

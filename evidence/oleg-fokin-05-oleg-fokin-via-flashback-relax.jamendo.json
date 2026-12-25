@@ -1,0 +1,33 @@
+{
+ "album_name": "Winner",
+ "artist_name": "Oleg Fokin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1356093/mp32/",
+ "duration": 304,
+ "id": "1356093",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "funk",
+    "house"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05 - Oleg Fokin via Flashback - Relax",
+ "releasedate": "2016-06-26"
+}

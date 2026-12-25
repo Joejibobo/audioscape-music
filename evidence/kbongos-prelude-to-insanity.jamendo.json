@@ -1,0 +1,35 @@
+{
+ "album_name": "Year of the Twang",
+ "artist_name": "kbongos",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358034/mp32/",
+ "duration": 117,
+ "id": "1358034",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "acidjazz",
+    "blues"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "music"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Prelude To Insanity",
+ "releasedate": "2016-07-04"
+}

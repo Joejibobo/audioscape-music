@@ -1,0 +1,38 @@
+{
+ "album_name": "Masquerade",
+ "artist_name": "VITNE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1355028/mp32/",
+ "duration": 220,
+ "id": "1355028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "singersongwriter"
+   ],
+   "instruments": [
+    "flute"
+   ],
+   "vartags": [
+    "love",
+    "minimal",
+    "sad",
+    "upbeat",
+    "acousticguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Under the Moonlight (Instrumental)",
+ "releasedate": "2016-06-21"
+}

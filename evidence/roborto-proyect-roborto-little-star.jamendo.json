@@ -1,0 +1,34 @@
+{
+ "album_name": "Summer in La Pampa",
+ "artist_name": "Roborto Proyect",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358803/mp32/",
+ "duration": 272,
+ "id": "1358803",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "funk",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Roborto - Little Star",
+ "releasedate": "2016-07-12"
+}

@@ -1,0 +1,40 @@
+{
+ "album_name": "Mea Culpa",
+ "artist_name": "Lifeless",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1355942/mp32/",
+ "duration": 259,
+ "id": "1355942",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "la",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "soft",
+    "dreamy",
+    "neutral",
+    "wallofsound"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tyche",
+ "releasedate": "2016-06-25"
+}

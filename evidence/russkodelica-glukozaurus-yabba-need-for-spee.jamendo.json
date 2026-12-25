@@ -1,0 +1,36 @@
+{
+ "album_name": "Psychedelic Therapy",
+ "artist_name": "Russkodelica",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1357749/mp32/",
+ "duration": 449,
+ "id": "1357749",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "psytranse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Glukozaurus - Yabba (Need for Speed)",
+ "releasedate": "2016-07-03"
+}

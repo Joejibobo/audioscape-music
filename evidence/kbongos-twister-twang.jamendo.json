@@ -1,0 +1,38 @@
+{
+ "album_name": "Year of the Twang",
+ "artist_name": "kbongos",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358030/mp32/",
+ "duration": 105,
+ "id": "1358030",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "acidjazz",
+    "blues"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "strange",
+    "neutral",
+    "tune"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Twister Twang",
+ "releasedate": "2016-07-04"
+}

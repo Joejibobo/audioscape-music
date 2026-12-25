@@ -1,0 +1,35 @@
+{
+ "album_name": "Year of the Twang",
+ "artist_name": "kbongos",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358028/mp32/",
+ "duration": 118,
+ "id": "1358028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "acidjazz",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "fish"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Get Your Buzz On",
+ "releasedate": "2016-07-04"
+}

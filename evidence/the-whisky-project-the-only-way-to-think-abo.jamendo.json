@@ -1,0 +1,32 @@
+{
+ "album_name": "Demos",
+ "artist_name": "The Whisky project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/135843/mp32/",
+ "duration": 474,
+ "id": "135843",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The only way to think about it",
+ "releasedate": "2008-02-14"
+}

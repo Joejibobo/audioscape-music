@@ -1,0 +1,36 @@
+{
+ "album_name": "Mea Culpa",
+ "artist_name": "Lifeless",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1355927/mp32/",
+ "duration": 253,
+ "id": "1355927",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "classical",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "meditative",
+    "mystical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dao",
+ "releasedate": "2016-06-25"
+}

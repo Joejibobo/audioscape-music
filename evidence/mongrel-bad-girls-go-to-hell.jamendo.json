@@ -1,0 +1,37 @@
+{
+ "album_name": "Are you a man or a mouse?",
+ "artist_name": "Mongrel",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1357529/mp32/",
+ "duration": 397,
+ "id": "1357529",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "jungle"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "thenetherlands"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bad girls go to hell",
+ "releasedate": "2016-07-01"
+}

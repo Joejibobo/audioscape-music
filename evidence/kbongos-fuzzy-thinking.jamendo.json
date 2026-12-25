@@ -1,0 +1,38 @@
+{
+ "album_name": "Year of the Twang",
+ "artist_name": "kbongos",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1358029/mp32/",
+ "duration": 183,
+ "id": "1358029",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "lounge",
+    "neutral",
+    "odd"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fuzzy Thinking",
+ "releasedate": "2016-07-04"
+}

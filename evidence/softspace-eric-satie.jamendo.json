@@ -1,0 +1,33 @@
+{
+ "album_name": "Room With A View",
+ "artist_name": "softspace",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/112530/mp32/",
+ "duration": 402,
+ "id": "112530",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eric Satie",
+ "releasedate": "2007-11-29"
+}

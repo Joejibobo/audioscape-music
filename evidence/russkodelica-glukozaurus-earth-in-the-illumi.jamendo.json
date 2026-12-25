@@ -1,0 +1,37 @@
+{
+ "album_name": "Psychedelic Therapy",
+ "artist_name": "Russkodelica",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1357790/mp32/",
+ "duration": 390,
+ "id": "1357790",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "energetic",
+    "neutral",
+    "goa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Glukozaurus - Earth in the illuminator (Lev Sobolev remix)",
+ "releasedate": "2016-07-03"
+}

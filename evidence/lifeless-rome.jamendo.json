@@ -1,0 +1,39 @@
+{
+ "album_name": "Mea Culpa",
+ "artist_name": "Lifeless",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1355923/mp32/",
+ "duration": 412,
+ "id": "1355923",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "la",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "classical"
+   ],
+   "instruments": [
+    "cello"
+   ],
+   "vartags": [
+    "dark",
+    "sad",
+    "gregorian"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rome",
+ "releasedate": "2016-06-25"
+}

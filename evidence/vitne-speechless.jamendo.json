@@ -1,0 +1,36 @@
+{
+ "album_name": "Masquerade",
+ "artist_name": "VITNE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1355030/mp32/",
+ "duration": 271,
+ "id": "1355030",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "inspirational",
+    "neutral",
+    "magical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Speechless",
+ "releasedate": "2016-06-21"
+}

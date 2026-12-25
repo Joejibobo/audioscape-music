@@ -1,0 +1,38 @@
+{
+ "album_name": "Spheres",
+ "artist_name": "oncoming way",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1356984/mp32/",
+ "duration": 391,
+ "id": "1356984",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronica"
+   ],
+   "instruments": [
+    "strings",
+    "orchestra"
+   ],
+   "vartags": [
+    "film",
+    "history",
+    "nostalgic",
+    "majestic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "When You Wake Up Lovely",
+ "releasedate": "2016-06-29"
+}
