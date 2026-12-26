@@ -1,0 +1,38 @@
+{
+ "album_name": "Blue Moon",
+ "artist_name": "Ali",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1388858/mp32/",
+ "duration": 95,
+ "id": "1388858",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "happy",
+    "introspective",
+    "lowfi"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "10 Music Garden",
+ "releasedate": "2016-10-30"
+}

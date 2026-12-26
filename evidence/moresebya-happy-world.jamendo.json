@@ -1,0 +1,34 @@
+{
+ "album_name": "†he golden bullet",
+ "artist_name": "Moresebya",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1388114/mp32/",
+ "duration": 176,
+ "id": "1388114",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "happy world",
+ "releasedate": "2016-10-26"
+}

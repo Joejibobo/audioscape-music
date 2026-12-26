@@ -1,0 +1,39 @@
+{
+ "album_name": "Working Coastlines EP",
+ "artist_name": "K Rother",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1386918/mp32/",
+ "duration": 215,
+ "id": "1386918",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "electronic",
+    "indie",
+    "breakbeat"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "energetic",
+    "holycow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Great Scott",
+ "releasedate": "2016-10-20"
+}

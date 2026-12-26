@@ -1,0 +1,31 @@
+{
+ "album_name": "shiva v.2",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1386866/mp32/",
+ "duration": 198,
+ "id": "1386866",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "rzesterg"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "alumette",
+ "releasedate": "2016-10-20"
+}

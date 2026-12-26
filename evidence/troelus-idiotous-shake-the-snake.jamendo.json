@@ -1,0 +1,38 @@
+{
+ "album_name": "Find your destination",
+ "artist_name": "Troelus Idiotous",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1387402/mp32/",
+ "duration": 422,
+ "id": "1387402",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "smile"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shake the snake",
+ "releasedate": "2016-10-23"
+}

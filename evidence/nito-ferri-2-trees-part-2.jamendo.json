@@ -1,0 +1,36 @@
+{
+ "album_name": "Trees And Leaves",
+ "artist_name": "Nito Ferri",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1389770/mp32/",
+ "duration": 372,
+ "id": "1389770",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2) Trees part 2",
+ "releasedate": "2016-11-02"
+}

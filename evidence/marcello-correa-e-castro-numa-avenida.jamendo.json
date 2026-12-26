@@ -1,0 +1,33 @@
+{
+ "album_name": "VOCÊS FLUTUAM (DOUBLE ALBUM)",
+ "artist_name": "marcello correa e castro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1386697/mp32/",
+ "duration": 241,
+ "id": "1386697",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "latin"
+   ],
+   "instruments": [],
+   "vartags": [
+    "keybard"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "NUMA AVENIDA",
+ "releasedate": "2016-10-20"
+}

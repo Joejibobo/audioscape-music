@@ -1,0 +1,29 @@
+{
+ "album_name": "Souvenirs d'un océan disparu",
+ "artist_name": "Benjamin Grassineau",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/138889/mp32/",
+ "duration": 139,
+ "id": "138889",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "7.Extra-Ketchup",
+ "releasedate": "2008-02-23"
+}

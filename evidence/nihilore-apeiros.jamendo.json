@@ -1,0 +1,37 @@
+{
+ "album_name": "A Human Work",
+ "artist_name": "Nihilore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1390324/mp32/",
+ "duration": 305,
+ "id": "1390324",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "sad",
+    "chillambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ápeiros",
+ "releasedate": "2016-11-04"
+}

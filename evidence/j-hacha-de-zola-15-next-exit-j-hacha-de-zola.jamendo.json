@@ -1,0 +1,36 @@
+{
+ "album_name": "Escape from Fat Kat City",
+ "artist_name": "J Hacha de Zola",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1390859/mp32/",
+ "duration": 138,
+ "id": "1390859",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "singersongwriter"
+   ],
+   "instruments": [
+    "tuba",
+    "wind"
+   ],
+   "vartags": [
+    "sad",
+    "end"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "15. Next exit- J Hacha de Zola",
+ "releasedate": "2016-11-06"
+}

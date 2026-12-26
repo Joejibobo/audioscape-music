@@ -1,0 +1,39 @@
+{
+ "album_name": "Unstable Structures",
+ "artist_name": "Lifeless",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1386514/mp32/",
+ "duration": 363,
+ "id": "1386514",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "ambient",
+    "classical"
+   ],
+   "instruments": [
+    "orchestra",
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "energetic",
+    "depressive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "III",
+ "releasedate": "2016-10-19"
+}

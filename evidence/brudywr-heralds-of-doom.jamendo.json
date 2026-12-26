@@ -1,0 +1,37 @@
+{
+ "album_name": "I Am The Voice",
+ "artist_name": "Brudywr",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1388319/mp32/",
+ "duration": 445,
+ "id": "1388319",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "lofi",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heralds Of Doom",
+ "releasedate": "2016-10-30"
+}

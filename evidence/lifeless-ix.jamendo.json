@@ -1,0 +1,40 @@
+{
+ "album_name": "Unstable Structures",
+ "artist_name": "Lifeless",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1386529/mp32/",
+ "duration": 281,
+ "id": "1386529",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient",
+    "classical"
+   ],
+   "instruments": [
+    "cello",
+    "guitar"
+   ],
+   "vartags": [
+    "nature",
+    "dreamy",
+    "sad",
+    "melancholia"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "IX",
+ "releasedate": "2016-10-19"
+}

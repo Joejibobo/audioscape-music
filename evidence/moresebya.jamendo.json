@@ -1,0 +1,35 @@
+{
+ "album_name": "†he golden bullet",
+ "artist_name": "Moresebya",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1388108/mp32/",
+ "duration": 187,
+ "id": "1388108",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "darkwave",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "沼泽",
+ "releasedate": "2016-10-26"
+}

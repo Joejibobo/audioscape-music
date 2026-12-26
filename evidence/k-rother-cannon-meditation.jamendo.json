@@ -1,0 +1,40 @@
+{
+ "album_name": "Working Coastlines EP",
+ "artist_name": "K Rother",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1386919/mp32/",
+ "duration": 236,
+ "id": "1386919",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "chillout",
+    "surfrock"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "island",
+    "sad",
+    "uplifting",
+    "austin"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cannon Meditation",
+ "releasedate": "2016-10-20"
+}
