@@ -1,0 +1,36 @@
+{
+ "album_name": "Crystal Soldier",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1371456/mp32/",
+ "duration": 104,
+ "id": "1371456",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "rock"
+   ],
+   "instruments": [
+    "flute"
+   ],
+   "vartags": [
+    "ethno",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Beautiful Japan Music",
+ "releasedate": "2016-08-28"
+}

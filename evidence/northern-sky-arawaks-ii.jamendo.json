@@ -1,0 +1,34 @@
+{
+ "album_name": "Arawaks",
+ "artist_name": "NORTHERN SKY",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1374245/mp32/",
+ "duration": 262,
+ "id": "1374245",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "metal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "paradiselost"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ARAWAKS II",
+ "releasedate": "2016-09-07"
+}

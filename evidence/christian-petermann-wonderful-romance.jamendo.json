@@ -1,0 +1,38 @@
+{
+ "album_name": "Chillout Lounge",
+ "artist_name": "Christian Petermann",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1375004/mp32/",
+ "duration": 219,
+ "id": "1375004",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "chillout"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "lounge",
+    "romantic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wonderful_romance",
+ "releasedate": "2016-09-10"
+}

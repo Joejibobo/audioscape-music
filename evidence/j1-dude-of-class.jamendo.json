@@ -1,0 +1,34 @@
+{
+ "album_name": "From Battles To Better Days",
+ "artist_name": "J1*",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1373266/mp32/",
+ "duration": 113,
+ "id": "1373266",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "rnb"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "vibing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dude Of Class",
+ "releasedate": "2016-09-04"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "From Battles To Better Days",
+ "artist_name": "J1*",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1373269/mp32/",
+ "duration": 142,
+ "id": "1373269",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "dancehall",
+    "reggaeton"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "grooving"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Not Enough Luxury",
+ "releasedate": "2016-09-04"
+}

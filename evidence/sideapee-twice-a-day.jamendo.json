@@ -1,0 +1,38 @@
+{
+ "album_name": "So hairy, its scary",
+ "artist_name": "Sideapee",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1375349/mp32/",
+ "duration": 376,
+ "id": "1375349",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "energetic",
+    "switzerland"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Twice a day",
+ "releasedate": "2016-09-11"
+}

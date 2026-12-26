@@ -1,0 +1,36 @@
+{
+ "album_name": "NEGAON Vol.1",
+ "artist_name": "KIZAMI Music Factory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1376026/mp32/",
+ "duration": 97,
+ "id": "1376026",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "tango"
+   ],
+   "instruments": [
+    "accordion",
+    "guitar"
+   ],
+   "vartags": [
+    "percassion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "NEGA_numa_004",
+ "releasedate": "2016-09-14"
+}

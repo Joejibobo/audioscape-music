@@ -1,0 +1,34 @@
+{
+ "album_name": "The Longest Short Ends",
+ "artist_name": "J1*",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1372464/mp32/",
+ "duration": 131,
+ "id": "1372464",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "plur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Crispy Roses",
+ "releasedate": "2016-09-01"
+}

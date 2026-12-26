@@ -1,0 +1,35 @@
+{
+ "album_name": "Worlds that Reel",
+ "artist_name": "Modus Null",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1373112/mp32/",
+ "duration": 144,
+ "id": "1373112",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "sad",
+    "synthesiser"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "But the Pearl is in the Ocean",
+ "releasedate": "2016-09-03"
+}

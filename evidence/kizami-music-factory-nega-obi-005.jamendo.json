@@ -1,0 +1,34 @@
+{
+ "album_name": "NEGAON Vol.1",
+ "artist_name": "KIZAMI Music Factory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1376011/mp32/",
+ "duration": 91,
+ "id": "1376011",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "synthsizers"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "NEGA_obi_005",
+ "releasedate": "2016-09-14"
+}

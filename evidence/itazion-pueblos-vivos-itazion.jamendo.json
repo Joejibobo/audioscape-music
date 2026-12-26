@@ -1,0 +1,33 @@
+{
+ "album_name": "Itazion en el  &quot;Trenchtown Rock Reggae&quot;",
+ "artist_name": "Itazion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1372232/mp32/",
+ "duration": 208,
+ "id": "1372232",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "reggae",
+    "jazz",
+    "ska"
+   ],
+   "instruments": [],
+   "vartags": [
+    "reggaeska"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pueblos vivos - Itazion",
+ "releasedate": "2016-08-31"
+}

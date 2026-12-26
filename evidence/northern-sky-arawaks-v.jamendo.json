@@ -1,0 +1,34 @@
+{
+ "album_name": "Arawaks",
+ "artist_name": "NORTHERN SKY",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1374220/mp32/",
+ "duration": 233,
+ "id": "1374220",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "darkrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ARAWAKS  V",
+ "releasedate": "2016-09-07"
+}

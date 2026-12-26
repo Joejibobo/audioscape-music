@@ -1,0 +1,34 @@
+{
+ "album_name": "Songs Of Our People EP",
+ "artist_name": "Rhyvee",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1375233/mp32/",
+ "duration": 284,
+ "id": "1375233",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "massive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rhyvee - Skyline",
+ "releasedate": "2016-09-11"
+}

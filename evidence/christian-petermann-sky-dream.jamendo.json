@@ -1,0 +1,39 @@
+{
+ "album_name": "Chillout Lounge",
+ "artist_name": "Christian Petermann",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1375002/mp32/",
+ "duration": 233,
+ "id": "1375002",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "chillout"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "neutral",
+    "chilloutmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sky_dream",
+ "releasedate": "2016-09-10"
+}

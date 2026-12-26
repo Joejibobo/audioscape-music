@@ -1,0 +1,35 @@
+{
+ "album_name": "The Longest Short Ends",
+ "artist_name": "J1*",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1372460/mp32/",
+ "duration": 84,
+ "id": "1372460",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "hyped"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fireheart",
+ "releasedate": "2016-09-01"
+}

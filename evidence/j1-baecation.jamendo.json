@@ -1,0 +1,35 @@
+{
+ "album_name": "From Battles To Better Days",
+ "artist_name": "J1*",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1373270/mp32/",
+ "duration": 100,
+ "id": "1373270",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "vibing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Baecation",
+ "releasedate": "2016-09-04"
+}

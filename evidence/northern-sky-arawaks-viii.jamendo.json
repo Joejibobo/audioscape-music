@@ -1,0 +1,34 @@
+{
+ "album_name": "Arawaks",
+ "artist_name": "NORTHERN SKY",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1374242/mp32/",
+ "duration": 413,
+ "id": "1374242",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "paradiselost"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ARAWAKS VIII",
+ "releasedate": "2016-09-07"
+}

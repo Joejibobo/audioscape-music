@@ -1,0 +1,37 @@
+{
+ "album_name": "dirty dancing",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1373286/mp32/",
+ "duration": 188,
+ "id": "1373286",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "dubtech"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "much satisfaction",
+ "releasedate": "2016-09-04"
+}

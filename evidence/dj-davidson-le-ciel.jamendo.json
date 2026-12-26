@@ -1,0 +1,32 @@
+{
+ "album_name": "eletrocore",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1375117/mp32/",
+ "duration": 168,
+ "id": "1375117",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "green"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "le ciel",
+ "releasedate": "2016-09-10"
+}
