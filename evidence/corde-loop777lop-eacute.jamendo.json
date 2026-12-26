@@ -1,0 +1,36 @@
+{
+ "album_name": "S2 Sérénade Séraphin",
+ "artist_name": "CORDE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1392731/mp32/",
+ "duration": 304,
+ "id": "1392731",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "intro",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "happy",
+    "intruments"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "loop777lop&eacute;",
+ "releasedate": "2016-11-13"
+}

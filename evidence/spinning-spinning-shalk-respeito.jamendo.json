@@ -1,0 +1,36 @@
+{
+ "album_name": "Spinning Shalk - Demo III (2006) - Fado Carrossel",
+ "artist_name": "Spinning",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1391436/mp32/",
+ "duration": 293,
+ "id": "1391436",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "pt",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "spinning"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spinning Shalk - Respeito",
+ "releasedate": "2016-11-07"
+}

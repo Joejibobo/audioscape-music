@@ -1,0 +1,34 @@
+{
+ "album_name": "Emotional Action Music",
+ "artist_name": "J1*",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1392930/mp32/",
+ "duration": 195,
+ "id": "1392930",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "trap",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cosmic Journey",
+ "releasedate": "2016-11-26"
+}

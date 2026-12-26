@@ -1,0 +1,30 @@
+{
+ "album_name": "THE GIFT",
+ "artist_name": "Branton",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1391962/mp32/",
+ "duration": 219,
+ "id": "1391962",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Abilify",
+ "releasedate": "2016-11-10"
+}

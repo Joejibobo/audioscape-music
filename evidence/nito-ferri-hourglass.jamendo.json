@@ -1,0 +1,35 @@
+{
+ "album_name": "Essential",
+ "artist_name": "Nito Ferri",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1390987/mp32/",
+ "duration": 236,
+ "id": "1390987",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hourglass",
+ "releasedate": "2016-11-06"
+}

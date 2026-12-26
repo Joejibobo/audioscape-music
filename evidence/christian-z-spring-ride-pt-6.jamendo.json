@@ -1,0 +1,37 @@
+{
+ "album_name": "Spring ride",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1391949/mp32/",
+ "duration": 163,
+ "id": "1391949",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "world",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "flute"
+   ],
+   "vartags": [
+    "sad",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spring ride,Pt.6",
+ "releasedate": "2016-11-10"
+}

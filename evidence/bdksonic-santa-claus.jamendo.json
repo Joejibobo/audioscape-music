@@ -1,0 +1,38 @@
+{
+ "album_name": "Merry Christmas",
+ "artist_name": "BDKSonic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1391343/mp32/",
+ "duration": 85,
+ "id": "1391343",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "spiritual",
+    "christmas",
+    "peaceful",
+    "happy",
+    "christmasmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Santa Claus",
+ "releasedate": "2016-11-07"
+}

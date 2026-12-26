@@ -1,0 +1,35 @@
+{
+ "album_name": "Enchanté",
+ "artist_name": "CORDE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1392754/mp32/",
+ "duration": 208,
+ "id": "1392754",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "tribal",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "underspace"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Youpi 3",
+ "releasedate": "2016-11-13"
+}

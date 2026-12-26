@@ -1,0 +1,30 @@
+{
+ "album_name": "synth",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1394563/mp32/",
+ "duration": 450,
+ "id": "1394563",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "qsdh"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A0000006",
+ "releasedate": "2016-11-18"
+}

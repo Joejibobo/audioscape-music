@@ -1,0 +1,35 @@
+{
+ "album_name": "Dance Of The QueenBee",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1394957/mp32/",
+ "duration": 200,
+ "id": "1394957",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "chorus"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Chillout In Shangri Laa",
+ "releasedate": "2016-11-20"
+}

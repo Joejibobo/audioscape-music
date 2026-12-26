@@ -1,0 +1,33 @@
+{
+ "album_name": "TestGeräusche 1",
+ "artist_name": "Mungo 1981",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1392601/mp32/",
+ "duration": 300,
+ "id": "1392601",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "tap"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "BEWelle2",
+ "releasedate": "2016-11-12"
+}

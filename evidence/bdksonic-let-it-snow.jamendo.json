@@ -1,0 +1,37 @@
+{
+ "album_name": "Merry Christmas",
+ "artist_name": "BDKSonic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1391339/mp32/",
+ "duration": 79,
+ "id": "1391339",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "spiritual",
+    "peaceful",
+    "happy",
+    "christmasmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Let it Snow",
+ "releasedate": "2016-11-07"
+}

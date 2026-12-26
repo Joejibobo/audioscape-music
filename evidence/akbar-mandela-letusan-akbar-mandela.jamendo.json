@@ -1,0 +1,38 @@
+{
+ "album_name": "Negative Slope",
+ "artist_name": "Akbar Mandela",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1392787/mp32/",
+ "duration": 410,
+ "id": "1392787",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "id",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "folk",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral",
+    "folkambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Letusan - Akbar Mandela",
+ "releasedate": "2016-11-13"
+}
