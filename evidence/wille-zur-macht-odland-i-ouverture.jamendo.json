@@ -1,0 +1,36 @@
+{
+ "album_name": "Ødland I",
+ "artist_name": "Wille Zur Macht",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1398289/mp32/",
+ "duration": 298,
+ "id": "1398289",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "avantgarde"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "dreamy",
+    "neutral",
+    "fieldrecording"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Odland I Ouverture",
+ "releasedate": "2016-12-02"
+}

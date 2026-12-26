@@ -1,0 +1,33 @@
+{
+ "album_name": "ELEKTRIZITY",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1395627/mp32/",
+ "duration": 177,
+ "id": "1395627",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "magix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Do not Think Twice by Steven Booth",
+ "releasedate": "2016-11-22"
+}

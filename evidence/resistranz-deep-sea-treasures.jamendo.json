@@ -1,0 +1,37 @@
+{
+ "album_name": "Brown Spiced Biscuit",
+ "artist_name": "Resistranz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1395001/mp32/",
+ "duration": 388,
+ "id": "1395001",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "dark",
+    "neutral",
+    "mrdevo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Deep sea treasures",
+ "releasedate": "2016-11-20"
+}

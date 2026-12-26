@@ -1,0 +1,36 @@
+{
+ "album_name": "Spinning Shalk - Demo IV (2007) - The Sky Over You",
+ "artist_name": "Spinning",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1396951/mp32/",
+ "duration": 252,
+ "id": "1396951",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "spinning"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spinning Shalk - Seeing You",
+ "releasedate": "2016-11-27"
+}

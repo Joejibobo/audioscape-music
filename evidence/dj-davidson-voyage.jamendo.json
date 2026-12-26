@@ -1,0 +1,31 @@
+{
+ "album_name": "core midi",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1396869/mp32/",
+ "duration": 224,
+ "id": "1396869",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sgdfd"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "voyage",
+ "releasedate": "2016-11-27"
+}

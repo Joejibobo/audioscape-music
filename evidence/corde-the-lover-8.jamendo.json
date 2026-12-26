@@ -1,0 +1,36 @@
+{
+ "album_name": "363/457 -8 ♥",
+ "artist_name": "CORDE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1396619/mp32/",
+ "duration": 317,
+ "id": "1396619",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "tribal",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "happy",
+    "tribute"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the lover -.8 ♥",
+ "releasedate": "2016-11-26"
+}

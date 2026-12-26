@@ -1,0 +1,34 @@
+{
+ "album_name": "Patrons' Selected Pieces - vol.2",
+ "artist_name": "CyberSDF",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1397125/mp32/",
+ "duration": 181,
+ "id": "1397125",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "ccaby"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Windmill",
+ "releasedate": "2016-12-01"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Brown Spiced Biscuit",
+ "artist_name": "Resistranz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1394999/mp32/",
+ "duration": 367,
+ "id": "1394999",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "dark",
+    "sad",
+    "mrdevo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The forest of Caveyard",
+ "releasedate": "2016-11-20"
+}

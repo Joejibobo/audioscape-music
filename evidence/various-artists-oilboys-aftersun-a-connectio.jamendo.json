@@ -1,0 +1,38 @@
+{
+ "album_name": "BEST OF TANZMUSIC 1",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1398771/mp32/",
+ "duration": 472,
+ "id": "1398771",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "house",
+    "tribal"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "happy",
+    "kodjax"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Oilboys aftersun-A connection",
+ "releasedate": "2016-12-03"
+}

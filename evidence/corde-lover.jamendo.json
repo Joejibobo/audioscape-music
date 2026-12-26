@@ -1,0 +1,37 @@
+{
+ "album_name": "363/457 -8 ♥",
+ "artist_name": "CORDE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1396618/mp32/",
+ "duration": 375,
+ "id": "1396618",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "tribal",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "improvisation",
+    "trippy",
+    "neutral",
+    "tripatif"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "lover",
+ "releasedate": "2016-11-26"
+}

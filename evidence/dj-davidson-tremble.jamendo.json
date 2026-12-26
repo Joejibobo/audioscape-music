@@ -1,0 +1,31 @@
+{
+ "album_name": "core midi",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1396868/mp32/",
+ "duration": 230,
+ "id": "1396868",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dghgf"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "tremble",
+ "releasedate": "2016-11-27"
+}
