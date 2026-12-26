@@ -1,0 +1,37 @@
+{
+ "album_name": "My way",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1383006/mp32/",
+ "duration": 415,
+ "id": "1383006",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bring it on now",
+ "releasedate": "2016-10-08"
+}

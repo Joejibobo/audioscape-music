@@ -1,0 +1,38 @@
+{
+ "album_name": "Visions",
+ "artist_name": "Boy In Trouble",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1379059/mp32/",
+ "duration": 268,
+ "id": "1379059",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "atmospheric",
+    "energetic",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pimpin",
+ "releasedate": "2016-09-25"
+}

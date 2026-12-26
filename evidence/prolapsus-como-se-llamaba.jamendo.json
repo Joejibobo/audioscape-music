@@ -1,0 +1,27 @@
+{
+ "album_name": "Prueba",
+ "artist_name": "Prolapsus",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/137824/mp32/",
+ "duration": 307,
+ "id": "137824",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Como se llamaba",
+ "releasedate": "2008-02-20"
+}

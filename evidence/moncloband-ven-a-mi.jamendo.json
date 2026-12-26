@@ -1,0 +1,36 @@
+{
+ "album_name": "Volando",
+ "artist_name": "MONCLOBAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1385802/mp32/",
+ "duration": 216,
+ "id": "1385802",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "es",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "latin"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "poplatin"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ven a mi",
+ "releasedate": "2016-10-18"
+}

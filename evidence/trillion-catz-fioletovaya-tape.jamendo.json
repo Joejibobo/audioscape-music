@@ -1,0 +1,37 @@
+{
+ "album_name": "The Big Numbers",
+ "artist_name": "Trillion Catz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1381640/mp32/",
+ "duration": 200,
+ "id": "1381640",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fioletovaya Tape",
+ "releasedate": "2016-10-05"
+}

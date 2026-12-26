@@ -1,0 +1,35 @@
+{
+ "album_name": "Exotic Ride",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1381631/mp32/",
+ "duration": 159,
+ "id": "1381631",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "basss"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Exotic Ride",
+ "releasedate": "2016-10-05"
+}

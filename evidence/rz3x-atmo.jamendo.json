@@ -1,0 +1,34 @@
+{
+ "album_name": "EXTEZIA",
+ "artist_name": "rz3x",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1380951/mp32/",
+ "duration": 157,
+ "id": "1380951",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "dance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "loungebop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ATMO",
+ "releasedate": "2016-10-03"
+}

@@ -1,0 +1,32 @@
+{
+ "album_name": "Firefly - a spaceship on it-s way...",
+ "artist_name": "Joh Wra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1378436/mp32/",
+ "duration": 72,
+ "id": "1378436",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "improvisation",
+    "sad",
+    "pa600"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "17 Searching Soundsssss",
+ "releasedate": "2016-09-22"
+}

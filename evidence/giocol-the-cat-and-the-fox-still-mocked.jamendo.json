@@ -1,0 +1,35 @@
+{
+ "album_name": "the cat and the Fox",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1383091/mp32/",
+ "duration": 328,
+ "id": "1383091",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "electrofunk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "electronicrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the cat and the fox still mocked ....",
+ "releasedate": "2016-10-08"
+}

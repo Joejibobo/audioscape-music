@@ -1,0 +1,36 @@
+{
+ "album_name": "Spinning Shalk - Demo I (2004)",
+ "artist_name": "Spinning",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1376813/mp32/",
+ "duration": 292,
+ "id": "1376813",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "spinning"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spinning Shalk - Dead Wolf",
+ "releasedate": "2016-09-16"
+}

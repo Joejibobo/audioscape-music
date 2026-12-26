@@ -1,0 +1,36 @@
+{
+ "album_name": "Alice",
+ "artist_name": "Rat Orchestra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1376757/mp32/",
+ "duration": 256,
+ "id": "1376757",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "reggae",
+    "dub",
+    "triphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ragge"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Traffic Jam",
+ "releasedate": "2016-09-16"
+}

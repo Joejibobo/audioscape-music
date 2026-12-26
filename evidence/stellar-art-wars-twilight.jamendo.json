@@ -1,0 +1,38 @@
+{
+ "album_name": "Something Anyone Will",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1385614/mp32/",
+ "duration": 370,
+ "id": "1385614",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "dance",
+    "acidhouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "party",
+    "neutral",
+    "klf"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Twilight",
+ "releasedate": "2016-10-16"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Hind &amp; y o u=CORDE",
+ "artist_name": "Les Zin Zin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1383028/mp32/",
+ "duration": 306,
+ "id": "1383028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "housetech"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reveil maT1",
+ "releasedate": "2016-10-08"
+}

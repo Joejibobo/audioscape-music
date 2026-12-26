@@ -1,0 +1,36 @@
+{
+ "album_name": "Falling asleep (EP) 2016",
+ "artist_name": "London Sadness",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1377691/mp32/",
+ "duration": 236,
+ "id": "1377691",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "gothic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "любовь"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "This Eternity",
+ "releasedate": "2016-09-19"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Visions",
+ "artist_name": "Boy In Trouble",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1379062/mp32/",
+ "duration": 276,
+ "id": "1379062",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "3 Little Birds (Brothers In Flight Mix by AVOaW)",
+ "releasedate": "2016-09-25"
+}

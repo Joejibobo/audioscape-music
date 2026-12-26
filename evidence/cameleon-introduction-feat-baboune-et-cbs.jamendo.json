@@ -1,0 +1,37 @@
+{
+ "album_name": "On en a gros",
+ "artist_name": "Caméléon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1379374/mp32/",
+ "duration": 208,
+ "id": "1379374",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "reggae",
+    "jazz",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "beatdub"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Introduction (Feat Baboune et CBS)",
+ "releasedate": "2016-09-26"
+}

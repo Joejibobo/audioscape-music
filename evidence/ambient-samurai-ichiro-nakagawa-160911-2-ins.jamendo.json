@@ -1,0 +1,35 @@
+{
+ "album_name": "Ambience From Urawa　浦和より　2016/9/11",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1376927/mp32/",
+ "duration": 391,
+ "id": "1376927",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "nakagawa"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "160911-2-inst-2",
+ "releasedate": "2016-09-17"
+}

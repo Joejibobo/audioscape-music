@@ -1,0 +1,39 @@
+{
+ "album_name": "EXTEZIA",
+ "artist_name": "rz3x",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1380955/mp32/",
+ "duration": 253,
+ "id": "1380955",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "dark",
+    "sad",
+    "alone"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FORGOTTEN",
+ "releasedate": "2016-10-03"
+}
