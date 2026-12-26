@@ -1,0 +1,36 @@
+{
+ "album_name": "SELECT'O",
+ "artist_name": "s7Leven production",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1369741/mp32/",
+ "duration": 323,
+ "id": "1369741",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "classical"
+   ],
+   "instruments": [
+    "strings"
+   ],
+   "vartags": [
+    "neutral",
+    "drumnbasse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Look at the Future - www.s7Leven.com",
+ "releasedate": "2016-08-20"
+}

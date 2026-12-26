@@ -1,0 +1,38 @@
+{
+ "album_name": "CloudBreaker",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1366291/mp32/",
+ "duration": 240,
+ "id": "1366291",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "percussion",
+    "bongo"
+   ],
+   "vartags": [
+    "minimal",
+    "motivational",
+    "neutral",
+    "wurlitzer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "White Limit",
+ "releasedate": "2016-08-06"
+}

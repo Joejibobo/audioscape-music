@@ -1,0 +1,38 @@
+{
+ "album_name": "SELECT'O",
+ "artist_name": "s7Leven production",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1369730/mp32/",
+ "duration": 80,
+ "id": "1369730",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "funk",
+    "jazzfunk"
+   ],
+   "instruments": [
+    "brass",
+    "guitar"
+   ],
+   "vartags": [
+    "fun",
+    "funki"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Development - www.s7Leven.com",
+ "releasedate": "2016-08-20"
+}

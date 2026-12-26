@@ -1,0 +1,34 @@
+{
+ "album_name": "Live at Oratino",
+ "artist_name": "Lost in a cup of coffee",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1370488/mp32/",
+ "duration": 324,
+ "id": "1370488",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "kraftwerk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Automaton",
+ "releasedate": "2016-08-24"
+}

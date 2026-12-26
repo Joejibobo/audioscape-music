@@ -1,0 +1,33 @@
+{
+ "album_name": "SCM_EXPO 2016 (1er Grado Primaria)",
+ "artist_name": "SCM_EXPO 2016_Audiciones Musicales",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1368439/mp32/",
+ "duration": 119,
+ "id": "1368439",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "clasic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "6. Vals del Minuto - Federico Chopin",
+ "releasedate": "2016-08-16"
+}

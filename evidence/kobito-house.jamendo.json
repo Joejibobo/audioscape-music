@@ -1,0 +1,36 @@
+{
+ "album_name": "New Essence",
+ "artist_name": "Kobito",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1368706/mp32/",
+ "duration": 154,
+ "id": "1368706",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "house"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral",
+    "pianorock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "House",
+ "releasedate": "2016-08-16"
+}

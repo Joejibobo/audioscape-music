@@ -1,0 +1,38 @@
+{
+ "album_name": "CloudBreaker",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1366293/mp32/",
+ "duration": 220,
+ "id": "1366293",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "cello",
+    "electricpiano"
+   ],
+   "vartags": [
+    "minimal",
+    "soft",
+    "neutral",
+    "gradual"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cirrus",
+ "releasedate": "2016-08-06"
+}

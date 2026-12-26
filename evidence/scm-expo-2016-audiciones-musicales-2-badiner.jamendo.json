@@ -1,0 +1,31 @@
+{
+ "album_name": "SCM_EXPO 2016 (1er Grado Primaria)",
+ "artist_name": "SCM_EXPO 2016_Audiciones Musicales",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1368382/mp32/",
+ "duration": 98,
+ "id": "1368382",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2. Badinerie - Johann Sebastiann Bach",
+ "releasedate": "2016-08-16"
+}

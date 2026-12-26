@@ -1,0 +1,37 @@
+{
+ "album_name": "Bandas sonoras",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1370144/mp32/",
+ "duration": 139,
+ "id": "1370144",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "comedy",
+    "happy",
+    "elvuelodelmoscardón"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "El moscardón",
+ "releasedate": "2016-08-22"
+}

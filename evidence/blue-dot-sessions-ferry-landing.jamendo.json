@@ -1,0 +1,34 @@
+{
+ "album_name": "Castro",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1366270/mp32/",
+ "duration": 188,
+ "id": "1366270",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "foundpercussion"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ferry Landing",
+ "releasedate": "2016-08-06"
+}

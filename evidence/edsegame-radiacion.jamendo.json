@@ -1,0 +1,36 @@
+{
+ "album_name": "Guerrero",
+ "artist_name": "EdSeGaMe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1370618/mp32/",
+ "duration": 306,
+ "id": "1370618",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "psytrance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "music2000"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Radiacion",
+ "releasedate": "2016-09-01"
+}

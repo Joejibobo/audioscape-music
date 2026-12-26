@@ -1,0 +1,35 @@
+{
+ "album_name": "New Essence",
+ "artist_name": "Kobito",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1368705/mp32/",
+ "duration": 213,
+ "id": "1368705",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "hiphop",
+    "garage"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "animals"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Beast",
+ "releasedate": "2016-08-16"
+}

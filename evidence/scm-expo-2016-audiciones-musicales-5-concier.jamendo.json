@@ -1,0 +1,34 @@
+{
+ "album_name": "SCM_EXPO 2016 (1er Grado Primaria)",
+ "artist_name": "SCM_EXPO 2016_Audiciones Musicales",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1368437/mp32/",
+ "duration": 166,
+ "id": "1368437",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "clarteobscure"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "5. Concierto para dos trompetas - Antonio Vivaldi",
+ "releasedate": "2016-08-16"
+}

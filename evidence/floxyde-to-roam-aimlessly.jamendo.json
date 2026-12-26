@@ -1,0 +1,35 @@
+{
+ "album_name": "Just a dream",
+ "artist_name": "floxyde",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1365883/mp32/",
+ "duration": 302,
+ "id": "1365883",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "postrock"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "To roam aimlessly",
+ "releasedate": "2016-08-05"
+}

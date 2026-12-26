@@ -1,0 +1,39 @@
+{
+ "album_name": "A BAG OF MAGIC",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1367598/mp32/",
+ "duration": 276,
+ "id": "1367598",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "soft",
+    "upbeat",
+    "neutral",
+    "altrockpop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Progression Time",
+ "releasedate": "2016-08-11"
+}

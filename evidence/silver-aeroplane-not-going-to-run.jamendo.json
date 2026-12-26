@@ -1,0 +1,38 @@
+{
+ "album_name": "A BAG OF MAGIC",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1367596/mp32/",
+ "duration": 313,
+ "id": "1367596",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "soft",
+    "neutral",
+    "rockalternative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Not Going To Run",
+ "releasedate": "2016-08-11"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "2016-7-31 Live with Vocal &amp; MC",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1369868/mp32/",
+ "duration": 384,
+ "id": "1369868",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dd7"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Unavoidable Abrupt Necessity 偶然必然",
+ "releasedate": "2016-08-27"
+}

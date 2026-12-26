@@ -1,0 +1,38 @@
+{
+ "album_name": "Bandas sonoras",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1370142/mp32/",
+ "duration": 110,
+ "id": "1370142",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "film",
+    "sad",
+    "pianomelody"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Desorden",
+ "releasedate": "2016-08-22"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "CloudBreaker",
+ "artist_name": "Blue Dot Sessions",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1366289/mp32/",
+ "duration": 225,
+ "id": "1366289",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "electricpiano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "minimal",
+    "moody"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cirrus Transit",
+ "releasedate": "2016-08-06"
+}

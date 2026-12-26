@@ -1,0 +1,35 @@
+{
+ "album_name": "Guerrero",
+ "artist_name": "EdSeGaMe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1370612/mp32/",
+ "duration": 302,
+ "id": "1370612",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dancehall"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral",
+    "ambientindustrial"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Casas_Embrujadas",
+ "releasedate": "2016-09-01"
+}

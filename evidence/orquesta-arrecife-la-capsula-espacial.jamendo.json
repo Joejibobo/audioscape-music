@@ -1,0 +1,37 @@
+{
+ "album_name": "Bandas sonoras",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1370159/mp32/",
+ "duration": 146,
+ "id": "1370159",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "space",
+    "sad",
+    "spaceambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "La cápsula espacial",
+ "releasedate": "2016-08-22"
+}
