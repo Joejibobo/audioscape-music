@@ -1,0 +1,38 @@
+{
+ "album_name": "Super, Supertoll und Supergeil",
+ "artist_name": "ZZZZZ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1412301/mp32/",
+ "duration": 352,
+ "id": "1412301",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "house",
+    "deephouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "neutral",
+    "mrdevo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Late Night Television",
+ "releasedate": "2017-01-07"
+}

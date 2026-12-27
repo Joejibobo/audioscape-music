@@ -1,0 +1,34 @@
+{
+ "album_name": "Hardcore Scm - 2016",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1406205/mp32/",
+ "duration": 394,
+ "id": "1406205",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rhythm Of The Rain [Techno]",
+ "releasedate": "2017-01-09"
+}

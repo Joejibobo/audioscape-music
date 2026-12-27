@@ -1,0 +1,35 @@
+{
+ "album_name": "The Other Scence",
+ "artist_name": "VOZDOOH",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1411914/mp32/",
+ "duration": 340,
+ "id": "1411914",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "chillbient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Nineteenth",
+ "releasedate": "2017-01-07"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "The Seven Seals Of The Circus (Revisited)",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1417383/mp32/",
+ "duration": 248,
+ "id": "1417383",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "reggae",
+    "punk",
+    "edm"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "ccmixter"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "nothing can stop me now ft looperman",
+ "releasedate": "2017-01-24"
+}

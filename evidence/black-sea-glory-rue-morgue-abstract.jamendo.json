@@ -1,0 +1,38 @@
+{
+ "album_name": "Black Sea Glory",
+ "artist_name": "Black Sea Glory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1416148/mp32/",
+ "duration": 246,
+ "id": "1416148",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "deathmetal",
+    "gothic",
+    "sludge"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "depressive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rue Morgue Abstract",
+ "releasedate": "2017-01-22"
+}

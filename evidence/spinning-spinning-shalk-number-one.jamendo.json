@@ -1,0 +1,36 @@
+{
+ "album_name": "Spinning Shalk - Demo V (2008) - Insanity",
+ "artist_name": "Spinning",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1414808/mp32/",
+ "duration": 229,
+ "id": "1414808",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "spinning"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spinning Shalk - Number One",
+ "releasedate": "2017-01-15"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Fen",
+ "artist_name": "Zutsuri",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1413568/mp32/",
+ "duration": 179,
+ "id": "1413568",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "romantic",
+    "sad",
+    "breakup"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Falling",
+ "releasedate": "2017-02-10"
+}

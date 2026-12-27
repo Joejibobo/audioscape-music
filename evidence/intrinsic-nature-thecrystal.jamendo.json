@@ -1,0 +1,39 @@
+{
+ "album_name": "Gothic Sun",
+ "artist_name": "Intrinsic Nature",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1413432/mp32/",
+ "duration": 185,
+ "id": "1413432",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "rock",
+    "progressiverock"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "uplifting",
+    "neutral",
+    "hammondb3organ"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "TheCrystal",
+ "releasedate": "2017-02-18"
+}

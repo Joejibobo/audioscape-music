@@ -1,0 +1,36 @@
+{
+ "album_name": "Kind Drum Heaven",
+ "artist_name": "7 Bandits",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1416758/mp32/",
+ "duration": 307,
+ "id": "1416758",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "hilversum"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Psychic Investigator",
+ "releasedate": "2017-01-22"
+}

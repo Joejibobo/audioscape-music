@@ -1,0 +1,40 @@
+{
+ "album_name": "Fen",
+ "artist_name": "Zutsuri",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1413571/mp32/",
+ "duration": 229,
+ "id": "1413571",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "emotional",
+    "neutral",
+    "distortedbeats"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Trick",
+ "releasedate": "2017-02-10"
+}

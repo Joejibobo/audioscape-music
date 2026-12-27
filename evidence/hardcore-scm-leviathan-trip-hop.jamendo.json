@@ -1,0 +1,34 @@
+{
+ "album_name": "Hardcore Scm - 2016",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1406198/mp32/",
+ "duration": 403,
+ "id": "1406198",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "breakbeat",
+    "electronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Leviathan [Trip Hop]",
+ "releasedate": "2017-01-09"
+}

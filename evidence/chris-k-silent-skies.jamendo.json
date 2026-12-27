@@ -1,0 +1,38 @@
+{
+ "album_name": "SILENT SKIES",
+ "artist_name": "Chris K.",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1414681/mp32/",
+ "duration": 344,
+ "id": "1414681",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock",
+    "filmscore"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "cinematic",
+    "dark",
+    "movies"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Silent skies",
+ "releasedate": "2017-01-15"
+}

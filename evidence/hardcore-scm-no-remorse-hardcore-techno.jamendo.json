@@ -1,0 +1,33 @@
+{
+ "album_name": "Hardcore Scm - 2016",
+ "artist_name": "Hardcore Scm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1406204/mp32/",
+ "duration": 322,
+ "id": "1406204",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "hardcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "gabber"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "No Remorse [Hardcore Techno]",
+ "releasedate": "2017-01-09"
+}

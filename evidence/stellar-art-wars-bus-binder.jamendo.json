@@ -1,0 +1,34 @@
+{
+ "album_name": "The Seven Seals Of The Circus (Revisited)",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1417356/mp32/",
+ "duration": 326,
+ "id": "1417356",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "dance",
+    "eurodance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "bus binder",
+ "releasedate": "2017-01-24"
+}

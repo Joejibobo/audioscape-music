@@ -1,0 +1,36 @@
+{
+ "album_name": "SILENT SKIES",
+ "artist_name": "Chris K.",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1414692/mp32/",
+ "duration": 190,
+ "id": "1414692",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "filmscore"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "cinematic",
+    "cinemarock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Burns like fire",
+ "releasedate": "2017-01-15"
+}

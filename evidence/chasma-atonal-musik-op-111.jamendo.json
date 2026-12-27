@@ -1,0 +1,36 @@
+{
+ "album_name": "Atonal Musik",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1407056/mp32/",
+ "duration": 448,
+ "id": "1407056",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical"
+   ],
+   "instruments": [
+    "strings"
+   ],
+   "vartags": [
+    "minimal",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Atonal Musik op.111",
+ "releasedate": "2016-12-31"
+}

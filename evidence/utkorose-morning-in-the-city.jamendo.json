@@ -1,0 +1,37 @@
+{
+ "album_name": "Unreleased",
+ "artist_name": "utkorose",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1415955/mp32/",
+ "duration": 71,
+ "id": "1415955",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "neutral",
+    "opanki"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "morning in the city",
+ "releasedate": "2017-01-20"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Сингл &quot;Aphonia&quot;",
+ "artist_name": "Demen Go",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1409816/mp32/",
+ "duration": 187,
+ "id": "1409816",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dubstep2017"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "AphoniaTrack3",
+ "releasedate": "2017-01-04"
+}

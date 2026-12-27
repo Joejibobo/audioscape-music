@@ -1,0 +1,37 @@
+{
+ "album_name": "My Love",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1414138/mp32/",
+ "duration": 324,
+ "id": "1414138",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "When night falls",
+ "releasedate": "2017-01-13"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Gothic Sun",
+ "artist_name": "Intrinsic Nature",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1413428/mp32/",
+ "duration": 287,
+ "id": "1413428",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "progressiverock",
+    "artrock"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "energetic",
+    "upbeat",
+    "hammondb3organ"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Planet X",
+ "releasedate": "2017-02-18"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Stupendous Buttocks After Midnight",
+ "artist_name": "Dom",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1413733/mp32/",
+ "duration": 112,
+ "id": "1413733",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rocknroll",
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "punkrockfolk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ghetto Serpent",
+ "releasedate": "2017-01-11"
+}

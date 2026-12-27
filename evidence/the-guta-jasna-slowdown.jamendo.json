@@ -1,0 +1,36 @@
+{
+ "album_name": "distorted confusion",
+ "artist_name": "the guta jasna",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1409393/mp32/",
+ "duration": 88,
+ "id": "1409393",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "downtempo",
+    "experimental"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "slowdown",
+ "releasedate": "2017-01-03"
+}

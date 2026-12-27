@@ -1,0 +1,35 @@
+{
+ "album_name": "The Seven Seals Of The Circus (Revisited)",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1417379/mp32/",
+ "duration": 347,
+ "id": "1417379",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "funk",
+    "electronic",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "absolute"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "goblin",
+ "releasedate": "2017-01-24"
+}

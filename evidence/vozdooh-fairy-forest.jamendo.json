@@ -1,0 +1,35 @@
+{
+ "album_name": "The Other Scence",
+ "artist_name": "VOZDOOH",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1411915/mp32/",
+ "duration": 276,
+ "id": "1411915",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "chilloutmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fairy Forest",
+ "releasedate": "2017-01-07"
+}

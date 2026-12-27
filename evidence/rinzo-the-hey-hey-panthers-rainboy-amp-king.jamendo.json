@@ -1,0 +1,39 @@
+{
+ "album_name": "Run run Superman",
+ "artist_name": "Rinzo & The Hey Hey Panthers",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1415148/mp32/",
+ "duration": 205,
+ "id": "1415148",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "garage"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "happytek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rainboy &amp; King",
+ "releasedate": "2017-01-17"
+}
