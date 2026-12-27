@@ -1,0 +1,39 @@
+{
+ "album_name": "Space Journey",
+ "artist_name": "E. Erkut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1406016/mp32/",
+ "duration": 155,
+ "id": "1406016",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "film",
+    "epic",
+    "neutral",
+    "scifiction"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Space Journey",
+ "releasedate": "2016-12-26"
+}

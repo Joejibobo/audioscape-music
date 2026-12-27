@@ -1,0 +1,36 @@
+{
+ "album_name": "Giorgios Scratch - Atacama",
+ "artist_name": "Giorgios Scratch",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1404606/mp32/",
+ "duration": 307,
+ "id": "1404606",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "sintetizers"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SO WESTERN",
+ "releasedate": "2016-12-22"
+}

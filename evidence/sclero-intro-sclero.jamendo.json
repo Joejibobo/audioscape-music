@@ -1,0 +1,34 @@
+{
+ "album_name": "Professionisti della lamentazione",
+ "artist_name": "Sclero",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1401190/mp32/",
+ "duration": 174,
+ "id": "1401190",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "hiphopstrumentale"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Intro Sclero",
+ "releasedate": "2016-12-11"
+}

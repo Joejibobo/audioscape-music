@@ -1,0 +1,33 @@
+{
+ "album_name": "Logo &amp; Intro Jingle - Vol.4",
+ "artist_name": "Daniel H",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1405950/mp32/",
+ "duration": 64,
+ "id": "1405950",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "nature",
+    "sad",
+    "thunder"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Thunder and rain - Live - Sound",
+ "releasedate": "2016-12-26"
+}

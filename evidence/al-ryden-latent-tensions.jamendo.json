@@ -1,0 +1,33 @@
+{
+ "album_name": "Latent tensions",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1399175/mp32/",
+ "duration": 204,
+ "id": "1399175",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "psychedelicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "psycodelic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Latent tensions",
+ "releasedate": "2016-12-04"
+}

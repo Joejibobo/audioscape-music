@@ -1,0 +1,35 @@
+{
+ "album_name": "Curtains",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1400651/mp32/",
+ "duration": 300,
+ "id": "1400651",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "edm",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dutchhouse"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hard",
+ "releasedate": "2016-12-09"
+}

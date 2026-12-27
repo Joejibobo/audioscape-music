@@ -1,0 +1,39 @@
+{
+ "album_name": "Brzmi wewnątrz",
+ "artist_name": "Bordo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1406082/mp32/",
+ "duration": 379,
+ "id": "1406082",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "pl",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "experimental"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "neutral",
+    "cymbals"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Budyń",
+ "releasedate": "2016-12-26"
+}

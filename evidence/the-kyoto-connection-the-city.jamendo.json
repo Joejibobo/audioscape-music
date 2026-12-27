@@ -1,0 +1,35 @@
+{
+ "album_name": "Kyoto Soundscapes vol. 1",
+ "artist_name": "The Kyoto Connection",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1402198/mp32/",
+ "duration": 207,
+ "id": "1402198",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "travel",
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The city",
+ "releasedate": "2016-12-14"
+}

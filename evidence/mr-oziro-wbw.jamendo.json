@@ -1,0 +1,36 @@
+{
+ "album_name": "CHEMICAL LATENCY",
+ "artist_name": "Mr Oziro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1403225/mp32/",
+ "duration": 284,
+ "id": "1403225",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "bassdrums"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "WBW",
+ "releasedate": "2016-12-17"
+}

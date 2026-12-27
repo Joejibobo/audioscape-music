@@ -1,0 +1,36 @@
+{
+ "album_name": "CHEMICAL LATENCY",
+ "artist_name": "Mr Oziro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1403243/mp32/",
+ "duration": 194,
+ "id": "1403243",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "tecnho"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HUMAN ORDER",
+ "releasedate": "2016-12-17"
+}

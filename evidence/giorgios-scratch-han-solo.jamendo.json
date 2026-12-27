@@ -1,0 +1,33 @@
+{
+ "album_name": "Giorgios Scratch - Atacama",
+ "artist_name": "Giorgios Scratch",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1404607/mp32/",
+ "duration": 298,
+ "id": "1404607",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "teclado"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HAN SOLO",
+ "releasedate": "2016-12-22"
+}

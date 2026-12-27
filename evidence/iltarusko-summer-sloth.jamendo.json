@@ -1,0 +1,36 @@
+{
+ "album_name": "Seaside Wonders",
+ "artist_name": "Iltarusko",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1404085/mp32/",
+ "duration": 468,
+ "id": "1404085",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "60s",
+    "psychedelic",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Summer Sloth",
+ "releasedate": "2016-12-22"
+}

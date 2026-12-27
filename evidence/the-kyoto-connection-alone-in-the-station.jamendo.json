@@ -1,0 +1,36 @@
+{
+ "album_name": "Kyoto Soundscapes vol. 1",
+ "artist_name": "The Kyoto Connection",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1402199/mp32/",
+ "duration": 210,
+ "id": "1402199",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "experimental"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "abstract",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alone in the station",
+ "releasedate": "2016-12-14"
+}

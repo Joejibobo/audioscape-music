@@ -1,0 +1,33 @@
+{
+ "album_name": "Re_eHo ( trial)",
+ "artist_name": "Yulllon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1400996/mp32/",
+ "duration": 186,
+ "id": "1400996",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Re_Eho",
+ "releasedate": "2016-12-10"
+}

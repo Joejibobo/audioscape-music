@@ -1,0 +1,30 @@
+{
+ "album_name": "Gelasius / What's your name? / Loops over the sky",
+ "artist_name": "Gelasius",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/140535/mp32/",
+ "duration": 327,
+ "id": "140535",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "love",
+    "art"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Luciano",
+ "releasedate": "2008-02-26"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Navidad",
+ "artist_name": "Ruta",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1399533/mp32/",
+ "duration": 189,
+ "id": "1399533",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "orchestra",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "street"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Track_01",
+ "releasedate": "2016-12-12"
+}

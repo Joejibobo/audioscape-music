@@ -1,0 +1,37 @@
+{
+ "album_name": "Woef Hap Weg",
+ "artist_name": "Buzzy Boys",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1403269/mp32/",
+ "duration": 292,
+ "id": "1403269",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "rnb",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Give it to me",
+ "releasedate": "2016-12-17"
+}

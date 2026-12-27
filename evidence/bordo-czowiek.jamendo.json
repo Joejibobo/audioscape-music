@@ -1,0 +1,37 @@
+{
+ "album_name": "Brzmi wewnątrz",
+ "artist_name": "Bordo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1406085/mp32/",
+ "duration": 272,
+ "id": "1406085",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "pl",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Człowiek",
+ "releasedate": "2016-12-26"
+}
