@@ -1,0 +1,38 @@
+{
+ "album_name": "ENHANCE THE DAY (2b)",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1445525/mp32/",
+ "duration": 320,
+ "id": "1445525",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "alternativerock",
+    "indierock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "retro",
+    "psychedelic",
+    "neutral",
+    "relaxingchill"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Written In The Stars",
+ "releasedate": "2017-05-03"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Music for Meditation",
+ "artist_name": "Mark Subbotin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1446225/mp32/",
+ "duration": 439,
+ "id": "1446225",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "newwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Meditation at the Full Moon",
+ "releasedate": "2017-05-05"
+}

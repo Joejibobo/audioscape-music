@@ -1,0 +1,34 @@
+{
+ "album_name": "Album «8»",
+ "artist_name": "Dommshock",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1444895/mp32/",
+ "duration": 206,
+ "id": "1444895",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "funny",
+    "music"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dommshock - Eternal dissonance",
+ "releasedate": "2017-04-30"
+}

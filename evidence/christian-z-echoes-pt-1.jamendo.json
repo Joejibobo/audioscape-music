@@ -1,0 +1,36 @@
+{
+ "album_name": "Shine",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1442645/mp32/",
+ "duration": 160,
+ "id": "1442645",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "chillout"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Echoes,Pt,1",
+ "releasedate": "2017-04-24"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Leave It To Me",
+ "artist_name": "Rieg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1445880/mp32/",
+ "duration": 299,
+ "id": "1445880",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop",
+    "nujazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "urban",
+    "upbeat",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gorgon",
+ "releasedate": "2017-05-04"
+}

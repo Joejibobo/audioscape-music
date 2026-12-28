@@ -1,0 +1,38 @@
+{
+ "album_name": "Crazy Acid Shit 1",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1444680/mp32/",
+ "duration": 249,
+ "id": "1444680",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "electronic",
+    "acidhouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "retro",
+    "happy",
+    "oldskool"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Straight Component-The trigger",
+ "releasedate": "2017-04-29"
+}

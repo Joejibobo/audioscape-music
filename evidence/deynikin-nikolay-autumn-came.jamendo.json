@@ -1,0 +1,35 @@
+{
+ "album_name": "Ordinary happiness",
+ "artist_name": "Deynikin Nikolay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1442849/mp32/",
+ "duration": 441,
+ "id": "1442849",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "upbeat",
+    "lamentable"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Autumn came",
+ "releasedate": "2017-04-24"
+}

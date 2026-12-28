@@ -1,0 +1,36 @@
+{
+ "album_name": "Radiosvet",
+ "artist_name": "rz3x",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1444706/mp32/",
+ "duration": 189,
+ "id": "1444706",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "ethno",
+    "neutral",
+    "ethnoelectro"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Anadyr",
+ "releasedate": "2017-04-29"
+}

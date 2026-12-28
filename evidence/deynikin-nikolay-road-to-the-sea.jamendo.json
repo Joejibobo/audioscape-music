@@ -1,0 +1,35 @@
+{
+ "album_name": "Ordinary happiness",
+ "artist_name": "Deynikin Nikolay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1442840/mp32/",
+ "duration": 328,
+ "id": "1442840",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "neutral",
+    "sincere"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Road to the sea",
+ "releasedate": "2017-04-24"
+}

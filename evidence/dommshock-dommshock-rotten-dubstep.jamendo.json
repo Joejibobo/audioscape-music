@@ -1,0 +1,32 @@
+{
+ "album_name": "Album «8»",
+ "artist_name": "Dommshock",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1444890/mp32/",
+ "duration": 225,
+ "id": "1444890",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "good"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dommshock - Rotten dubstep",
+ "releasedate": "2017-04-30"
+}

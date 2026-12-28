@@ -1,0 +1,33 @@
+{
+ "album_name": "Album «8»",
+ "artist_name": "Dommshock",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1444893/mp32/",
+ "duration": 249,
+ "id": "1444893",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drumnbass"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "mood"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dommshock - More than right choice",
+ "releasedate": "2017-04-30"
+}

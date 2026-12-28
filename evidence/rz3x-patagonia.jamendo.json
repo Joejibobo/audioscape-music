@@ -1,0 +1,35 @@
+{
+ "album_name": "Radiosvet",
+ "artist_name": "rz3x",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1444707/mp32/",
+ "duration": 238,
+ "id": "1444707",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "deephouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "dark",
+    "sad",
+    "enigmatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Patagonia",
+ "releasedate": "2017-04-29"
+}

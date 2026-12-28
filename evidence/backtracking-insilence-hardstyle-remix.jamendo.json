@@ -1,0 +1,38 @@
+{
+ "album_name": "InSilence Remix",
+ "artist_name": "Backtracking",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1445400/mp32/",
+ "duration": 238,
+ "id": "1445400",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "techno",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral",
+    "kickbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "InSilence (Hardstyle Remix)",
+ "releasedate": "2017-05-02"
+}
