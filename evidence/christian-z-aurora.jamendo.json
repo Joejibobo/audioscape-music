@@ -1,0 +1,38 @@
+{
+ "album_name": "Aurora",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1436936/mp32/",
+ "duration": 171,
+ "id": "1436936",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "flute"
+   ],
+   "vartags": [
+    "sad",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Aurora",
+ "releasedate": "2017-04-03"
+}

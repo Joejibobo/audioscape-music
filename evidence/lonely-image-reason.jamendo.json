@@ -1,0 +1,38 @@
+{
+ "album_name": "Change",
+ "artist_name": "Lonely Image",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1439965/mp32/",
+ "duration": 233,
+ "id": "1439965",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "8bit"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "action",
+    "neutral",
+    "music"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reason",
+ "releasedate": "2017-04-13"
+}

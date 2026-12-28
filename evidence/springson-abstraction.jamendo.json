@@ -1,0 +1,35 @@
+{
+ "album_name": "33Rus (2002)",
+ "artist_name": "Springson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1436473/mp32/",
+ "duration": 216,
+ "id": "1436473",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "сны"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Abstraction",
+ "releasedate": "2017-03-31"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "World Without Cars - single",
+ "artist_name": "ZoneX",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1440396/mp32/",
+ "duration": 165,
+ "id": "1440396",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "single"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alone in the Jungle",
+ "releasedate": "2017-04-15"
+}

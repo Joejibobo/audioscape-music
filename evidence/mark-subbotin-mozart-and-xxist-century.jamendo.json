@@ -1,0 +1,34 @@
+{
+ "album_name": "The World Classics of Modern Treatments",
+ "artist_name": "Mark Subbotin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1441276/mp32/",
+ "duration": 190,
+ "id": "1441276",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "clasic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mozart and XXIst century",
+ "releasedate": "2017-04-18"
+}

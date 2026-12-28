@@ -1,0 +1,33 @@
+{
+ "album_name": "Oblivion EP",
+ "artist_name": "Rextones",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1439951/mp32/",
+ "duration": 225,
+ "id": "1439951",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "progresive"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Goodbye my friend",
+ "releasedate": "2017-04-13"
+}

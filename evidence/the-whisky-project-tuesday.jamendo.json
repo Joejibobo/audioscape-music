@@ -1,0 +1,32 @@
+{
+ "album_name": "Weeks",
+ "artist_name": "The Whisky project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/144007/mp32/",
+ "duration": 440,
+ "id": "144007",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tuesday",
+ "releasedate": "2008-03-05"
+}

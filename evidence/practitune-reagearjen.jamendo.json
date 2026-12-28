@@ -1,0 +1,37 @@
+{
+ "album_name": "Alklijdak",
+ "artist_name": "Practitune",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1440248/mp32/",
+ "duration": 292,
+ "id": "1440248",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "retro",
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reagearjen",
+ "releasedate": "2017-04-14"
+}

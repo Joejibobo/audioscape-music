@@ -1,0 +1,35 @@
+{
+ "album_name": "Change",
+ "artist_name": "Lonely Image",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1439964/mp32/",
+ "duration": 225,
+ "id": "1439964",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "power"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Firemind",
+ "releasedate": "2017-04-13"
+}

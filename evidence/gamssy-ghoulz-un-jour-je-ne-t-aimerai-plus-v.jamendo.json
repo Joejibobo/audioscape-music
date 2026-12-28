@@ -1,0 +1,39 @@
+{
+ "album_name": "Un jour je ne t aimerai plus",
+ "artist_name": "Gamssy Ghoulz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1440701/mp32/",
+ "duration": 218,
+ "id": "1440701",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "chansonfrancaise"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "basses"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Un jour je ne t aimerai plus (version electrique)",
+ "releasedate": "2017-04-16"
+}

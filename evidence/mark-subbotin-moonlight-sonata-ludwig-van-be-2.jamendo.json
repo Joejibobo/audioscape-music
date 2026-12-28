@@ -1,0 +1,33 @@
+{
+ "album_name": "The World Classics of Modern Treatments",
+ "artist_name": "Mark Subbotin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1441281/mp32/",
+ "duration": 305,
+ "id": "1441281",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "spacesynth"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Moonlight Sonata, Ludwig van Beethoven, Part 1 (remix)",
+ "releasedate": "2017-04-18"
+}

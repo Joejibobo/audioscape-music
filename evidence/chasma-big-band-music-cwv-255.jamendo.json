@@ -1,0 +1,33 @@
+{
+ "album_name": "Big Band Music",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1440352/mp32/",
+ "duration": 343,
+ "id": "1440352",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "freejazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "fusionjazz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Big Band Music CWV 255",
+ "releasedate": "2017-04-15"
+}

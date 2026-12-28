@@ -1,0 +1,37 @@
+{
+ "album_name": "● loops ● Flutter",
+ "artist_name": "JuVi",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1442243/mp32/",
+ "duration": 121,
+ "id": "1442243",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "chillout",
+    "loop"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "juvi"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "JuVI - Flutter - Esoteric",
+ "releasedate": "2017-04-21"
+}

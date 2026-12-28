@@ -1,0 +1,34 @@
+{
+ "album_name": "Live the Life (feat. Jenny) - single",
+ "artist_name": "ZoneX",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1440377/mp32/",
+ "duration": 151,
+ "id": "1440377",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "single"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dreams Come True",
+ "releasedate": "2017-04-15"
+}
