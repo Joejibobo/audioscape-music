@@ -1,0 +1,35 @@
+{
+ "album_name": "Spinning - Demo VI (2009) - Unpleasant Dream",
+ "artist_name": "Spinning",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1421297/mp32/",
+ "duration": 350,
+ "id": "1421297",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spinning - Unpleasant Dream",
+ "releasedate": "2017-02-05"
+}

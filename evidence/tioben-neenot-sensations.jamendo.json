@@ -1,0 +1,33 @@
+{
+ "album_name": "Inside",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1421191/mp32/",
+ "duration": 255,
+ "id": "1421191",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sensations",
+ "releasedate": "2017-02-05"
+}

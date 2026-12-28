@@ -1,0 +1,38 @@
+{
+ "album_name": "My friends",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1427590/mp32/",
+ "duration": 176,
+ "id": "1427590",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "flute"
+   ],
+   "vartags": [
+    "neutral",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "What a goodbye",
+ "releasedate": "2017-02-27"
+}

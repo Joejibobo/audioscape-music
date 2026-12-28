@@ -1,0 +1,36 @@
+{
+ "album_name": "Insouciance",
+ "artist_name": "Ermi",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1418337/mp32/",
+ "duration": 98,
+ "id": "1418337",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "industrial",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "boombass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ermi-Outro",
+ "releasedate": "2017-01-26"
+}

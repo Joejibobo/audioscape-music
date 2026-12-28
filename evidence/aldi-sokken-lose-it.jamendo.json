@@ -1,0 +1,37 @@
+{
+ "album_name": "Mix to match",
+ "artist_name": "Aldi Sokken",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1421177/mp32/",
+ "duration": 476,
+ "id": "1421177",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lose it!",
+ "releasedate": "2017-02-05"
+}

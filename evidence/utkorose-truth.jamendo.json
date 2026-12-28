@@ -1,0 +1,34 @@
+{
+ "album_name": "New",
+ "artist_name": "utkorose",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1421302/mp32/",
+ "duration": 186,
+ "id": "1421302",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "электроника"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Truth",
+ "releasedate": "2017-02-05"
+}

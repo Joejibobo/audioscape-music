@@ -1,0 +1,38 @@
+{
+ "album_name": "My friends",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1427594/mp32/",
+ "duration": 188,
+ "id": "1427594",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "flute"
+   ],
+   "vartags": [
+    "sad",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "See you tomorrow,Pt.1",
+ "releasedate": "2017-02-27"
+}

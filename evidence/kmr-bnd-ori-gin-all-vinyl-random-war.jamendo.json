@@ -1,0 +1,34 @@
+{
+ "album_name": "KMR Tunes #2",
+ "artist_name": "KMR BND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1420742/mp32/",
+ "duration": 70,
+ "id": "1420742",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "vinyl"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ori Gin All - Vinyl Random War",
+ "releasedate": "2017-02-05"
+}

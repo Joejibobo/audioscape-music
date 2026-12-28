@@ -1,0 +1,35 @@
+{
+ "album_name": "Ibiza",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1419917/mp32/",
+ "duration": 274,
+ "id": "1419917",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "reggae",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "summer",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Summer",
+ "releasedate": "2017-02-04"
+}

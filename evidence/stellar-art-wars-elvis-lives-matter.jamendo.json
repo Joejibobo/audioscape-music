@@ -1,0 +1,36 @@
+{
+ "album_name": "Shabby Lee Dance Company",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1424169/mp32/",
+ "duration": 415,
+ "id": "1424169",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "fun",
+    "neutral",
+    "trancey"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "elvis lives (matter)",
+ "releasedate": "2017-02-14"
+}

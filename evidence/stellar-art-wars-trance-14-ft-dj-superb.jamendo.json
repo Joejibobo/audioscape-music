@@ -1,0 +1,34 @@
+{
+ "album_name": "Shabby Lee Dance Company",
+ "artist_name": "Stellar Art Wars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1424233/mp32/",
+ "duration": 267,
+ "id": "1424233",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "indietronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "klf"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "trance 14 ft dj superb",
+ "releasedate": "2017-02-14"
+}

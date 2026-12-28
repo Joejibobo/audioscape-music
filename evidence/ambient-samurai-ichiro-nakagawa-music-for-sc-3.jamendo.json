@@ -1,0 +1,35 @@
+{
+ "album_name": "For Scenes On Monorail Windows 2017-1-29-2 at Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1423012/mp32/",
+ "duration": 304,
+ "id": "1423012",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "silentguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Scenes On Monorail Window #1 170129-2-1",
+ "releasedate": "2017-02-11"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Scorra Nucleare",
+ "artist_name": "Nettezza",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1427127/mp32/",
+ "duration": 117,
+ "id": "1427127",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "heavymetal",
+    "countryrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "love",
+    "divertente"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Solo per te solo",
+ "releasedate": "2017-02-25"
+}

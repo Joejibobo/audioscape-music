@@ -1,0 +1,34 @@
+{
+ "album_name": "Glow",
+ "artist_name": "Evan Schaeffer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1425238/mp32/",
+ "duration": 237,
+ "id": "1425238",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "backgroundmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Drift",
+ "releasedate": "2017-02-18"
+}

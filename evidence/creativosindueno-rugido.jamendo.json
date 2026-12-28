@@ -1,0 +1,38 @@
+{
+ "album_name": "EsAhora",
+ "artist_name": "creativosindueno",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1420758/mp32/",
+ "duration": 100,
+ "id": "1420758",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "indie"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "animal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rugido",
+ "releasedate": "2017-02-03"
+}

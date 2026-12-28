@@ -1,0 +1,35 @@
+{
+ "album_name": "Glow",
+ "artist_name": "Evan Schaeffer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1425232/mp32/",
+ "duration": 184,
+ "id": "1425232",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "electropop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "youtubemusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bedrock",
+ "releasedate": "2017-02-18"
+}

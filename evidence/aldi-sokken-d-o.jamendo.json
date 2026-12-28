@@ -1,0 +1,38 @@
+{
+ "album_name": "Mix to match",
+ "artist_name": "Aldi Sokken",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1421175/mp32/",
+ "duration": 390,
+ "id": "1421175",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "dance",
+    "deephouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "fun",
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "D.O.",
+ "releasedate": "2017-02-05"
+}

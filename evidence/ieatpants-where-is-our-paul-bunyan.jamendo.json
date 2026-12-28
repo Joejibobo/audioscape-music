@@ -1,0 +1,30 @@
+{
+ "album_name": "Tanz der Lemons",
+ "artist_name": "ieatpants",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/142244/mp32/",
+ "duration": 434,
+ "id": "142244",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "where is our paul bunyan",
+ "releasedate": "2008-03-02"
+}

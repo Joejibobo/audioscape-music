@@ -1,0 +1,35 @@
+{
+ "album_name": "Glow",
+ "artist_name": "Evan Schaeffer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1425345/mp32/",
+ "duration": 183,
+ "id": "1425345",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "backgroundmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Warm Breeze",
+ "releasedate": "2017-02-18"
+}

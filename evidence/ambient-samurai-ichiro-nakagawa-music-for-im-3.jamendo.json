@@ -1,0 +1,34 @@
+{
+ "album_name": "Images On The Water　2017－1－22　part 1",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1420949/mp32/",
+ "duration": 342,
+ "id": "1420949",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "silentguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Images On The Water part 3",
+ "releasedate": "2017-02-05"
+}
