@@ -1,0 +1,36 @@
+{
+ "album_name": "Shake well before use",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432985/mp32/",
+ "duration": 155,
+ "id": "1432985",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "avantgarde",
+    "tribal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "sneek"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A hard days work",
+ "releasedate": "2017-03-19"
+}

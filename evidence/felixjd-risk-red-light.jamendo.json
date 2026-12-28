@@ -1,0 +1,34 @@
+{
+ "album_name": "0 Positive",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433506/mp32/",
+ "duration": 307,
+ "id": "1433506",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dancer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Risk Red Light",
+ "releasedate": "2017-03-20"
+}

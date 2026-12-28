@@ -1,0 +1,35 @@
+{
+ "album_name": "Do It Now",
+ "artist_name": "Javagore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433897/mp32/",
+ "duration": 168,
+ "id": "1433897",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "electropop"
+   ],
+   "instruments": [
+    "accordion"
+   ],
+   "vartags": [
+    "musette"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tangore",
+ "releasedate": "2017-03-22"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Functional Music Vol. 1",
+ "artist_name": "Celebration Symphony Orchestra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432274/mp32/",
+ "duration": 236,
+ "id": "1432274",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "minimal",
+    "sad",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Number Two",
+ "releasedate": "2017-03-16"
+}

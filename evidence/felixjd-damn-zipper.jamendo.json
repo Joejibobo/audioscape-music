@@ -1,0 +1,35 @@
+{
+ "album_name": "0 Positive",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433264/mp32/",
+ "duration": 178,
+ "id": "1433264",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "70s",
+    "neutral",
+    "exsperimental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "damn zipper",
+ "releasedate": "2017-03-20"
+}

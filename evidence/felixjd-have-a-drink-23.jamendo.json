@@ -1,0 +1,36 @@
+{
+ "album_name": "0 Positive",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433497/mp32/",
+ "duration": 302,
+ "id": "1433497",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "70s",
+    "neutral",
+    "dancehousemelodic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "have a drink 23",
+ "releasedate": "2017-03-20"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Nostalgia for 8-BIT",
+ "artist_name": "8-BITchintendo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1429448/mp32/",
+ "duration": 183,
+ "id": "1429448",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "8bit"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "neutral",
+    "tracker"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cats",
+ "releasedate": "2017-03-06"
+}

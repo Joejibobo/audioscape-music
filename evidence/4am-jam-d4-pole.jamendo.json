@@ -1,0 +1,38 @@
+{
+ "album_name": "Topic for thought",
+ "artist_name": "4AM JAM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432420/mp32/",
+ "duration": 290,
+ "id": "1432420",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "disco",
+    "dance",
+    "corporate"
+   ],
+   "instruments": [
+    "trumpet",
+    "synthesizer"
+   ],
+   "vartags": [
+    "travel",
+    "smile"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "D4_pole",
+ "releasedate": "2017-03-16"
+}

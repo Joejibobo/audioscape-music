@@ -1,0 +1,37 @@
+{
+ "album_name": "Abgrund",
+ "artist_name": "SatanasiA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1429002/mp32/",
+ "duration": 309,
+ "id": "1429002",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "heavymetal",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sport",
+    "happy",
+    "extremesports"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A LIAR",
+ "releasedate": "2017-03-04"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Do It Now",
+ "artist_name": "Javagore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433899/mp32/",
+ "duration": 198,
+ "id": "1433899",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "dubstep"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Zektro",
+ "releasedate": "2017-03-22"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Do It Now",
+ "artist_name": "Javagore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433894/mp32/",
+ "duration": 297,
+ "id": "1433894",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "choeurs"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Medito",
+ "releasedate": "2017-03-22"
+}

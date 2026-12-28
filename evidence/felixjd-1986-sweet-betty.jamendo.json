@@ -1,0 +1,35 @@
+{
+ "album_name": "0 Positive",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433173/mp32/",
+ "duration": 280,
+ "id": "1433173",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "70s",
+    "neutral",
+    "dancer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1986 sweet betty",
+ "releasedate": "2017-03-20"
+}

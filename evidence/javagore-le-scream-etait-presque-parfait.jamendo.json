@@ -1,0 +1,34 @@
+{
+ "album_name": "Do It Now",
+ "artist_name": "Javagore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433896/mp32/",
+ "duration": 212,
+ "id": "1433896",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "funk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "cuivre"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Le scream était presque parfait",
+ "releasedate": "2017-03-22"
+}

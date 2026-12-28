@@ -1,0 +1,34 @@
+{
+ "album_name": "Ouroboros",
+ "artist_name": "Franco Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1429903/mp32/",
+ "duration": 300,
+ "id": "1429903",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Age of Heroes",
+ "releasedate": "2017-03-07"
+}

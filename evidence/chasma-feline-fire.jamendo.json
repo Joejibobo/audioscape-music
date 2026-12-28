@@ -1,0 +1,36 @@
+{
+ "album_name": "Feline Fire",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1429136/mp32/",
+ "duration": 241,
+ "id": "1429136",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "malevocals"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Feline Fire",
+ "releasedate": "2017-03-04"
+}

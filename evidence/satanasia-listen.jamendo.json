@@ -1,0 +1,36 @@
+{
+ "album_name": "Abgrund",
+ "artist_name": "SatanasiA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1429004/mp32/",
+ "duration": 319,
+ "id": "1429004",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "grunge",
+    "stoner"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "sportsmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LISTEN",
+ "releasedate": "2017-03-04"
+}

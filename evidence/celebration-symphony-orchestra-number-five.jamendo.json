@@ -1,0 +1,38 @@
+{
+ "album_name": "Functional Music Vol. 1",
+ "artist_name": "Celebration Symphony Orchestra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432296/mp32/",
+ "duration": 252,
+ "id": "1432296",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "minimal",
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Number Five",
+ "releasedate": "2017-03-16"
+}

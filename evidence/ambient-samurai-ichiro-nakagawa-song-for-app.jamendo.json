@@ -1,0 +1,37 @@
+{
+ "album_name": "Approaching and/or Fading 2017-1-29-1",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432756/mp32/",
+ "duration": 75,
+ "id": "1432756",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ja",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "ambientguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Song For Approaching and/or Fading 近づいては遠ざかる",
+ "releasedate": "2017-03-18"
+}

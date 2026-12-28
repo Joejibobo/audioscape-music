@@ -1,0 +1,36 @@
+{
+ "album_name": "Nostalgia for 8-BIT",
+ "artist_name": "8-BITchintendo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1429441/mp32/",
+ "duration": 191,
+ "id": "1429441",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "neutral",
+    "tracker"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pixel Nya - Picture of you (feat. GUMI,  SONiKA)",
+ "releasedate": "2017-03-06"
+}

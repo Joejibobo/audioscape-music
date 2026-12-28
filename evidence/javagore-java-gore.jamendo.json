@@ -1,0 +1,37 @@
+{
+ "album_name": "Do It Now",
+ "artist_name": "Javagore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433893/mp32/",
+ "duration": 417,
+ "id": "1433893",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "darkwave",
+    "electropop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "orgues"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Java Gore",
+ "releasedate": "2017-03-22"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Яуход Cultures - One World",
+ "artist_name": "ANDREY ALEKCEEB",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1430058/mp32/",
+ "duration": 357,
+ "id": "1430058",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "яуходculturesoneworld"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ALEKCEEB ANDREY - Апарте",
+ "releasedate": "2017-03-08"
+}

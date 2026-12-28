@@ -1,0 +1,36 @@
+{
+ "album_name": "0 Positive",
+ "artist_name": "Felixjd",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1433502/mp32/",
+ "duration": 196,
+ "id": "1433502",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "funk",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "70s",
+    "neutral",
+    "dancer"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Move to the naked",
+ "releasedate": "2017-03-20"
+}

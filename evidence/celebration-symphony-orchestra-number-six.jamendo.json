@@ -1,0 +1,38 @@
+{
+ "album_name": "Functional Music Vol. 1",
+ "artist_name": "Celebration Symphony Orchestra",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432273/mp32/",
+ "duration": 378,
+ "id": "1432273",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "minimal",
+    "upbeat",
+    "neutral",
+    "inspiratinal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Number Six",
+ "releasedate": "2017-03-16"
+}

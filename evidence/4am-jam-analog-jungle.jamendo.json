@@ -1,0 +1,36 @@
+{
+ "album_name": "Aufmerksamkeit in unserer Musik",
+ "artist_name": "4AM JAM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1432371/mp32/",
+ "duration": 379,
+ "id": "1432371",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "dance",
+    "drumnbass",
+    "jungle"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "happy",
+    "rithmic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Analog jungle",
+ "releasedate": "2017-03-16"
+}

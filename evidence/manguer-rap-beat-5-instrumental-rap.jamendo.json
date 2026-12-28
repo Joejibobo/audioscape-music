@@ -1,0 +1,33 @@
+{
+ "album_name": "RAP INSTRUMENTALS vol. 1",
+ "artist_name": "manguer",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1430888/mp32/",
+ "duration": 214,
+ "id": "1430888",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "RAP BEAT 5 - Instrumental Rap",
+ "releasedate": "2017-03-10"
+}

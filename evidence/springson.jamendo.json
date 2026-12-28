@@ -1,0 +1,35 @@
+{
+ "album_name": "Радость",
+ "artist_name": "Springson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1435731/mp32/",
+ "duration": 311,
+ "id": "1435731",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "ru",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "окно"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Одинокий мой дом",
+ "releasedate": "2017-03-29"
+}
