@@ -1,0 +1,41 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465313/mp32/",
+ "duration": 288,
+ "id": "1465313",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "folk",
+    "ambient"
+   ],
+   "instruments": [
+    "flute",
+    "drums"
+   ],
+   "vartags": [
+    "ethno",
+    "nature",
+    "sad",
+    "melancholic",
+    "fidule"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Yggdrasil",
+ "releasedate": "2017-07-20"
+}

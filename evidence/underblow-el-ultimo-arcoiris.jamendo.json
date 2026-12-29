@@ -1,0 +1,37 @@
+{
+ "album_name": "Corazon de Hielo",
+ "artist_name": "UnderBlow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1461111/mp32/",
+ "duration": 370,
+ "id": "1461111",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "es",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "thrashmetal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "metalespanol"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "El ultimo Arcoiris",
+ "releasedate": "2017-07-03"
+}

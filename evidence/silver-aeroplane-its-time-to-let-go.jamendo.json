@@ -1,0 +1,37 @@
+{
+ "album_name": "THE INTERNAL COMPASS (E.P)",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465385/mp32/",
+ "duration": 356,
+ "id": "1465385",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "spacerock",
+    "indierock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Its Time To Let Go",
+ "releasedate": "2017-07-30"
+}

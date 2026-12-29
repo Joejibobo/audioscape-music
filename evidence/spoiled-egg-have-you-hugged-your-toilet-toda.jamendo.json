@@ -1,0 +1,38 @@
+{
+ "album_name": "Hey Fatti, you're dead",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1459162/mp32/",
+ "duration": 297,
+ "id": "1459162",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "drone"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "nicotinejunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Have you hugged your toilet today",
+ "releasedate": "2017-06-25"
+}

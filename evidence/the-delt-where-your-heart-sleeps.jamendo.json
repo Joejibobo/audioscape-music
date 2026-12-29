@@ -1,0 +1,33 @@
+{
+ "album_name": "The Rose of the Winds.",
+ "artist_name": "The Delt",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1463756/mp32/",
+ "duration": 349,
+ "id": "1463756",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "freejazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ambientsound"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Where your heart sleeps",
+ "releasedate": "2017-07-14"
+}

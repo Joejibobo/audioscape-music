@@ -1,0 +1,33 @@
+{
+ "album_name": "Первый альбом с набором мелодий",
+ "artist_name": "Efr - Enhanced Full Rate",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1460406/mp32/",
+ "duration": 195,
+ "id": "1460406",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "elecronic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Free Track",
+ "releasedate": "2017-07-01"
+}

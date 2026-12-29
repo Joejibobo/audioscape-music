@@ -1,0 +1,37 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465423/mp32/",
+ "duration": 199,
+ "id": "1465423",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient"
+   ],
+   "instruments": [
+    "flute",
+    "drums"
+   ],
+   "vartags": [
+    "ethno",
+    "drumming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Folk dance",
+ "releasedate": "2017-07-20"
+}

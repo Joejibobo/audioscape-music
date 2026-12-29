@@ -1,0 +1,38 @@
+{
+ "album_name": "The early works",
+ "artist_name": "Straigt Component",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1462271/mp32/",
+ "duration": 253,
+ "id": "1462271",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "political",
+    "dark",
+    "neutral",
+    "critical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I was moved as U all were",
+ "releasedate": "2017-07-09"
+}

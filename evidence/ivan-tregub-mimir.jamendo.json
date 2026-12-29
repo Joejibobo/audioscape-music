@@ -1,0 +1,39 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465664/mp32/",
+ "duration": 421,
+ "id": "1465664",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "ethno",
+    "nature",
+    "sad",
+    "energetic",
+    "power"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mimir",
+ "releasedate": "2017-07-20"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "In the Vico Equense Cuban",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1457623/mp32/",
+ "duration": 204,
+ "id": "1457623",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "rock",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "feeling"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In the Vico Equense Cuban",
+ "releasedate": "2017-06-18"
+}

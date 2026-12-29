@@ -1,0 +1,38 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465379/mp32/",
+ "duration": 319,
+ "id": "1465379",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "cello",
+    "percussion"
+   ],
+   "vartags": [
+    "ethno",
+    "cinematic",
+    "energetic",
+    "dramatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Drakkar",
+ "releasedate": "2017-07-20"
+}

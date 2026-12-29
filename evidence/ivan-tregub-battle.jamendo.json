@@ -1,0 +1,35 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465406/mp32/",
+ "duration": 230,
+ "id": "1465406",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "march"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "happy",
+    "epic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Battle",
+ "releasedate": "2017-07-20"
+}

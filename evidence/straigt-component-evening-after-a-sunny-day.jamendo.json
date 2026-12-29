@@ -1,0 +1,37 @@
+{
+ "album_name": "The early works",
+ "artist_name": "Straigt Component",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1462274/mp32/",
+ "duration": 272,
+ "id": "1462274",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "happy",
+    "oldskool"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Evening After A Sunny Day",
+ "releasedate": "2017-07-09"
+}

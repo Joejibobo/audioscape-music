@@ -1,0 +1,35 @@
+{
+ "album_name": "ORMFIN",
+ "artist_name": "Orpheus Mystic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1457185/mp32/",
+ "duration": 350,
+ "id": "1457185",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electropunk",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "bon"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Orpheus MysticFingers don&#039;t stop the party",
+ "releasedate": "2017-06-16"
+}

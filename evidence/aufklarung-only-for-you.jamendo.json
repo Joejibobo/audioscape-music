@@ -1,0 +1,36 @@
+{
+ "album_name": "Piano Solo",
+ "artist_name": "Aufklarung",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1463998/mp32/",
+ "duration": 140,
+ "id": "1463998",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sentimental",
+    "neutral",
+    "lyrical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Only for You",
+ "releasedate": "2017-07-15"
+}

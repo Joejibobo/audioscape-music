@@ -1,0 +1,35 @@
+{
+ "album_name": "EDM Music",
+ "artist_name": "Anton Salnikov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1462538/mp32/",
+ "duration": 330,
+ "id": "1462538",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "edm",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "bigroom"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Anton salnikov_The Expendables",
+ "releasedate": "2017-07-10"
+}

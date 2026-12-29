@@ -1,0 +1,37 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465424/mp32/",
+ "duration": 192,
+ "id": "1465424",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient"
+   ],
+   "instruments": [
+    "flute"
+   ],
+   "vartags": [
+    "ethno",
+    "nature",
+    "soprano"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Call of nature",
+ "releasedate": "2017-07-20"
+}

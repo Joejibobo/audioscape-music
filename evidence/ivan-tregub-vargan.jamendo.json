@@ -1,0 +1,39 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465411/mp32/",
+ "duration": 244,
+ "id": "1465411",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient"
+   ],
+   "instruments": [
+    "flute",
+    "viola"
+   ],
+   "vartags": [
+    "ethno",
+    "nature",
+    "happy",
+    "folkmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vargan",
+ "releasedate": "2017-07-20"
+}

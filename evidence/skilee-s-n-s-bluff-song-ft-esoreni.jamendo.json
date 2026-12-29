@@ -1,0 +1,37 @@
+{
+ "album_name": "Preview Vol.1",
+ "artist_name": "Skilee",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1460588/mp32/",
+ "duration": 362,
+ "id": "1460588",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "opera",
+    "loop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "looper"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "S-N-S -- Bluff Song ft eSoreni",
+ "releasedate": "2017-06-30"
+}

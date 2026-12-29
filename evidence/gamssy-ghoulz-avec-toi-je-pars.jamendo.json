@@ -1,0 +1,38 @@
+{
+ "album_name": "Honolala 2017",
+ "artist_name": "Gamssy Ghoulz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1458036/mp32/",
+ "duration": 208,
+ "id": "1458036",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chansonfrancaise",
+    "indie"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Avec toi je pars",
+ "releasedate": "2017-06-19"
+}

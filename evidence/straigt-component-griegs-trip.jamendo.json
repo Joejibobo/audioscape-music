@@ -1,0 +1,38 @@
+{
+ "album_name": "The early works",
+ "artist_name": "Straigt Component",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1462269/mp32/",
+ "duration": 285,
+ "id": "1462269",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "happy",
+    "raw"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Griegs trip",
+ "releasedate": "2017-07-09"
+}

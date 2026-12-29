@@ -1,0 +1,36 @@
+{
+ "album_name": "Preview Vol.1",
+ "artist_name": "Skilee",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1460587/mp32/",
+ "duration": 247,
+ "id": "1460587",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "loop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "loops"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Skilee -- Body Trans [ ft luizor eim ]",
+ "releasedate": "2017-06-30"
+}

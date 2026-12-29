@@ -1,0 +1,36 @@
+{
+ "album_name": "Nordic Folk",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465398/mp32/",
+ "duration": 309,
+ "id": "1465398",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "nature",
+    "neutral",
+    "wolfs"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wolfpack",
+ "releasedate": "2017-07-20"
+}

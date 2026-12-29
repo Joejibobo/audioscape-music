@@ -1,0 +1,38 @@
+{
+ "album_name": "Hey Fatti, you're dead",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1459158/mp32/",
+ "duration": 440,
+ "id": "1459158",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drone",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "nicotinejunk"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Give it up",
+ "releasedate": "2017-06-25"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "THE INTERNAL COMPASS (E.P)",
+ "artist_name": "SILVER AEROPLANE",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1465386/mp32/",
+ "duration": 292,
+ "id": "1465386",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "spacerock",
+    "indierock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "neutral",
+    "chilloutrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Five Years From Today",
+ "releasedate": "2017-07-30"
+}

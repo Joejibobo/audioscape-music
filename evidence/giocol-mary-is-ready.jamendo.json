@@ -1,0 +1,35 @@
+{
+ "album_name": "In the Vico Equense Cuban",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1457615/mp32/",
+ "duration": 240,
+ "id": "1457615",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "deepsociety"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mary is ready",
+ "releasedate": "2017-06-18"
+}

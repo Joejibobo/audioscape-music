@@ -1,0 +1,35 @@
+{
+ "album_name": "Beat Repeat",
+ "artist_name": "Antyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1463169/mp32/",
+ "duration": 180,
+ "id": "1463169",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "electroniques"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Antyx - Intro Project(Era Of Lunar Pentamen)",
+ "releasedate": "2017-07-12"
+}

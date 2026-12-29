@@ -1,0 +1,37 @@
+{
+ "album_name": "Corazon de Hielo",
+ "artist_name": "UnderBlow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1461051/mp32/",
+ "duration": 186,
+ "id": "1461051",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "es",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "thrashmetal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "metalespanol"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sigue mi Luz nena",
+ "releasedate": "2017-07-03"
+}

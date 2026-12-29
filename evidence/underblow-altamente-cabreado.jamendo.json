@@ -1,0 +1,36 @@
+{
+ "album_name": "Corazon de Hielo",
+ "artist_name": "UnderBlow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1461040/mp32/",
+ "duration": 197,
+ "id": "1461040",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "metal",
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "psy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Altamente cabreado",
+ "releasedate": "2017-07-03"
+}

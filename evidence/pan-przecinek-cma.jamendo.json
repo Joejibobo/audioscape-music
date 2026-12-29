@@ -1,0 +1,35 @@
+{
+ "album_name": "Pan Przecinek  - NIEBO",
+ "artist_name": "Pan Przecinek",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1466127/mp32/",
+ "duration": 440,
+ "id": "1466127",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "pl",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "bassgitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ćma",
+ "releasedate": "2017-07-24"
+}

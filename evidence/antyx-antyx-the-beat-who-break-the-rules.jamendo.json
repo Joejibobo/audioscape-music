@@ -1,0 +1,35 @@
+{
+ "album_name": "Beat Repeat",
+ "artist_name": "Antyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1463170/mp32/",
+ "duration": 270,
+ "id": "1463170",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "electrohouse",
+    "electronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "electricity"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Antyx - The Beat Who Break The Rules",
+ "releasedate": "2017-07-12"
+}
