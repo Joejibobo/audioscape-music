@@ -1,0 +1,37 @@
+{
+ "album_name": "Magical Blue",
+ "artist_name": "Alexander Blu",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476525/mp32/",
+ "duration": 272,
+ "id": "1476525",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "peaceful",
+    "neutral",
+    "backgroud"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Magic Forest",
+ "releasedate": "2017-09-03"
+}

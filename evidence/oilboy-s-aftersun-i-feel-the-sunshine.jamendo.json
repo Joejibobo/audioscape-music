@@ -1,0 +1,38 @@
+{
+ "album_name": "Fiesta Tribal",
+ "artist_name": "Oilboy's Aftersun",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476228/mp32/",
+ "duration": 443,
+ "id": "1476228",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "tribal"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "summer",
+    "happy",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I feel the sunshine",
+ "releasedate": "2017-09-02"
+}

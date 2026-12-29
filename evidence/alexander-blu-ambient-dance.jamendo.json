@@ -1,0 +1,37 @@
+{
+ "album_name": "Magical Blue",
+ "artist_name": "Alexander Blu",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476509/mp32/",
+ "duration": 129,
+ "id": "1476509",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "atmospheric",
+    "neutral",
+    "chillambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ambient Dance",
+ "releasedate": "2017-09-03"
+}

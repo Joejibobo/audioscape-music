@@ -1,0 +1,35 @@
+{
+ "album_name": "Last Stop",
+ "artist_name": "Ziga from Mars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1480848/mp32/",
+ "duration": 240,
+ "id": "1480848",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "electronic",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "trifulka"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lifestyle",
+ "releasedate": "2017-09-23"
+}

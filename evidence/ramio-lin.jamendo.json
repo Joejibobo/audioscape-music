@@ -1,0 +1,34 @@
+{
+ "album_name": "Белый Лист",
+ "artist_name": "Ramio Lin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1479742/mp32/",
+ "duration": 433,
+ "id": "1479742",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "мелодично"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ака Юки",
+ "releasedate": "2017-09-17"
+}

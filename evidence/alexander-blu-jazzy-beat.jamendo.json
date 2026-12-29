@@ -1,0 +1,36 @@
+{
+ "album_name": "Magical Blue",
+ "artist_name": "Alexander Blu",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476526/mp32/",
+ "duration": 163,
+ "id": "1476526",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electropop",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "neutral",
+    "backgroud"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jazzy Beat",
+ "releasedate": "2017-09-03"
+}

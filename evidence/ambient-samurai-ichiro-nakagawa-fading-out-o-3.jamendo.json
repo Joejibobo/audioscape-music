@@ -1,0 +1,35 @@
+{
+ "album_name": "Live at Anne’s  House Part 2 2017-9-2 　中川一郎　ライブ at アンズハウス　第2部",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1480929/mp32/",
+ "duration": 95,
+ "id": "1480929",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "dd7"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fading out of Reverbration",
+ "releasedate": "2017-09-24"
+}

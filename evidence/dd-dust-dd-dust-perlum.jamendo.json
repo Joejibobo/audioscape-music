@@ -1,0 +1,35 @@
+{
+ "album_name": "Everything Starts With The Dust (2016)",
+ "artist_name": "DD_Dust",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1477819/mp32/",
+ "duration": 453,
+ "id": "1477819",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "edm",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "experimentaledm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DD_Dust - Perlum",
+ "releasedate": "2017-09-08"
+}

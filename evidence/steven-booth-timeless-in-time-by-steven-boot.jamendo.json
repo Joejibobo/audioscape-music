@@ -1,0 +1,33 @@
+{
+ "album_name": "Timeless Magix",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1479902/mp32/",
+ "duration": 184,
+ "id": "1479902",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "magix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Timeless in Time by Steven Booth",
+ "releasedate": "2017-09-18"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Forest",
+ "artist_name": "Shurick",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1477554/mp32/",
+ "duration": 68,
+ "id": "1477554",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "nature",
+    "neutral",
+    "cosiness"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Forest",
+ "releasedate": "2017-09-09"
+}

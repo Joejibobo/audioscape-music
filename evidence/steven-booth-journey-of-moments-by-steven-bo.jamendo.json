@@ -1,0 +1,33 @@
+{
+ "album_name": "Timeless Magix",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1479708/mp32/",
+ "duration": 79,
+ "id": "1479708",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "magix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Journey of Moments by Steven Booth",
+ "releasedate": "2017-09-18"
+}

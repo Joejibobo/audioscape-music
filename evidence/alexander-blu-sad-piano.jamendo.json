@@ -1,0 +1,38 @@
+{
+ "album_name": "Magical Blue",
+ "artist_name": "Alexander Blu",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476512/mp32/",
+ "duration": 201,
+ "id": "1476512",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "ambient"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "lounge",
+    "sentimental",
+    "sad",
+    "sadpiano"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sad Piano",
+ "releasedate": "2017-09-03"
+}

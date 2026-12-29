@@ -1,0 +1,38 @@
+{
+ "album_name": "Zero V vs the others",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1479573/mp32/",
+ "duration": 216,
+ "id": "1479573",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "lounge",
+    "neutral",
+    "oldskool"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Natashas-L and R",
+ "releasedate": "2017-09-17"
+}

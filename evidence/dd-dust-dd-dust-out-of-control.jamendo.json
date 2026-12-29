@@ -1,0 +1,35 @@
+{
+ "album_name": "Everything Starts With The Dust (2016)",
+ "artist_name": "DD_Dust",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1477817/mp32/",
+ "duration": 420,
+ "id": "1477817",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "breakbeat",
+    "edm",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "experimentaledm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DD_Dust - Out Of Control",
+ "releasedate": "2017-09-08"
+}

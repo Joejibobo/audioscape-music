@@ -1,0 +1,33 @@
+{
+ "album_name": "Game of Life",
+ "artist_name": "Reality Is Candy (except for The Truth)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476350/mp32/",
+ "duration": 161,
+ "id": "1476350",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "hispower"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Magnets of Purple",
+ "releasedate": "2017-09-02"
+}

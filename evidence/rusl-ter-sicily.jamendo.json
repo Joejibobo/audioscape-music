@@ -1,0 +1,37 @@
+{
+ "album_name": "The Islands",
+ "artist_name": "Rusl Ter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1482069/mp32/",
+ "duration": 251,
+ "id": "1482069",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "deephouse"
+   ],
+   "instruments": [
+    "piano",
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "sinthetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sicily",
+ "releasedate": "2017-09-27"
+}

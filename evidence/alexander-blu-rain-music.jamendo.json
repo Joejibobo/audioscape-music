@@ -1,0 +1,36 @@
+{
+ "album_name": "Magical Blue",
+ "artist_name": "Alexander Blu",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476510/mp32/",
+ "duration": 242,
+ "id": "1476510",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "neutral",
+    "newagemusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rain Music",
+ "releasedate": "2017-09-03"
+}
