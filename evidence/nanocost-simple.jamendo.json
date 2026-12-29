@@ -1,0 +1,36 @@
+{
+ "album_name": "nanocost 23",
+ "artist_name": "nanocost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1471530/mp32/",
+ "duration": 171,
+ "id": "1471530",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "simple",
+ "releasedate": "2017-08-16"
+}

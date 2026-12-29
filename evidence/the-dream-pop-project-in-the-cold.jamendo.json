@@ -1,0 +1,34 @@
+{
+ "album_name": "Last Call",
+ "artist_name": "The Dream Pop Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1472882/mp32/",
+ "duration": 92,
+ "id": "1472882",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "synthpop",
+    "indiepop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In the cold",
+ "releasedate": "2017-08-20"
+}

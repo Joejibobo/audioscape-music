@@ -1,0 +1,39 @@
+{
+ "album_name": "Mark Bodino (Broken Darling Instrumental)",
+ "artist_name": "Mark Bodino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475482/mp32/",
+ "duration": 259,
+ "id": "1475482",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "folk",
+    "countryrock"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "travel",
+    "energetic",
+    "motivational",
+    "spirited"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Love You Bring (NO vocals)",
+ "releasedate": "2017-09-12"
+}

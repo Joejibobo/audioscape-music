@@ -1,0 +1,37 @@
+{
+ "album_name": "Mark Bodino (Broken Darling Instrumental)",
+ "artist_name": "Mark Bodino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475520/mp32/",
+ "duration": 218,
+ "id": "1475520",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "ambient",
+    "country"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "sad",
+    "serene",
+    "alone"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Where the Highway Ends (instr)",
+ "releasedate": "2017-09-12"
+}

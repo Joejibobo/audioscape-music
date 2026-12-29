@@ -1,0 +1,34 @@
+{
+ "album_name": "Mark! Silver",
+ "artist_name": "Mark! Silver",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1472404/mp32/",
+ "duration": 103,
+ "id": "1472404",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "classicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "improv"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Through The Swamp",
+ "releasedate": "2017-08-22"
+}

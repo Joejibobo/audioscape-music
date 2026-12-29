@@ -1,0 +1,38 @@
+{
+ "album_name": "Classical Guitar Works",
+ "artist_name": "Mark Bodino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475528/mp32/",
+ "duration": 120,
+ "id": "1475528",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "classicalguitar"
+   ],
+   "vartags": [
+    "soft",
+    "spiritual",
+    "happy",
+    "upbeat",
+    "calming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Joyful Joyful  (solo nylon guitar)",
+ "releasedate": "2017-09-12"
+}

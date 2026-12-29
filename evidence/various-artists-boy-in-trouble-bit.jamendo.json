@@ -1,0 +1,36 @@
+{
+ "album_name": "Crazy Acid Shit 2",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1473002/mp32/",
+ "duration": 336,
+ "id": "1473002",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "oldskool"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Boy In Trouble-BIT",
+ "releasedate": "2017-08-21"
+}

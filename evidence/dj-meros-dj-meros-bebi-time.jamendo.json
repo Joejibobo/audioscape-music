@@ -1,0 +1,37 @@
+{
+ "album_name": "Лучшие Треки за 5 лет",
+ "artist_name": "Dj Meros",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475953/mp32/",
+ "duration": 138,
+ "id": "1475953",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chansonfrancaise",
+    "house",
+    "tribal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "осень"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dj Meros - Bebi Time",
+ "releasedate": "2017-09-01"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Garage Sound (1992)",
+ "artist_name": "rideaux de douche",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/147313/mp32/",
+ "duration": 199,
+ "id": "147313",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rido!",
+ "releasedate": "2008-03-12"
+}

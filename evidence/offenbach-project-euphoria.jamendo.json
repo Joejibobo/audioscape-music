@@ -1,0 +1,36 @@
+{
+ "album_name": "Blue Universe",
+ "artist_name": "Offenbach Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1471713/mp32/",
+ "duration": 208,
+ "id": "1471713",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [
+    "drummachine",
+    "guitar"
+   ],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "sad",
+    "synthezisers"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Euphoria",
+ "releasedate": "2017-08-17"
+}

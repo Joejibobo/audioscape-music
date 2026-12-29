@@ -1,0 +1,34 @@
+{
+ "album_name": "Mark Bodino (Broken Darling Instrumental)",
+ "artist_name": "Mark Bodino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475328/mp32/",
+ "duration": 74,
+ "id": "1475328",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "neutral",
+    "blistering"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hurricane (heavy gtr solo)",
+ "releasedate": "2017-09-12"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "More Songs",
+ "artist_name": "Damn Hands",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475405/mp32/",
+ "duration": 208,
+ "id": "1475405",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "surfrock"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eazy Queezy",
+ "releasedate": "2017-08-30"
+}

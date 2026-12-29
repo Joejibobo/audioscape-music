@@ -1,0 +1,35 @@
+{
+ "album_name": "Trancks by Track",
+ "artist_name": "Sonido LB",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1472095/mp32/",
+ "duration": 325,
+ "id": "1472095",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "tecnopop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Syncromatic To",
+ "releasedate": "2017-08-18"
+}

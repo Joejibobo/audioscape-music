@@ -1,0 +1,38 @@
+{
+ "album_name": "Mark Bodino (Broken Darling Instrumental)",
+ "artist_name": "Mark Bodino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475484/mp32/",
+ "duration": 278,
+ "id": "1475484",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "folk"
+   ],
+   "instruments": [
+    "harmonica"
+   ],
+   "vartags": [
+    "soft",
+    "neutral",
+    "easy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Endless Blue (no vocals)",
+ "releasedate": "2017-09-12"
+}

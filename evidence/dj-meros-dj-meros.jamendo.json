@@ -1,0 +1,35 @@
+{
+ "album_name": "Лучшие Треки за 5 лет",
+ "artist_name": "Dj Meros",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475952/mp32/",
+ "duration": 154,
+ "id": "1475952",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "newage",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "djmeros"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dj Meros - Одинокая Пианино",
+ "releasedate": "2017-09-01"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Atsuko",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475112/mp32/",
+ "duration": 290,
+ "id": "1475112",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout",
+    "asian"
+   ],
+   "instruments": [
+    "flute",
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hanako",
+ "releasedate": "2017-09-04"
+}

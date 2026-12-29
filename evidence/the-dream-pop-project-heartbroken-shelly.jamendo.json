@@ -1,0 +1,36 @@
+{
+ "album_name": "Last Call",
+ "artist_name": "The Dream Pop Project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1472880/mp32/",
+ "duration": 128,
+ "id": "1472880",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "synthpop",
+    "indiepop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heartbroken Shelly",
+ "releasedate": "2017-08-20"
+}

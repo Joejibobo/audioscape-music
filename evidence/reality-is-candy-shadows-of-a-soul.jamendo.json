@@ -1,0 +1,33 @@
+{
+ "album_name": "Aequitas Veritas Aeterna",
+ "artist_name": "Reality Is Candy (except for The Truth)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1476146/mp32/",
+ "duration": 149,
+ "id": "1476146",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "power"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shadows of a Soul",
+ "releasedate": "2017-09-02"
+}

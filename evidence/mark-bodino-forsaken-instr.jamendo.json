@@ -1,0 +1,39 @@
+{
+ "album_name": "Mark Bodino (Broken Darling Instrumental)",
+ "artist_name": "Mark Bodino",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1475486/mp32/",
+ "duration": 221,
+ "id": "1475486",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "folk"
+   ],
+   "instruments": [
+    "harmonica",
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "energetic",
+    "uptempo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Forsaken (instr)",
+ "releasedate": "2017-09-12"
+}

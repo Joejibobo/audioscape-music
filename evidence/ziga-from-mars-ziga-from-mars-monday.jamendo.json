@@ -1,0 +1,34 @@
+{
+ "album_name": "$uicidE $undaY",
+ "artist_name": "Ziga from Mars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1471720/mp32/",
+ "duration": 167,
+ "id": "1471720",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "deathmetal",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "instrument"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ziga from Mars - Monday",
+ "releasedate": "2017-08-17"
+}
