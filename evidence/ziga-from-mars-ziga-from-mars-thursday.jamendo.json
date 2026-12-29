@@ -1,0 +1,33 @@
+{
+ "album_name": "$uicidE $undaY",
+ "artist_name": "Ziga from Mars",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1470959/mp32/",
+ "duration": 260,
+ "id": "1470959",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "instrumntal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ziga from Mars - Thursday",
+ "releasedate": "2017-08-17"
+}

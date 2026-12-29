@@ -1,0 +1,40 @@
+{
+ "album_name": "Best Instrumentals for Video",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1468787/mp32/",
+ "duration": 315,
+ "id": "1468787",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "advertising",
+    "peaceful",
+    "happy",
+    "shimmering"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Drops of H2O (J. Lang Mix)",
+ "releasedate": "2017-08-04"
+}

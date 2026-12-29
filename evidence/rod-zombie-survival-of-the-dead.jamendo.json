@@ -1,0 +1,34 @@
+{
+ "album_name": "Origins Of The Dead",
+ "artist_name": "Rod Zombie",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1467783/mp32/",
+ "duration": 204,
+ "id": "1467783",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "mao"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Survival Of The Dead",
+ "releasedate": "2017-07-29"
+}

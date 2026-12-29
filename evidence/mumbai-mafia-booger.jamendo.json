@@ -1,0 +1,35 @@
+{
+ "album_name": "Greatest Shits",
+ "artist_name": "MumBai Mafia",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1469400/mp32/",
+ "duration": 65,
+ "id": "1469400",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "breakbeat",
+    "dubstep"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "burp"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Booger",
+ "releasedate": "2017-08-07"
+}

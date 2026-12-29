@@ -1,0 +1,36 @@
+{
+ "album_name": "Synthetic",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1470597/mp32/",
+ "duration": 327,
+ "id": "1470597",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "progressiverock",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hati",
+ "releasedate": "2017-08-12"
+}

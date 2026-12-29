@@ -1,0 +1,36 @@
+{
+ "album_name": "Greatest Shits",
+ "artist_name": "MumBai Mafia",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1469394/mp32/",
+ "duration": 100,
+ "id": "1469394",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dub",
+    "dubstep",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "uplifting",
+    "dubstyle"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Drunk Desi Dub",
+ "releasedate": "2017-08-07"
+}

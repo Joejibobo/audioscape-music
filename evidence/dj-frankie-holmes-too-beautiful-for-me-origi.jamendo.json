@@ -1,0 +1,39 @@
+{
+ "album_name": "The Alchemical Dream",
+ "artist_name": "DJ Frankie Holmes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1467281/mp32/",
+ "duration": 395,
+ "id": "1467281",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "party",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Too Beautiful For Me (Original Version)",
+ "releasedate": "2017-07-28"
+}

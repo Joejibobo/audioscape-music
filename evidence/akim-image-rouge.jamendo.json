@@ -1,0 +1,29 @@
+{
+ "album_name": "TRIOD",
+ "artist_name": "AKIM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/146716/mp32/",
+ "duration": 170,
+ "id": "146716",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "IMAGE ROUGE",
+ "releasedate": "2008-03-11"
+}

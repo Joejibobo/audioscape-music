@@ -1,0 +1,35 @@
+{
+ "album_name": "Greatest Shits",
+ "artist_name": "MumBai Mafia",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1469380/mp32/",
+ "duration": 136,
+ "id": "1469380",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "gangstarap",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "trapstep"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Double Black Label",
+ "releasedate": "2017-08-07"
+}

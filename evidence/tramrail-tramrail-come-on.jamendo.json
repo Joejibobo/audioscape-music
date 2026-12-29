@@ -1,0 +1,38 @@
+{
+ "album_name": "Spiritus Saponatus",
+ "artist_name": "Tramrail",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1469703/mp32/",
+ "duration": 422,
+ "id": "1469703",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "sexy",
+    "happy",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tramrail-Come on",
+ "releasedate": "2017-08-08"
+}

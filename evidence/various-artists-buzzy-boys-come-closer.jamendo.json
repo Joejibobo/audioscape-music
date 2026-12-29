@@ -1,0 +1,39 @@
+{
+ "album_name": "Let's lounge &amp; dance",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1466181/mp32/",
+ "duration": 330,
+ "id": "1466181",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "rnb",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "summer",
+    "happy",
+    "uplifting",
+    "vacation"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Buzzy Boys-Come closer",
+ "releasedate": "2017-07-24"
+}

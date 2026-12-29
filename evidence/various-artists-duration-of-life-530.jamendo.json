@@ -1,0 +1,39 @@
+{
+ "album_name": "Let's lounge &amp; dance",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1466187/mp32/",
+ "duration": 330,
+ "id": "1466187",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "summer",
+    "happy",
+    "neutral",
+    "vacation"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Duration Of Life-530",
+ "releasedate": "2017-07-24"
+}

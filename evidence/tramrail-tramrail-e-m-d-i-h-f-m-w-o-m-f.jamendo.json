@@ -1,0 +1,38 @@
+{
+ "album_name": "Spiritus Saponatus",
+ "artist_name": "Tramrail",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1469698/mp32/",
+ "duration": 411,
+ "id": "1469698",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "tribal"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "erotic",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tramrail-E.M.D.I.H.F.M.W.O.M.F.",
+ "releasedate": "2017-08-08"
+}

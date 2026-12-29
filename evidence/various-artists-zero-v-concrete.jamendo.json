@@ -1,0 +1,39 @@
+{
+ "album_name": "Let's lounge &amp; dance",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1466175/mp32/",
+ "duration": 184,
+ "id": "1466175",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "freejazz",
+    "chillout"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "lounge",
+    "summer",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Zero V-Concrete",
+ "releasedate": "2017-07-24"
+}

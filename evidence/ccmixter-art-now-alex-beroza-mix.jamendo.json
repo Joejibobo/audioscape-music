@@ -1,0 +1,39 @@
+{
+ "album_name": "Best Instrumentals for Video",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1468797/mp32/",
+ "duration": 236,
+ "id": "1468797",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "fashion",
+    "happy",
+    "uplifting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Art Now (Alex Beroza Mix)",
+ "releasedate": "2017-08-04"
+}

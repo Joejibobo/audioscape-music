@@ -1,0 +1,40 @@
+{
+ "album_name": "Best Instrumentals for Video",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1468789/mp32/",
+ "duration": 186,
+ "id": "1468789",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "funk",
+    "blues"
+   ],
+   "instruments": [
+    "organ",
+    "guitar"
+   ],
+   "vartags": [
+    "advertising",
+    "groovy",
+    "happy",
+    "galactic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Funky Nurykabe (Spinningmerkaba Mix)",
+ "releasedate": "2017-08-04"
+}

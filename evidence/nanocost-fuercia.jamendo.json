@@ -1,0 +1,36 @@
+{
+ "album_name": "nanocost 23",
+ "artist_name": "nanocost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1471525/mp32/",
+ "duration": 118,
+ "id": "1471525",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "fuercia",
+ "releasedate": "2017-08-16"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Best Instrumentals for Video",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1468793/mp32/",
+ "duration": 208,
+ "id": "1468793",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "funk",
+    "soul"
+   ],
+   "instruments": [
+    "trumpet",
+    "wind"
+   ],
+   "vartags": [
+    "groovy",
+    "happy",
+    "electrictguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Urbana-Metronica (Spinningmerkaba Mix)",
+ "releasedate": "2017-08-04"
+}

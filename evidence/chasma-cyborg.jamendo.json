@@ -1,0 +1,35 @@
+{
+ "album_name": "Cyborg",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1467785/mp32/",
+ "duration": 432,
+ "id": "1467785",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "drumnbass",
+    "breakcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "electronico"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cyborg",
+ "releasedate": "2017-07-29"
+}
