@@ -1,0 +1,39 @@
+{
+ "album_name": "Lost and found",
+ "artist_name": "Kafka's Penal Colony",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1456047/mp32/",
+ "duration": 292,
+ "id": "1456047",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "raw"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Kafkas Penal Colony vs Practitune-Watch and Pray",
+ "releasedate": "2017-06-10"
+}

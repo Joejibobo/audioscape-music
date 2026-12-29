@@ -1,0 +1,37 @@
+{
+ "album_name": "Historias Meetmianas",
+ "artist_name": "UnderBlow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1448669/mp32/",
+ "duration": 197,
+ "id": "1448669",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "dance",
+    "emo"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "psicodelic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "No more Souls Alone",
+ "releasedate": "2017-05-15"
+}

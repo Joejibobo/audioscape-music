@@ -1,0 +1,34 @@
+{
+ "album_name": "Flat Lands",
+ "artist_name": "Soularis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1450724/mp32/",
+ "duration": 336,
+ "id": "1450724",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "morning"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Morning Has Arrived",
+ "releasedate": "2017-05-23"
+}

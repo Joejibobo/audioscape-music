@@ -1,0 +1,33 @@
+{
+ "album_name": "Second Time Gone Missing",
+ "artist_name": "Soularis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1450668/mp32/",
+ "duration": 90,
+ "id": "1450668",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "interlude"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "There Is A Way Out (Interlude)",
+ "releasedate": "2017-05-23"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "This is why I left you",
+ "artist_name": "Viral Implications",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1448232/mp32/",
+ "duration": 346,
+ "id": "1448232",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral",
+    "raw"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Humming",
+ "releasedate": "2017-05-13"
+}

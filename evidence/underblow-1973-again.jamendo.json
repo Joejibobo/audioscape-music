@@ -1,0 +1,35 @@
+{
+ "album_name": "Historias Meetmianas",
+ "artist_name": "UnderBlow",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1448692/mp32/",
+ "duration": 240,
+ "id": "1448692",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "ambient",
+    "emo"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "balada"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1973 Again",
+ "releasedate": "2017-05-15"
+}

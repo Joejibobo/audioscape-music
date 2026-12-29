@@ -1,0 +1,38 @@
+{
+ "album_name": "A remix tribute to Ekim",
+ "artist_name": "Ekim",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1451987/mp32/",
+ "duration": 192,
+ "id": "1451987",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "happy",
+    "sensual"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SINSation (Mr.DeVo! mix 2)",
+ "releasedate": "2017-05-28"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "B.E.D. - EP",
+ "artist_name": "Cortéz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1450788/mp32/",
+ "duration": 252,
+ "id": "1450788",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "vibey"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pillow",
+ "releasedate": "2017-05-24"
+}

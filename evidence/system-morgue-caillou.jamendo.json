@@ -1,0 +1,35 @@
+{
+ "album_name": "Caillou",
+ "artist_name": "System Morgue",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1450702/mp32/",
+ "duration": 420,
+ "id": "1450702",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "ambient",
+    "drone"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "guitarambient"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Caillou",
+ "releasedate": "2017-05-23"
+}

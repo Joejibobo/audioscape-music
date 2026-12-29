@@ -1,0 +1,35 @@
+{
+ "album_name": "MY SOUL.",
+ "artist_name": "Deynikin Nikolay",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1449761/mp32/",
+ "duration": 425,
+ "id": "1449761",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "neutral",
+    "lamentable"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wonders of the World",
+ "releasedate": "2017-05-20"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "The Bus",
+ "artist_name": "Phopha",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/144782/mp32/",
+ "duration": 383,
+ "id": "144782",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "verylow",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Depot",
+ "releasedate": "2008-03-07"
+}
