@@ -1,0 +1,33 @@
+{
+ "album_name": "delabel",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509807/mp32/",
+ "duration": 115,
+ "id": "1509807",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "delabeled 69",
+ "releasedate": "2018-01-05"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Everything we Have we Steal",
+ "artist_name": "Sueño y Dicho",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509404/mp32/",
+ "duration": 240,
+ "id": "1509404",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "samples"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "god particle",
+ "releasedate": "2018-01-02"
+}

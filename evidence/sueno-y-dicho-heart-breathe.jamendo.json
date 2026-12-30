@@ -1,0 +1,37 @@
+{
+ "album_name": "Everything we Have we Steal",
+ "artist_name": "Sueño y Dicho",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509406/mp32/",
+ "duration": 258,
+ "id": "1509406",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "samples"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "heart breathe",
+ "releasedate": "2018-01-02"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Underground",
+ "artist_name": "Circles",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509426/mp32/",
+ "duration": 460,
+ "id": "1509426",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "noise"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Limitless",
+ "releasedate": "2018-01-02"
+}

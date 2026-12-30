@@ -1,0 +1,38 @@
+{
+ "album_name": "Projector: Music for Visual Media",
+ "artist_name": "Swelling",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1503935/mp32/",
+ "duration": 377,
+ "id": "1503935",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "retro",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night I",
+ "releasedate": "2017-12-12"
+}

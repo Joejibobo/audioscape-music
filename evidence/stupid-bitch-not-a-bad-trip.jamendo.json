@@ -1,0 +1,38 @@
+{
+ "album_name": "Party puber",
+ "artist_name": "Stupid Bitch",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1507285/mp32/",
+ "duration": 353,
+ "id": "1507285",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electrorock",
+    "industrial",
+    "ebm"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "heavy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Not a bad trip",
+ "releasedate": "2017-12-24"
+}

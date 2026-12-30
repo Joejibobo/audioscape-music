@@ -1,0 +1,39 @@
+{
+ "album_name": "Projector: Music for Visual Media",
+ "artist_name": "Swelling",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1503936/mp32/",
+ "duration": 212,
+ "id": "1503936",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "retro",
+    "action",
+    "neutral",
+    "filmmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night II",
+ "releasedate": "2017-12-12"
+}

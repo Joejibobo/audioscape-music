@@ -1,0 +1,36 @@
+{
+ "album_name": "Movies",
+ "artist_name": "Raffaëlli",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509195/mp32/",
+ "duration": 346,
+ "id": "1509195",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "movies"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Strange Neighbors",
+ "releasedate": "2018-01-01"
+}

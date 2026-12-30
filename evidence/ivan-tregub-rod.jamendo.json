@@ -1,0 +1,36 @@
+{
+ "album_name": "Slavs 2018",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1504666/mp32/",
+ "duration": 129,
+ "id": "1504666",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "celtic",
+    "symphonic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "happy",
+    "slavic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rod",
+ "releasedate": "2017-12-14"
+}

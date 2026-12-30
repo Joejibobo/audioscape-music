@@ -1,0 +1,36 @@
+{
+ "album_name": "Works",
+ "artist_name": "Raffaëlli",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509133/mp32/",
+ "duration": 326,
+ "id": "1509133",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "movies"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lake of my Memories",
+ "releasedate": "2018-01-01"
+}

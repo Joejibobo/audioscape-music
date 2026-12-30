@@ -1,0 +1,35 @@
+{
+ "album_name": "Slavs 2018",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1504527/mp32/",
+ "duration": 318,
+ "id": "1504527",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "folk",
+    "celtic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "energetic",
+    "slavic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Perun",
+ "releasedate": "2017-12-14"
+}

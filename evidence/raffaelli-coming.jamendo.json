@@ -1,0 +1,36 @@
+{
+ "album_name": "Works",
+ "artist_name": "Raffaëlli",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1509132/mp32/",
+ "duration": 196,
+ "id": "1509132",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "movies"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Coming",
+ "releasedate": "2018-01-01"
+}

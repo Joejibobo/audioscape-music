@@ -1,0 +1,39 @@
+{
+ "album_name": "Party puber",
+ "artist_name": "Stupid Bitch",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1507289/mp32/",
+ "duration": 186,
+ "id": "1507289",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "industrial",
+    "numetal",
+    "industrialrock"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "comedy",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Stupid Bitch vs Mongrel-Dingle trouble",
+ "releasedate": "2017-12-24"
+}

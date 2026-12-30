@@ -1,0 +1,37 @@
+{
+ "album_name": "Simurgh s Flight",
+ "artist_name": "Mark Subbotin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1504850/mp32/",
+ "duration": 156,
+ "id": "1504850",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "newwave",
+    "spacerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "energetic",
+    "neutral",
+    "spaceelectronica"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Octaves of the soul",
+ "releasedate": "2017-12-14"
+}
