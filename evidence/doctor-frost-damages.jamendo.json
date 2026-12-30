@@ -1,0 +1,39 @@
+{
+ "album_name": "Ride en Enfer",
+ "artist_name": "Doctor Frost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1497586/mp32/",
+ "duration": 259,
+ "id": "1497586",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop",
+    "gangstarap"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "film",
+    "drama",
+    "sad",
+    "shooting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Damages",
+ "releasedate": "2017-11-22"
+}

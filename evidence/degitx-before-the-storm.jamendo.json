@@ -1,0 +1,35 @@
+{
+ "album_name": "Red Flower",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494560/mp32/",
+ "duration": 290,
+ "id": "1494560",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "nature",
+    "neutral",
+    "storm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Before The Storm",
+ "releasedate": "2017-11-12"
+}

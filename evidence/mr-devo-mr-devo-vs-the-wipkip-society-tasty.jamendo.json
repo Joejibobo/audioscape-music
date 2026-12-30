@@ -1,0 +1,38 @@
+{
+ "album_name": "Guilty pleasures",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494527/mp32/",
+ "duration": 373,
+ "id": "1494527",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "industrial",
+    "ebm",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "strange",
+    "neutral",
+    "heavy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mr.DeVo! vs The Wipkip society-Tasty",
+ "releasedate": "2017-11-12"
+}

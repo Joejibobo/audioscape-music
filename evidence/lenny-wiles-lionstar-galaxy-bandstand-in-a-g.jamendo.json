@@ -1,0 +1,36 @@
+{
+ "album_name": "In A Gadda New Eden - Lenny Wiles Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1493966/mp32/",
+ "duration": 244,
+ "id": "1493966",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electrorock",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "rockelectronico"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In A Gadda New Eden ( Childhoods End ) Astro Rock",
+ "releasedate": "2017-11-10"
+}

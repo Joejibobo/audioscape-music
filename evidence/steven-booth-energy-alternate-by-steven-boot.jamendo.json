@@ -1,0 +1,34 @@
+{
+ "album_name": "Power of Magix",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1496013/mp32/",
+ "duration": 194,
+ "id": "1496013",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "computermusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Energy Alternate by Steven Booth",
+ "releasedate": "2017-11-18"
+}

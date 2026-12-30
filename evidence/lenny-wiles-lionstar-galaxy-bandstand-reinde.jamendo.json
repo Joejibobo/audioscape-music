@@ -1,0 +1,35 @@
+{
+ "album_name": "Lenny Lionstar Phantastic Christmas Carols From The Diary Farm",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1497116/mp32/",
+ "duration": 238,
+ "id": "1497116",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "christian",
+    "artrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "christmas",
+    "happy",
+    "christmasrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reindeer Sleigh Ride With Vixen - Lenny Wiles Lionstar",
+ "releasedate": "2017-11-20"
+}

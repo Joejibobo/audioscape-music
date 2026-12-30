@@ -1,0 +1,36 @@
+{
+ "album_name": "In A Gadda New Eden - Lenny Wiles Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1493979/mp32/",
+ "duration": 227,
+ "id": "1493979",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "gothic",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "guitarfingerpicking"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pennsylvania Outback of Hex County - Lenny Wiles Lionstar",
+ "releasedate": "2017-11-10"
+}

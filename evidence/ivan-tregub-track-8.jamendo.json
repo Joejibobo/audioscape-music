@@ -1,0 +1,36 @@
+{
+ "album_name": "BER - Nordic Ritual",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1493505/mp32/",
+ "duration": 262,
+ "id": "1493505",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient",
+    "tribal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "neutral",
+    "nordic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Track #8",
+ "releasedate": "2017-11-07"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Guilty pleasures",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494526/mp32/",
+ "duration": 420,
+ "id": "1494526",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ebm",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "strange",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mr.DeVo! vs The Wipkip society-Bossa Nova Trucker",
+ "releasedate": "2017-11-12"
+}

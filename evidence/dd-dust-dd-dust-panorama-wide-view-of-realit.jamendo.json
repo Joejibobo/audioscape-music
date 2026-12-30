@@ -1,0 +1,34 @@
+{
+ "album_name": "Panorama (Wide View of Reality) (2016)",
+ "artist_name": "DD_Dust",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494590/mp32/",
+ "duration": 449,
+ "id": "1494590",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "reality"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DD_Dust - Panorama (Wide View of Reality) (Alternative Reality Version)",
+ "releasedate": "2017-11-12"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Fat &amp; Raw Techno Music 1",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1498324/mp32/",
+ "duration": 469,
+ "id": "1498324",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "industrial"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "heavy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Stupid Bitch-F.M.P.",
+ "releasedate": "2017-11-26"
+}

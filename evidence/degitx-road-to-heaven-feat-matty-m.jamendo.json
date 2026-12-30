@@ -1,0 +1,35 @@
+{
+ "album_name": "Forest Spirits",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494484/mp32/",
+ "duration": 175,
+ "id": "1494484",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "melodicdeathmetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Road To Heaven (feat. Matty M.)",
+ "releasedate": "2017-11-12"
+}

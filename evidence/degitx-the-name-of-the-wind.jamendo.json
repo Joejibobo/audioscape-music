@@ -1,0 +1,36 @@
+{
+ "album_name": "Forest Spirits",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494491/mp32/",
+ "duration": 129,
+ "id": "1494491",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "symphonic"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "epic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Name of the Wind",
+ "releasedate": "2017-11-12"
+}

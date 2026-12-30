@@ -1,0 +1,38 @@
+{
+ "album_name": "Red Flower",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494567/mp32/",
+ "duration": 189,
+ "id": "1494567",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "metal",
+    "electronic",
+    "metalcore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "christmas",
+    "happy",
+    "newyear"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Christmas Song",
+ "releasedate": "2017-11-12"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Guilty pleasures",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494531/mp32/",
+ "duration": 142,
+ "id": "1494531",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "breakbeat",
+    "jungle"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mr.DeVo! vs Rotkob Lergnom-Rotten",
+ "releasedate": "2017-11-12"
+}

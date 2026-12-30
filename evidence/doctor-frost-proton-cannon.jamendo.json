@@ -1,0 +1,40 @@
+{
+ "album_name": "Ride en Enfer",
+ "artist_name": "Doctor Frost",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1497578/mp32/",
+ "duration": 259,
+ "id": "1497578",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop",
+    "funk"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "film",
+    "action",
+    "fun",
+    "happy",
+    "scratch"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Proton Cannon",
+ "releasedate": "2017-11-22"
+}

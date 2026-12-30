@@ -1,0 +1,34 @@
+{
+ "album_name": "Power of Magix",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1496015/mp32/",
+ "duration": 125,
+ "id": "1496015",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "computermusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flights Away by Steven Booth",
+ "releasedate": "2017-11-18"
+}

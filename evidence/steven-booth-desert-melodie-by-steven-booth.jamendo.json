@@ -1,0 +1,34 @@
+{
+ "album_name": "Power of Magix",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1496011/mp32/",
+ "duration": 200,
+ "id": "1496011",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "computermusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Desert Melodie by Steven Booth",
+ "releasedate": "2017-11-18"
+}

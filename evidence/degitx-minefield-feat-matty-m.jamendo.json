@@ -1,0 +1,34 @@
+{
+ "album_name": "Forest Spirits",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494487/mp32/",
+ "duration": 196,
+ "id": "1494487",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "metal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "melodicdeathmetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Minefield (feat. Matty M.)",
+ "releasedate": "2017-11-12"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Red Flower",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494565/mp32/",
+ "duration": 195,
+ "id": "1494565",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "retro",
+    "sad",
+    "industrialcore"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dreamfall",
+ "releasedate": "2017-11-12"
+}

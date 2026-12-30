@@ -1,0 +1,34 @@
+{
+ "album_name": "Forest Spirits",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1494482/mp32/",
+ "duration": 92,
+ "id": "1494482",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "world",
+    "symphonic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "epic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Forest Spirits",
+ "releasedate": "2017-11-12"
+}

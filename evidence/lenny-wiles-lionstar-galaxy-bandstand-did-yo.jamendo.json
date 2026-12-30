@@ -1,0 +1,34 @@
+{
+ "album_name": "In A Gadda New Eden - Lenny Wiles Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1493981/mp32/",
+ "duration": 277,
+ "id": "1493981",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "folk",
+    "gothic",
+    "americana"
+   ],
+   "instruments": [
+    "classicalguitar"
+   ],
+   "vartags": [
+    "acoustickguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Did You Ever (acoustic guitar fingerpicking) - Lenny Lionstar",
+ "releasedate": "2017-11-10"
+}
