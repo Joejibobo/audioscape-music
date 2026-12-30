@@ -1,0 +1,38 @@
+{
+ "album_name": "The Industry of Space",
+ "artist_name": "Jeffrey C. Audio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1524228/mp32/",
+ "duration": 63,
+ "id": "1524228",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "loop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "adventure",
+    "happy",
+    "energetic",
+    "underground"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Mechanical Lizard",
+ "releasedate": "2018-02-20"
+}

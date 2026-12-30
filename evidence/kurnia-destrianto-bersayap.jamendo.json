@@ -1,0 +1,35 @@
+{
+ "album_name": "Jam",
+ "artist_name": "Kurnia Destrianto",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1521120/mp32/",
+ "duration": 100,
+ "id": "1521120",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "indierock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "salatiga"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bersayap",
+ "releasedate": "2018-02-09"
+}

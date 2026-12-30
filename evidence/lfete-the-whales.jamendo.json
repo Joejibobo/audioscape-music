@@ -1,0 +1,36 @@
+{
+ "album_name": "Godt Nyt",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523200/mp32/",
+ "duration": 151,
+ "id": "1523200",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "symphonic",
+    "synthwave"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "flow"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Whales",
+ "releasedate": "2018-02-17"
+}

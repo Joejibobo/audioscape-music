@@ -1,0 +1,35 @@
+{
+ "album_name": "Flying Moments Flying Lights 2018-2-11 part3",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1521948/mp32/",
+ "duration": 130,
+ "id": "1521948",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "japan"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Flying Moments  180211-3-4",
+ "releasedate": "2018-02-24"
+}

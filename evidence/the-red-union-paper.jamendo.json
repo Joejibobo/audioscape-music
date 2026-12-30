@@ -1,0 +1,36 @@
+{
+ "album_name": "Memento -unreleased tracks- 2015-2016 (5th Anniversary 5/5)",
+ "artist_name": "the Red Union",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1520291/mp32/",
+ "duration": 162,
+ "id": "1520291",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "dance",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Paper",
+ "releasedate": "2018-02-28"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Best of SWMM",
+ "artist_name": "SWMM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1521921/mp32/",
+ "duration": 345,
+ "id": "1521921",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "neutral",
+    "emotions"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SWMM - Soundwaves",
+ "releasedate": "2018-02-12"
+}

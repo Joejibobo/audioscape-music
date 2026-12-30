@@ -1,0 +1,38 @@
+{
+ "album_name": "Fat &amp; Raw Techno Music 2",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523319/mp32/",
+ "duration": 468,
+ "id": "1523319",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "deephouse"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ZZZZZ-Dont look at the DJ, just dance",
+ "releasedate": "2018-02-18"
+}

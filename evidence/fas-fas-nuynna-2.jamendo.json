@@ -1,0 +1,36 @@
+{
+ "album_name": "MIXTAPE 1",
+ "artist_name": "FAS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525345/mp32/",
+ "duration": 184,
+ "id": "1525345",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "fas"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FAS - Nuynna 2",
+ "releasedate": "2018-02-24"
+}

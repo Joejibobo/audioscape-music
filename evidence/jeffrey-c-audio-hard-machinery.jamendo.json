@@ -1,0 +1,40 @@
+{
+ "album_name": "The Industry of Space",
+ "artist_name": "Jeffrey C. Audio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1524227/mp32/",
+ "duration": 63,
+ "id": "1524227",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "loop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "space",
+    "adventure",
+    "happy",
+    "energetic",
+    "hard"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hard Machinery",
+ "releasedate": "2018-02-20"
+}

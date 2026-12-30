@@ -1,0 +1,35 @@
+{
+ "album_name": "Best of SWMM",
+ "artist_name": "SWMM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1521915/mp32/",
+ "duration": 216,
+ "id": "1521915",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "instrumetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SWMM - Tranquility",
+ "releasedate": "2018-02-12"
+}

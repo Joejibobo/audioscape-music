@@ -1,0 +1,33 @@
+{
+ "album_name": "Electrón",
+ "artist_name": "EdSeGaMe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523375/mp32/",
+ "duration": 193,
+ "id": "1523375",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "ambienttechno"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mental_Sound - fl",
+ "releasedate": "2018-02-18"
+}

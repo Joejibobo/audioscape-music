@@ -1,0 +1,33 @@
+{
+ "album_name": "Best of SWMM",
+ "artist_name": "SWMM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1521920/mp32/",
+ "duration": 295,
+ "id": "1521920",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "change"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SWMM - New day - new life",
+ "releasedate": "2018-02-12"
+}

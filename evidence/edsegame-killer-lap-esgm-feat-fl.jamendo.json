@@ -1,0 +1,34 @@
+{
+ "album_name": "Electrón",
+ "artist_name": "EdSeGaMe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523374/mp32/",
+ "duration": 302,
+ "id": "1523374",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "technoindustrial"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Killer_Lap - esgm_feat_fl",
+ "releasedate": "2018-02-18"
+}

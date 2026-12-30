@@ -1,0 +1,37 @@
+{
+ "album_name": "Mythic Animals",
+ "artist_name": "Jeffrey C. Audio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1524240/mp32/",
+ "duration": 66,
+ "id": "1524240",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "loop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "adventure",
+    "happy",
+    "walking"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tribes of the Wood",
+ "releasedate": "2018-02-20"
+}

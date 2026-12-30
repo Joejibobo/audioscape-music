@@ -1,0 +1,37 @@
+{
+ "album_name": "Mythic Animals",
+ "artist_name": "Jeffrey C. Audio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1524241/mp32/",
+ "duration": 61,
+ "id": "1524241",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "loop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "love",
+    "space",
+    "happy",
+    "forest"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A Love Made of Tin",
+ "releasedate": "2018-02-20"
+}

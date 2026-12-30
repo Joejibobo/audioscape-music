@@ -1,0 +1,35 @@
+{
+ "album_name": "Artem Dryablov - Playlist (Instrumental)",
+ "artist_name": "Artem Dryablov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523749/mp32/",
+ "duration": 133,
+ "id": "1523749",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "trippy",
+    "neutral",
+    "leftfield"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Artem Dryablov - track 6",
+ "releasedate": "2018-02-19"
+}

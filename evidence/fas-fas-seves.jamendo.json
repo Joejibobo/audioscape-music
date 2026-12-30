@@ -1,0 +1,35 @@
+{
+ "album_name": "MIXTAPE 1",
+ "artist_name": "FAS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525351/mp32/",
+ "duration": 224,
+ "id": "1525351",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "triphop",
+    "hiphop",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "fas"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FAS - SevEs",
+ "releasedate": "2018-02-24"
+}

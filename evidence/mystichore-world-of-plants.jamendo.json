@@ -1,0 +1,35 @@
+{
+ "album_name": "Glazed",
+ "artist_name": "Mystichore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1524275/mp32/",
+ "duration": 160,
+ "id": "1524275",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "plants"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "World of Plants",
+ "releasedate": "2018-02-24"
+}

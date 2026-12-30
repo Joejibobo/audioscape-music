@@ -1,0 +1,35 @@
+{
+ "album_name": "Electrón",
+ "artist_name": "EdSeGaMe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523376/mp32/",
+ "duration": 274,
+ "id": "1523376",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newwave",
+    "chillout",
+    "spacerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "music2000"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Himno - esgm_feat_fl",
+ "releasedate": "2018-02-18"
+}

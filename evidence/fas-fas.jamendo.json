@@ -1,0 +1,35 @@
+{
+ "album_name": "MIXTAPE 1",
+ "artist_name": "FAS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525354/mp32/",
+ "duration": 231,
+ "id": "1525354",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "trap",
+    "chillwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "chilout"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FAS - не для нас",
+ "releasedate": "2018-02-24"
+}

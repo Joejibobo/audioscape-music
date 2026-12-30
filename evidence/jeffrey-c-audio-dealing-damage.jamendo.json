@@ -1,0 +1,39 @@
+{
+ "album_name": "The Industry of Space",
+ "artist_name": "Jeffrey C. Audio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1524226/mp32/",
+ "duration": 67,
+ "id": "1524226",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrial",
+    "loop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "travel",
+    "adventure",
+    "neutral",
+    "digital"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dealing Damage",
+ "releasedate": "2018-02-20"
+}

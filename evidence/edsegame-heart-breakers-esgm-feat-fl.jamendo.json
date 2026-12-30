@@ -1,0 +1,34 @@
+{
+ "album_name": "Electrón",
+ "artist_name": "EdSeGaMe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523419/mp32/",
+ "duration": 167,
+ "id": "1523419",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "spacerock",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "experimentalpop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heart_Breakers - esgm_feat_fl",
+ "releasedate": "2018-02-18"
+}

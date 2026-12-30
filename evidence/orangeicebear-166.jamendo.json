@@ -1,0 +1,33 @@
+{
+ "album_name": "reScratch",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1523047/mp32/",
+ "duration": 285,
+ "id": "1523047",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "scratch"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "166",
+ "releasedate": "2018-02-17"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Best of SWMM",
+ "artist_name": "SWMM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1521914/mp32/",
+ "duration": 234,
+ "id": "1521914",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "believe"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "SWMM - Believe in yourself",
+ "releasedate": "2018-02-12"
+}

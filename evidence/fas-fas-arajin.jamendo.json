@@ -1,0 +1,35 @@
+{
+ "album_name": "MIXTAPE 1",
+ "artist_name": "FAS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525355/mp32/",
+ "duration": 173,
+ "id": "1525355",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "triphop",
+    "ambient",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "fas"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FAS - arajin",
+ "releasedate": "2018-02-24"
+}

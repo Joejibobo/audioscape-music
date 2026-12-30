@@ -1,0 +1,35 @@
+{
+ "album_name": "MIXTAPE 1",
+ "artist_name": "FAS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525359/mp32/",
+ "duration": 205,
+ "id": "1525359",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "triphop",
+    "ambient",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "fas"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "FAS - Diaries",
+ "releasedate": "2018-02-24"
+}
