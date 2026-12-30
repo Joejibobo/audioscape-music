@@ -1,0 +1,34 @@
+{
+ "album_name": "Blut Und Boden",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1492702/mp32/",
+ "duration": 260,
+ "id": "1492702",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "industrial"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Stukaz",
+ "releasedate": "2017-11-04"
+}

@@ -1,0 +1,41 @@
+{
+ "album_name": "Free to Share, Free to Scare",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1484363/mp32/",
+ "duration": 174,
+ "id": "1484363",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings"
+   ],
+   "vartags": [
+    "horror",
+    "energetic",
+    "neutral",
+    "fear"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Scariest Thing (Ran Dumb Dots Mix)",
+ "releasedate": "2017-10-06"
+}

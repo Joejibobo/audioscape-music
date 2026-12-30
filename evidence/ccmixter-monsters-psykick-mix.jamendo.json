@@ -1,0 +1,38 @@
+{
+ "album_name": "Free to Share, Free to Scare",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1484361/mp32/",
+ "duration": 289,
+ "id": "1484361",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "horror",
+    "emotional",
+    "neutral",
+    "intense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Monsters (Psykick Mix)",
+ "releasedate": "2017-10-06"
+}

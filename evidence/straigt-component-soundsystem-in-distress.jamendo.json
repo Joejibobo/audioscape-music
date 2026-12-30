@@ -1,0 +1,38 @@
+{
+ "album_name": "Forgotten tracks",
+ "artist_name": "Straigt Component",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1486489/mp32/",
+ "duration": 355,
+ "id": "1486489",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "techno",
+    "trance"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "uplifting",
+    "rough"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Soundsystem in distress",
+ "releasedate": "2017-10-15"
+}

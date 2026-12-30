@@ -1,0 +1,35 @@
+{
+ "album_name": "Music For Sleeping recorded on 2017/8/26 part2",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490630/mp32/",
+ "duration": 67,
+ "id": "1490630",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dd7"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fade out  for Sleeping  --- recorded 170826-2-2",
+ "releasedate": "2017-10-29"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Classical Rocket Fuel - Lenny C. Llionstar n the Minstrel Gear 4",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490181/mp32/",
+ "duration": 268,
+ "id": "1490181",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "horrorscene"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Reptililans Down By The Diary Farm Creek",
+ "releasedate": "2017-10-26"
+}

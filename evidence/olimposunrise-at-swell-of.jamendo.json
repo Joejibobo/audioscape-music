@@ -1,0 +1,35 @@
+{
+ "album_name": "ss_hwaan - .no news",
+ "artist_name": "olimposunrise",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490783/mp32/",
+ "duration": 184,
+ "id": "1490783",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "meditative",
+    "chaotic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "At Swell Of",
+ "releasedate": "2017-10-29"
+}

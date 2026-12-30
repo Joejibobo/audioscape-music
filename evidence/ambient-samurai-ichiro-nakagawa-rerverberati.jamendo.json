@@ -1,0 +1,35 @@
+{
+ "album_name": "Live at Anne’s House Part 1 2017-9-2 　中川一郎　ライブ at アンズハウス　第1部",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1488308/mp32/",
+ "duration": 274,
+ "id": "1488308",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dd7"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rerverberation of Melting Into One",
+ "releasedate": "2017-10-22"
+}

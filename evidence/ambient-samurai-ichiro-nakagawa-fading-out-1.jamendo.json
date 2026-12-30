@@ -1,0 +1,35 @@
+{
+ "album_name": "Melting Into One  Alternative 2017/8/27 part 2",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490602/mp32/",
+ "duration": 90,
+ "id": "1490602",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "dd7"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fading Out 170827- part2",
+ "releasedate": "2017-10-29"
+}

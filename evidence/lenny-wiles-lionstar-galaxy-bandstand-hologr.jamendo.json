@@ -1,0 +1,35 @@
+{
+ "album_name": "Classical Rocket Fuel - Lenny C. Llionstar n the Minstrel Gear 4",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490179/mp32/",
+ "duration": 255,
+ "id": "1490179",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electrorock",
+    "psychedelicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "industrialdance"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Holographic World of an A.I. Robot - Lenny C Llionstar N' the Hillbillies of the Universe",
+ "releasedate": "2017-10-26"
+}

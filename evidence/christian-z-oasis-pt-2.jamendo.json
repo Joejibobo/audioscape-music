@@ -1,0 +1,38 @@
+{
+ "album_name": "Oasis",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1493168/mp32/",
+ "duration": 207,
+ "id": "1493168",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "oriental",
+    "chillout"
+   ],
+   "instruments": [
+    "flute",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Oasis.Pt,2",
+ "releasedate": "2017-11-06"
+}

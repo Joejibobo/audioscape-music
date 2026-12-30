@@ -1,0 +1,35 @@
+{
+ "album_name": "ss_hwaan - .no news",
+ "artist_name": "olimposunrise",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490786/mp32/",
+ "duration": 215,
+ "id": "1490786",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "horror",
+    "sad",
+    "horromusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jeepers Creepers",
+ "releasedate": "2017-10-29"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "ss_hwaan - .no news",
+ "artist_name": "olimposunrise",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490788/mp32/",
+ "duration": 301,
+ "id": "1490788",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "darkambient",
+    "deathmetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "energetic",
+    "fear"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Scalpels And Saline",
+ "releasedate": "2017-10-29"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Classical Rocket Fuel - Lenny C. Llionstar n the Minstrel Gear 4",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490154/mp32/",
+ "duration": 226,
+ "id": "1490154",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electropop",
+    "electrorock",
+    "nujazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "metalguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rocket Thruster Engines On",
+ "releasedate": "2017-10-26"
+}

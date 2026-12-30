@@ -1,0 +1,37 @@
+{
+ "album_name": "Les chansons retrouvees",
+ "artist_name": "Gamssy Ghoulz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1484521/mp32/",
+ "duration": 135,
+ "id": "1484521",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "chansonfrancaise"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Le manchelun",
+ "releasedate": "2017-10-07"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Classical Rocket Fuel - Lenny C. Llionstar n the Minstrel Gear 4",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490157/mp32/",
+ "duration": 169,
+ "id": "1490157",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "acidjazz",
+    "spacerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "guitarhero"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Astro China Girl Gargonian - Lionstar n Supernatural Gears with Roy Smith on lead guitar",
+ "releasedate": "2017-10-26"
+}

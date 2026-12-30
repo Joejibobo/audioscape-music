@@ -1,0 +1,39 @@
+{
+ "album_name": "TTYN",
+ "artist_name": "Humdrm",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490768/mp32/",
+ "duration": 251,
+ "id": "1490768",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass",
+    "organ"
+   ],
+   "vartags": [
+    "lounge",
+    "happy",
+    "raw"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I like it",
+ "releasedate": "2017-10-29"
+}

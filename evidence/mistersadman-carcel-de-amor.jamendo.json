@@ -1,0 +1,27 @@
+{
+ "album_name": "Canciones de muestra",
+ "artist_name": "mistersadman",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/148935/mp32/",
+ "duration": 345,
+ "id": "148935",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cárcel de amor",
+ "releasedate": "2008-03-20"
+}

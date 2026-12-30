@@ -1,0 +1,35 @@
+{
+ "album_name": "Blut Und Boden",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1492694/mp32/",
+ "duration": 132,
+ "id": "1492694",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "avantgarde",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "computermusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Revolt Against the Modern World",
+ "releasedate": "2017-11-04"
+}

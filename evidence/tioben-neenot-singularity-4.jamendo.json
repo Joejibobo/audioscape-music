@@ -1,0 +1,37 @@
+{
+ "album_name": "Singularity (reloaded)",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1485950/mp32/",
+ "duration": 255,
+ "id": "1485950",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "mix"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Singularity 4",
+ "releasedate": "2017-10-12"
+}

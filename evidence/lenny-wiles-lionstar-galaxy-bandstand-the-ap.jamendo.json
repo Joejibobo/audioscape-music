@@ -1,0 +1,36 @@
+{
+ "album_name": "Darkness Before Pitch Black - Lenny Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1491062/mp32/",
+ "duration": 228,
+ "id": "1491062",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "deathmetal",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "electroguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Apocalypse Is Gonna Roll - Lenny Wiles Lionstar",
+ "releasedate": "2017-10-30"
+}

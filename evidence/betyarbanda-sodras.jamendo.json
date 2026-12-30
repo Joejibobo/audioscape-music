@@ -1,0 +1,27 @@
+{
+ "album_name": "Talpalávaló",
+ "artist_name": "Betyárbanda",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/148424/mp32/",
+ "duration": 226,
+ "id": "148424",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sodrás",
+ "releasedate": "2008-03-16"
+}

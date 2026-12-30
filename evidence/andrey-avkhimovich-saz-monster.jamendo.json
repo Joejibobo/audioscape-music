@@ -1,0 +1,35 @@
+{
+ "album_name": "Telephone &amp; Telegraph",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1485518/mp32/",
+ "duration": 113,
+ "id": "1485518",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "saz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Saz Monster",
+ "releasedate": "2017-10-10"
+}

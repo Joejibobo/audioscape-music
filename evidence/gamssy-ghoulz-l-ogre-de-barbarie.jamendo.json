@@ -1,0 +1,36 @@
+{
+ "album_name": "Les chansons retrouvees",
+ "artist_name": "Gamssy Ghoulz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1484509/mp32/",
+ "duration": 153,
+ "id": "1484509",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "male",
+  "lang": "fr",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "chansonfrancaise"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "orguedebarbarie"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "L ogre de barbarie",
+ "releasedate": "2017-10-07"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Telephone &amp; Telegraph",
+ "artist_name": "Andrey Avkhimovich",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1485515/mp32/",
+ "duration": 191,
+ "id": "1485515",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "bells"
+   ],
+   "vartags": [
+    "happy",
+    "neutral",
+    "experienced"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Experienced",
+ "releasedate": "2017-10-10"
+}

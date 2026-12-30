@@ -1,0 +1,37 @@
+{
+ "album_name": "ss_hwaan - .no news",
+ "artist_name": "olimposunrise",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1490785/mp32/",
+ "duration": 288,
+ "id": "1490785",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "dreampop"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "meditative",
+    "neutral",
+    "delayguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Immortality",
+ "releasedate": "2017-10-29"
+}
