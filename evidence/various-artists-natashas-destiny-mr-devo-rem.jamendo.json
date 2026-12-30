@@ -1,0 +1,37 @@
+{
+ "album_name": "Mr.DeVo!-Remixes",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1537021/mp32/",
+ "duration": 336,
+ "id": "1537021",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Natashas-Destiny(Mr.DeVo! remix)",
+ "releasedate": "2018-04-01"
+}

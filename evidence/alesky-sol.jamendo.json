@@ -1,0 +1,36 @@
+{
+ "album_name": "Fade Point",
+ "artist_name": "Alesky",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1533841/mp32/",
+ "duration": 219,
+ "id": "1533841",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "neutral",
+    "sintetizzatori"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sol",
+ "releasedate": "2018-03-19"
+}

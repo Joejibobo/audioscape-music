@@ -1,0 +1,37 @@
+{
+ "album_name": "Beso Acido",
+ "artist_name": "Master Chlag",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1531775/mp32/",
+ "duration": 278,
+ "id": "1531775",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "tango",
+    "electronic",
+    "waltz"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sin Bandoneon",
+ "releasedate": "2018-03-11"
+}

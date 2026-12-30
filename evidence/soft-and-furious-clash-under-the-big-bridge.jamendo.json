@@ -1,0 +1,38 @@
+{
+ "album_name": "The Merfolk I Should Turn To Be",
+ "artist_name": "Soft and Furious",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535207/mp32/",
+ "duration": 246,
+ "id": "1535207",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electropunk",
+    "electrorock",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "epic",
+    "heavy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Clash under the Big Bridge",
+ "releasedate": "2018-03-24"
+}

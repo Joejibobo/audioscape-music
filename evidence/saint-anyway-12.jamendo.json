@@ -1,0 +1,37 @@
+{
+ "album_name": "Two",
+ "artist_name": "Saint Anyway",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1537701/mp32/",
+ "duration": 133,
+ "id": "1537701",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "folk",
+    "americana",
+    "bluegrass"
+   ],
+   "instruments": [
+    "guitar",
+    "banjo"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "12",
+ "releasedate": "2018-04-03"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Crimson Clover Crystal Star - Lenny Wiles Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1532405/mp32/",
+ "duration": 194,
+ "id": "1532405",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "spacerock",
+    "surfrock",
+    "indierock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "summerpop"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Crimson Clover Crystal Star - Lionstar",
+ "releasedate": "2018-03-13"
+}

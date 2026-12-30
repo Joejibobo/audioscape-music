@@ -1,0 +1,35 @@
+{
+ "album_name": "Bluesman",
+ "artist_name": "ProfesorJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1534234/mp32/",
+ "duration": 416,
+ "id": "1534234",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazzfusion"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "guitarspanish"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "GAVIOTAS y FLAMENCO",
+ "releasedate": "2018-03-21"
+}

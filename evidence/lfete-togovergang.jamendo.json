@@ -1,0 +1,37 @@
+{
+ "album_name": "Autobus",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535425/mp32/",
+ "duration": 184,
+ "id": "1535425",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "chillout"
+   ],
+   "instruments": [
+    "strings",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "dreaming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Togovergang",
+ "releasedate": "2018-03-25"
+}

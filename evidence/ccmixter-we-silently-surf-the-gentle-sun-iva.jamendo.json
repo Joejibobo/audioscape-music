@@ -1,0 +1,38 @@
+{
+ "album_name": "Sing Along with Blue Wave Theory",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535022/mp32/",
+ "duration": 172,
+ "id": "1535022",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "progressiverock",
+    "filmscore"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "melancholic",
+    "neutral",
+    "background"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "We Silently Surf the Gentle Sun (Ivan Chew Mix)",
+ "releasedate": "2018-03-29"
+}

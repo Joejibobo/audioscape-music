@@ -1,0 +1,36 @@
+{
+ "album_name": "Bluesman",
+ "artist_name": "ProfesorJ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1533705/mp32/",
+ "duration": 316,
+ "id": "1533705",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "drumbass"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ALL YOU LOVE (I MISS LOVIN)",
+ "releasedate": "2018-03-21"
+}

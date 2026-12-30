@@ -1,0 +1,35 @@
+{
+ "album_name": "Giocol son of the Nile.",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1531674/mp32/",
+ "duration": 246,
+ "id": "1531674",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "deepminimal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "hey you boy where are you going?",
+ "releasedate": "2018-03-11"
+}

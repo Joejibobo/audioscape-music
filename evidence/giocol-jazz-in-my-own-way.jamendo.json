@@ -1,0 +1,35 @@
+{
+ "album_name": "Giocol son of the Nile.",
+ "artist_name": "Giocol",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1531669/mp32/",
+ "duration": 257,
+ "id": "1531669",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "jazzfunk",
+    "afrocubanjazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "deepsociety"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "jazz in my own way",
+ "releasedate": "2018-03-11"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Status Quo",
+ "artist_name": "recyclesound",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1531720/mp32/",
+ "duration": 134,
+ "id": "1531720",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "cinematic",
+    "horror",
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Swim Space",
+ "releasedate": "2018-03-16"
+}

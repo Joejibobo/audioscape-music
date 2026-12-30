@@ -1,0 +1,37 @@
+{
+ "album_name": "Alien Bar",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535187/mp32/",
+ "duration": 443,
+ "id": "1535187",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "avantgarde"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "beats"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alptraum",
+ "releasedate": "2018-03-24"
+}

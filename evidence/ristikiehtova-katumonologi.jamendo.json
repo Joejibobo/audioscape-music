@@ -1,0 +1,27 @@
+{
+ "album_name": "Levossa ja terveydessä",
+ "artist_name": "Ristikiehtova",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/153546/mp32/",
+ "duration": 125,
+ "id": "153546",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Katumonologi",
+ "releasedate": "2008-03-29"
+}

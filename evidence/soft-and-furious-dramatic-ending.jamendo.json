@@ -1,0 +1,38 @@
+{
+ "album_name": "The Merfolk I Should Turn To Be",
+ "artist_name": "Soft and Furious",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535216/mp32/",
+ "duration": 229,
+ "id": "1535216",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "rnb",
+    "synthwave",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "dramatic",
+    "pad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dramatic Ending",
+ "releasedate": "2018-03-24"
+}

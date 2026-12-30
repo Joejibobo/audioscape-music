@@ -1,0 +1,36 @@
+{
+ "album_name": "Autobus",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535428/mp32/",
+ "duration": 192,
+ "id": "1535428",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "piano",
+    "bass"
+   ],
+   "vartags": [
+    "neutral",
+    "newstart"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Claryfying",
+ "releasedate": "2018-03-25"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "The Merfolk I Should Turn To Be",
+ "artist_name": "Soft and Furious",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535213/mp32/",
+ "duration": 202,
+ "id": "1535213",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electropunk",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "epic",
+    "neutral",
+    "cold"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hyper Staying",
+ "releasedate": "2018-03-24"
+}

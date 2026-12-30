@@ -1,0 +1,36 @@
+{
+ "album_name": "Autobus",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1535426/mp32/",
+ "duration": 148,
+ "id": "1535426",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "flying"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gitarra Spagnola",
+ "releasedate": "2018-03-25"
+}

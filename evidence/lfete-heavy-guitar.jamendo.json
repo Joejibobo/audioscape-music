@@ -1,0 +1,36 @@
+{
+ "album_name": "While single tasking",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1532707/mp32/",
+ "duration": 226,
+ "id": "1532707",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "house",
+    "synthpop"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "violini"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heavy Guitar",
+ "releasedate": "2018-03-15"
+}
