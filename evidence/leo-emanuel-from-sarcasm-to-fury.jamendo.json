@@ -1,0 +1,34 @@
+{
+ "album_name": "The Lost Tapes",
+ "artist_name": "Leo Emanuel",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1538482/mp32/",
+ "duration": 188,
+ "id": "1538482",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "jazzfusion",
+    "progressiverock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "eclecticrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "From sarcasm to fury",
+ "releasedate": "2018-04-07"
+}

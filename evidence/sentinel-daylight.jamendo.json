@@ -1,0 +1,35 @@
+{
+ "album_name": "music in the silent",
+ "artist_name": "Sentinel",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1539676/mp32/",
+ "duration": 283,
+ "id": "1539676",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dreampop",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "instruments"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "daylight",
+ "releasedate": "2018-04-12"
+}

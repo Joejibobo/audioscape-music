@@ -1,0 +1,30 @@
+{
+ "album_name": "Tigers",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1543321/mp32/",
+ "duration": 252,
+ "id": "1543321",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "meditative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Solopgang",
+ "releasedate": "2018-04-27"
+}

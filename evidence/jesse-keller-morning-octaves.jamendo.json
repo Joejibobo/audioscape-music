@@ -1,0 +1,38 @@
+{
+ "album_name": "Drones, Tones, and Moods",
+ "artist_name": "Jesse Keller",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540840/mp32/",
+ "duration": 208,
+ "id": "1540840",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "synthesizer"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral",
+    "sunrise"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Morning Octaves",
+ "releasedate": "2018-04-18"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Space Opera",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1542523/mp32/",
+ "duration": 162,
+ "id": "1542523",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Milky Way",
+ "releasedate": "2018-04-24"
+}

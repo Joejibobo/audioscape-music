@@ -1,0 +1,38 @@
+{
+ "album_name": "Nothing to lose",
+ "artist_name": "Oilboy's Aftersun",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540302/mp32/",
+ "duration": 137,
+ "id": "1540302",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "house",
+    "tribal"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "demo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bonus beats part 99",
+ "releasedate": "2018-04-15"
+}

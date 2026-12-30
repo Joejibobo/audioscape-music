@@ -1,0 +1,38 @@
+{
+ "album_name": "Drones, Tones, and Moods",
+ "artist_name": "Jesse Keller",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540833/mp32/",
+ "duration": 270,
+ "id": "1540833",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone",
+    "filmscore"
+   ],
+   "instruments": [
+    "brass"
+   ],
+   "vartags": [
+    "videogame",
+    "sad",
+    "orchestral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Facing The Space",
+ "releasedate": "2018-04-18"
+}

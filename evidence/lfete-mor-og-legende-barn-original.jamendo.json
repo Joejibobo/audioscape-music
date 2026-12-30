@@ -1,0 +1,38 @@
+{
+ "album_name": "Take off permission",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1541258/mp32/",
+ "duration": 130,
+ "id": "1541258",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "acidhouse",
+    "synthwave"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "love",
+    "happy",
+    "energetic",
+    "flying"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mor og legende barn (original)",
+ "releasedate": "2018-04-20"
+}

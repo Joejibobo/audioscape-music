@@ -1,0 +1,27 @@
+{
+ "album_name": "Profundiad",
+ "artist_name": "Murki",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/154244/mp32/",
+ "duration": 382,
+ "id": "154244",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Profundidad",
+ "releasedate": "2008-04-01"
+}

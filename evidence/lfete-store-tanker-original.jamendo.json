@@ -1,0 +1,37 @@
+{
+ "album_name": "Take off permission",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1541259/mp32/",
+ "duration": 135,
+ "id": "1541259",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "drumnbass",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "dream"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Store Tanker (original)",
+ "releasedate": "2018-04-20"
+}

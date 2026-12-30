@@ -1,0 +1,37 @@
+{
+ "album_name": "The Lapse",
+ "artist_name": "In Order",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1539203/mp32/",
+ "duration": 388,
+ "id": "1539203",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "indie",
+    "newwave"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "instumetal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In Order - The Night",
+ "releasedate": "2018-04-10"
+}

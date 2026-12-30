@@ -1,0 +1,40 @@
+{
+ "album_name": "Nothing to lose",
+ "artist_name": "Oilboy's Aftersun",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540297/mp32/",
+ "duration": 318,
+ "id": "1540297",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "house",
+    "tribal"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "summer",
+    "party",
+    "happy",
+    "erotic",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Put it here",
+ "releasedate": "2018-04-15"
+}

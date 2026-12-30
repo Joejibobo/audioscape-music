@@ -1,0 +1,35 @@
+{
+ "album_name": "Tigers",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1543323/mp32/",
+ "duration": 151,
+ "id": "1543323",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "house",
+    "dreampop",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "meditative",
+    "dreaming"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Open your mind  (original)",
+ "releasedate": "2018-04-27"
+}

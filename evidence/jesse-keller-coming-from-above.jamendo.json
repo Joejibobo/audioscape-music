@@ -1,0 +1,40 @@
+{
+ "album_name": "Drones, Tones, and Moods",
+ "artist_name": "Jesse Keller",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540834/mp32/",
+ "duration": 332,
+ "id": "1540834",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "cinematic",
+    "horror",
+    "dark",
+    "sad",
+    "orchestral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Coming From Above",
+ "releasedate": "2018-04-18"
+}

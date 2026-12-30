@@ -1,0 +1,38 @@
+{
+ "album_name": "Wastelander EP",
+ "artist_name": "Mischapex",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540188/mp32/",
+ "duration": 277,
+ "id": "1540188",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "edm",
+    "dubstep"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "psychedelic",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Listen to the Sounds",
+ "releasedate": "2018-04-14"
+}

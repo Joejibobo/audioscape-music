@@ -1,0 +1,33 @@
+{
+ "album_name": "guitare horror",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1538926/mp32/",
+ "duration": 222,
+ "id": "1538926",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "8bit",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dszedz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "10",
+ "releasedate": "2018-04-09"
+}

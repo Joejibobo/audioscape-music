@@ -1,0 +1,34 @@
+{
+ "album_name": "Tigers",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1543324/mp32/",
+ "duration": 135,
+ "id": "1543324",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "dancing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Choises labyrinth (original)",
+ "releasedate": "2018-04-27"
+}

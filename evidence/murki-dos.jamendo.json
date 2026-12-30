@@ -1,0 +1,27 @@
+{
+ "album_name": "Profundiad",
+ "artist_name": "Murki",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/153921/mp32/",
+ "duration": 328,
+ "id": "153921",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dos",
+ "releasedate": "2008-04-01"
+}

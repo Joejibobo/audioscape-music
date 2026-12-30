@@ -1,0 +1,27 @@
+{
+ "album_name": "Profundiad",
+ "artist_name": "Murki",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/154163/mp32/",
+ "duration": 364,
+ "id": "154163",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vamos DnB",
+ "releasedate": "2008-04-01"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Drones, Tones, and Moods",
+ "artist_name": "Jesse Keller",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1540835/mp32/",
+ "duration": 214,
+ "id": "1540835",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "drone"
+   ],
+   "instruments": [
+    "strings",
+    "brass"
+   ],
+   "vartags": [
+    "videogame",
+    "sad",
+    "orchestral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "From The Pit",
+ "releasedate": "2018-04-18"
+}

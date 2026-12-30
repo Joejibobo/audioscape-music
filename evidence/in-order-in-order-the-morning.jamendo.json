@@ -1,0 +1,37 @@
+{
+ "album_name": "The Lapse",
+ "artist_name": "In Order",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1539201/mp32/",
+ "duration": 88,
+ "id": "1539201",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "indie",
+    "newwave"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "acousticgiutar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "In Order - The Morning",
+ "releasedate": "2018-04-10"
+}
