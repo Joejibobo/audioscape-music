@@ -1,0 +1,34 @@
+{
+ "album_name": "KgZ sillCau MX",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1515588/mp32/",
+ "duration": 162,
+ "id": "1515588",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "electribe"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Korg-MX-80",
+ "releasedate": "2018-01-21"
+}

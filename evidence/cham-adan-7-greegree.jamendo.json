@@ -1,0 +1,30 @@
+{
+ "album_name": "Cinder Black 2018",
+ "artist_name": "cham.adan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1517675/mp32/",
+ "duration": 397,
+ "id": "1517675",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "7 Greegree",
+ "releasedate": "2018-01-28"
+}

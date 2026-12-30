@@ -1,0 +1,37 @@
+{
+ "album_name": "BEST OF TANZMUSIC 2",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1515543/mp32/",
+ "duration": 341,
+ "id": "1515543",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "lofi",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "7 Bandits-Dimensions (Ekims NO-Body RadioMix)",
+ "releasedate": "2018-01-21"
+}

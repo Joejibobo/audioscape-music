@@ -1,0 +1,37 @@
+{
+ "album_name": "Clear Majeure_-_Unforgettable Memories Inside Me",
+ "artist_name": "Clear Majeure",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1518754/mp32/",
+ "duration": 212,
+ "id": "1518754",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "symphonic",
+    "progressivehouse"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "synthesiseur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Clear Majeure_-_ Living Is My Own",
+ "releasedate": "2018-02-02"
+}

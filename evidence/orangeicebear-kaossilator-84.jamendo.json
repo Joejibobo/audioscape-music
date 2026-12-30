@@ -1,0 +1,34 @@
+{
+ "album_name": "KgZ sillCau MX",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1515593/mp32/",
+ "duration": 159,
+ "id": "1515593",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "kaossilator"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Kaossilator-84",
+ "releasedate": "2018-01-21"
+}

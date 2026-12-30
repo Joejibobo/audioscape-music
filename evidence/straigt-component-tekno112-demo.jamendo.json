@@ -1,0 +1,38 @@
+{
+ "album_name": "Ramfik",
+ "artist_name": "Straigt Component",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1519483/mp32/",
+ "duration": 220,
+ "id": "1519483",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "demo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tekno112(Demo)",
+ "releasedate": "2018-02-04"
+}

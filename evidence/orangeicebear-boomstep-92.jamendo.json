@@ -1,0 +1,36 @@
+{
+ "album_name": "TresT",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1519238/mp32/",
+ "duration": 126,
+ "id": "1519238",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "reason10"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "boomstep-92",
+ "releasedate": "2018-02-03"
+}

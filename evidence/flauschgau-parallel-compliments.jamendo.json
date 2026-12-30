@@ -1,0 +1,37 @@
+{
+ "album_name": "Flauschivor",
+ "artist_name": "FlauschGAU",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1518612/mp32/",
+ "duration": 180,
+ "id": "1518612",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "ballad",
+    "neutral",
+    "pianoballad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Parallel Compliments",
+ "releasedate": "2018-01-31"
+}

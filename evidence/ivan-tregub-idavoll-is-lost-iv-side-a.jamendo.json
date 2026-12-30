@@ -1,0 +1,35 @@
+{
+ "album_name": "Idavoll is lost (No return - No reborn) (side A) 2018",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1519470/mp32/",
+ "duration": 286,
+ "id": "1519470",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "dance",
+    "doommetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "depression"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Idavoll is lost - IV (side A)",
+ "releasedate": "2018-02-04"
+}

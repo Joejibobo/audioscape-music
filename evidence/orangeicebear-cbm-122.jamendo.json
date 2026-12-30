@@ -1,0 +1,35 @@
+{
+ "album_name": "TresT",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1519240/mp32/",
+ "duration": 141,
+ "id": "1519240",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "reason10"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "CBM-122",
+ "releasedate": "2018-02-03"
+}

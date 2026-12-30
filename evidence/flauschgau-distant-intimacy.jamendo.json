@@ -1,0 +1,38 @@
+{
+ "album_name": "Flauschivor",
+ "artist_name": "FlauschGAU",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1518604/mp32/",
+ "duration": 155,
+ "id": "1518604",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "chillout",
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "ballad",
+    "neutral",
+    "pianoballad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Distant Intimacy",
+ "releasedate": "2018-01-31"
+}
