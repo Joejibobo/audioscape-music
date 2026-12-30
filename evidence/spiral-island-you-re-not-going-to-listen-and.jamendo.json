@@ -1,0 +1,33 @@
+{
+ "album_name": "Spiral Island (instrumentals)",
+ "artist_name": "Spiral Island",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525481/mp32/",
+ "duration": 239,
+ "id": "1525481",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "whistful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "you're not going to listen and i can't really blame you (instrumental)",
+ "releasedate": "2018-02-25"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Zero V vs the others(The remixes)",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529744/mp32/",
+ "duration": 400,
+ "id": "1529744",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "underground"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Red Notes-Pulsing (Mr.DeVo! Remix)",
+ "releasedate": "2018-03-04"
+}

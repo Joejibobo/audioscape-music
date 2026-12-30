@@ -1,0 +1,37 @@
+{
+ "album_name": "Bambuu",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529825/mp32/",
+ "duration": 172,
+ "id": "1529825",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "saxofon"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "electrical auto flow",
+ "releasedate": "2018-03-04"
+}

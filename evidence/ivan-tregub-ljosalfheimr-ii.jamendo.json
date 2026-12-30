@@ -1,0 +1,36 @@
+{
+ "album_name": "Ljosalfheimr (EP) 2018",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529563/mp32/",
+ "duration": 206,
+ "id": "1529563",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "tribal",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "ethno",
+    "energetic",
+    "neutral",
+    "atmospherical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ljosalfheimr II",
+ "releasedate": "2018-03-03"
+}

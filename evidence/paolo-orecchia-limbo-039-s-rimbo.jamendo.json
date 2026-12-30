@@ -1,0 +1,35 @@
+{
+ "album_name": "Archway",
+ "artist_name": "Paolo Orecchia",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529990/mp32/",
+ "duration": 107,
+ "id": "1529990",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rocknroll",
+    "folk",
+    "bluesrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "guitarsolos"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Limbo&#039;s Rimbo",
+ "releasedate": "2018-03-05"
+}

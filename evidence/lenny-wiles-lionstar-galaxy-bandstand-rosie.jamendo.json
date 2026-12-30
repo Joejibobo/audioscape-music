@@ -1,0 +1,36 @@
+{
+ "album_name": "Ghost Train 9 Rosie Red Lips - GRaPHIC NOVEL COMIX - Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1530397/mp32/",
+ "duration": 245,
+ "id": "1530397",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "spacerock",
+    "indierock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "industrialexperimental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rosie Red Lips 2 ( Instrumental Version )",
+ "releasedate": "2018-03-06"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Tedious Waiting",
+ "artist_name": "To Hope",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529353/mp32/",
+ "duration": 221,
+ "id": "1529353",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "goodmood"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pure Abstraction",
+ "releasedate": "2018-03-03"
+}

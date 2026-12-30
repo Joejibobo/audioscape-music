@@ -1,0 +1,36 @@
+{
+ "album_name": "Egotist",
+ "artist_name": "bog",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1528087/mp32/",
+ "duration": 178,
+ "id": "1528087",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "oboe"
+   ],
+   "vartags": [
+    "sad",
+    "kick"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Memory",
+ "releasedate": "2018-02-27"
+}

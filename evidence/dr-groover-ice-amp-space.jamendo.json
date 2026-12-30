@@ -1,0 +1,36 @@
+{
+ "album_name": "Digital Geometry",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529438/mp32/",
+ "duration": 293,
+ "id": "1529438",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "neutral",
+    "melody"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ice &amp; space",
+ "releasedate": "2018-03-03"
+}

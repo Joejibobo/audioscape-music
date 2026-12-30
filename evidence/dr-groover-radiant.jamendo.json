@@ -1,0 +1,33 @@
+{
+ "album_name": "Digital Geometry",
+ "artist_name": "Dr.GROOVER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529461/mp32/",
+ "duration": 294,
+ "id": "1529461",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "melody"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Radiant",
+ "releasedate": "2018-03-03"
+}

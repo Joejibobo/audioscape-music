@@ -1,0 +1,35 @@
+{
+ "album_name": "Atlantis folk songs",
+ "artist_name": "Viktor Séthy",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529864/mp32/",
+ "duration": 130,
+ "id": "1529864",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "jazz",
+    "freejazz",
+    "nujazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "multitrack"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Atlantis magician",
+ "releasedate": "2018-03-04"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Guru",
+ "artist_name": "Seen",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1527839/mp32/",
+ "duration": 310,
+ "id": "1527839",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "progressivemetal",
+    "postmetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "neutral",
+    "eternallife"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eternal life",
+ "releasedate": "2018-02-26"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Atlantis folk songs",
+ "artist_name": "Viktor Séthy",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529877/mp32/",
+ "duration": 284,
+ "id": "1529877",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "jazz",
+    "smoothjazz",
+    "latinjazz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "multitrack"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Something new",
+ "releasedate": "2018-03-04"
+}

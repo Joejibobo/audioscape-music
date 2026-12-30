@@ -1,0 +1,35 @@
+{
+ "album_name": "Glazed",
+ "artist_name": "Mystichore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525391/mp32/",
+ "duration": 255,
+ "id": "1525391",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "modernclassical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Quest",
+ "releasedate": "2018-02-24"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Egotist",
+ "artist_name": "bog",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1528091/mp32/",
+ "duration": 120,
+ "id": "1528091",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "sad",
+    "voices"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Void - pt2",
+ "releasedate": "2018-02-27"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Tedious Waiting",
+ "artist_name": "To Hope",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529351/mp32/",
+ "duration": 293,
+ "id": "1529351",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "dance",
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "goodmood"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dance Class",
+ "releasedate": "2018-03-03"
+}

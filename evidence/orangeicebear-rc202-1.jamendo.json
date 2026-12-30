@@ -1,0 +1,34 @@
+{
+ "album_name": "reScratch77",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529633/mp32/",
+ "duration": 275,
+ "id": "1529633",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "scratch"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "rc202-1",
+ "releasedate": "2018-03-04"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Spiral Island (instrumentals)",
+ "artist_name": "Spiral Island",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525486/mp32/",
+ "duration": 207,
+ "id": "1525486",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "climactic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "permanent marker",
+ "releasedate": "2018-02-25"
+}

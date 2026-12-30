@@ -1,0 +1,37 @@
+{
+ "album_name": "Spiral Island (instrumentals)",
+ "artist_name": "Spiral Island",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1525483/mp32/",
+ "duration": 208,
+ "id": "1525483",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "waltz"
+   ],
+   "instruments": [
+    "trumpet",
+    "melodica"
+   ],
+   "vartags": [
+    "happy",
+    "whimsical"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "close to your target (instrumental)",
+ "releasedate": "2018-02-25"
+}

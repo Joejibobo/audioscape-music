@@ -1,0 +1,37 @@
+{
+ "album_name": "Archway",
+ "artist_name": "Paolo Orecchia",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1529993/mp32/",
+ "duration": 83,
+ "id": "1529993",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rocknroll",
+    "folk",
+    "country"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "indieguitars"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shut Up",
+ "releasedate": "2018-03-05"
+}
