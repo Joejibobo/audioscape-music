@@ -1,0 +1,33 @@
+{
+ "album_name": "As the Storm Slowly Passes",
+ "artist_name": "Haive Music",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1548733/mp32/",
+ "duration": 317,
+ "id": "1548733",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "persevere"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "No Looking Back",
+ "releasedate": "2018-05-18"
+}

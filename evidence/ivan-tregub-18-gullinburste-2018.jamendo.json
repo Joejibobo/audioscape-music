@@ -1,0 +1,38 @@
+{
+ "album_name": "Gullinburste (2018)",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1550301/mp32/",
+ "duration": 291,
+ "id": "1550301",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "tribal"
+   ],
+   "instruments": [
+    "percussion"
+   ],
+   "vartags": [
+    "ethno",
+    "cinematic",
+    "dark",
+    "energetic",
+    "ritual"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "#18 (Gullinburste-2018)",
+ "releasedate": "2018-05-24"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "some homework",
+ "artist_name": "nonymic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1551374/mp32/",
+ "duration": 393,
+ "id": "1551374",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "sentimenal"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "berlinlike",
+ "releasedate": "2018-05-28"
+}

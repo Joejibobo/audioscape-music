@@ -1,0 +1,30 @@
+{
+ "album_name": "Core Sample",
+ "artist_name": "Sinkhole",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/154766/mp32/",
+ "duration": 151,
+ "id": "154766",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sunbird",
+ "releasedate": "2008-04-03"
+}

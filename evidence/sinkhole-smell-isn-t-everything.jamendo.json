@@ -1,0 +1,34 @@
+{
+ "album_name": "Core Sample",
+ "artist_name": "Sinkhole",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/154748/mp32/",
+ "duration": 134,
+ "id": "154748",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "lang": "en",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Smell Isn't Everything",
+ "releasedate": "2008-04-03"
+}

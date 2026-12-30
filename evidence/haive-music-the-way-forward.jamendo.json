@@ -1,0 +1,37 @@
+{
+ "album_name": "As the Storm Slowly Passes",
+ "artist_name": "Haive Music",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1548740/mp32/",
+ "duration": 445,
+ "id": "1548740",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch",
+    "chillout"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "melodic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Way Forward",
+ "releasedate": "2018-05-18"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "As the Storm Slowly Passes",
+ "artist_name": "Haive Music",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1548734/mp32/",
+ "duration": 370,
+ "id": "1548734",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "edm"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "film",
+    "happy",
+    "kingdom"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hawk Reinterpreted",
+ "releasedate": "2018-05-18"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "As the Storm Slowly Passes",
+ "artist_name": "Haive Music",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1548739/mp32/",
+ "duration": 207,
+ "id": "1548739",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "As the Storm Slowly Passes",
+ "releasedate": "2018-05-18"
+}

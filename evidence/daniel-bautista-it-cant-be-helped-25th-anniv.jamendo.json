@@ -1,0 +1,36 @@
+{
+ "album_name": "Home Video Sessions Vol. 4 (25th Anniversary)",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1547980/mp32/",
+ "duration": 191,
+ "id": "1547980",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "heavymetal",
+    "thrashmetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "heavy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "It Cant Be Helped (25th Anniversary Edition)",
+ "releasedate": "2018-05-16"
+}

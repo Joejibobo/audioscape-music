@@ -1,0 +1,35 @@
+{
+ "album_name": "Techbloom-2",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1553418/mp32/",
+ "duration": 186,
+ "id": "1553418",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "planet"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Planetario",
+ "releasedate": "2018-06-05"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Daf 66 vs Trabant P 601",
+ "artist_name": "ZZZZZ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1551327/mp32/",
+ "duration": 349,
+ "id": "1551327",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Critical moment",
+ "releasedate": "2018-05-28"
+}

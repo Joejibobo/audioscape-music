@@ -1,0 +1,34 @@
+{
+ "album_name": "22 Mai",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1547621/mp32/",
+ "duration": 269,
+ "id": "1547621",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "turntablism"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "CES-125",
+ "releasedate": "2018-05-22"
+}

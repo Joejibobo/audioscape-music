@@ -1,0 +1,36 @@
+{
+ "album_name": "Home Video Sessions Vol. 4 (25th Anniversary)",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1547988/mp32/",
+ "duration": 269,
+ "id": "1547988",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "thrashmetal",
+    "metalcore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "prog"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Evil Inside (25th Anniversary Edition)",
+ "releasedate": "2018-05-16"
+}

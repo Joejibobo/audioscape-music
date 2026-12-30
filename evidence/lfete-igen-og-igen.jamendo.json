@@ -1,0 +1,34 @@
+{
+ "album_name": "Beach with Shorts",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1553704/mp32/",
+ "duration": 218,
+ "id": "1553704",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "dreams"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Igen og Igen",
+ "releasedate": "2018-06-06"
+}

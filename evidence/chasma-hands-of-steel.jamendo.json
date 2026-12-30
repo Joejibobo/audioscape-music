@@ -1,0 +1,36 @@
+{
+ "album_name": "Hand Of God",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1548795/mp32/",
+ "duration": 261,
+ "id": "1548795",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "avantgarde",
+    "experimental"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hands of Steel",
+ "releasedate": "2018-05-19"
+}

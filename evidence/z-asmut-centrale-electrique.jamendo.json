@@ -1,0 +1,34 @@
+{
+ "album_name": "Techbloom-2",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1553419/mp32/",
+ "duration": 235,
+ "id": "1553419",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "elecronic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Centrale électrique",
+ "releasedate": "2018-06-05"
+}

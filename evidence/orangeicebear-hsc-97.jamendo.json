@@ -1,0 +1,36 @@
+{
+ "album_name": "22 Mai",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1547595/mp32/",
+ "duration": 366,
+ "id": "1547595",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "scratch"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HSC-97",
+ "releasedate": "2018-05-22"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Techbloom-2",
+ "artist_name": "Z Asmut",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1553415/mp32/",
+ "duration": 203,
+ "id": "1553415",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "computer",
+    "electroamplified"
+   ],
+   "vartags": [
+    "technology",
+    "dark",
+    "neutral",
+    "factory"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Сomputergestützte fertigung",
+ "releasedate": "2018-06-05"
+}
