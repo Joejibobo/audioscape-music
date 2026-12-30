@@ -1,0 +1,36 @@
+{
+ "album_name": "juni.18",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1558465/mp32/",
+ "duration": 226,
+ "id": "1558465",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "minimal",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "165",
+ "releasedate": "2018-06-29"
+}

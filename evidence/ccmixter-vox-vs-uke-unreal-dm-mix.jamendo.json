@@ -1,0 +1,40 @@
+{
+ "album_name": "Ukulele Glue",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1561064/mp32/",
+ "duration": 126,
+ "id": "1561064",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "world",
+    "jazz",
+    "ragtime"
+   ],
+   "instruments": [
+    "ukulele",
+    "whistling"
+   ],
+   "vartags": [
+    "commercial",
+    "advertising",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vox Vs. Uke (Unreal_DM Mix)",
+ "releasedate": "2018-07-31"
+}

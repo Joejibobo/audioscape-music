@@ -1,0 +1,39 @@
+{
+ "album_name": "The lonely cow",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1557386/mp32/",
+ "duration": 236,
+ "id": "1557386",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "summer",
+    "fun",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bring back the funk",
+ "releasedate": "2018-06-24"
+}

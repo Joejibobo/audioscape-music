@@ -1,0 +1,35 @@
+{
+ "album_name": "The Magic Cauldron",
+ "artist_name": "DarkBob",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1557485/mp32/",
+ "duration": 422,
+ "id": "1557485",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "07-The Last Train to Vega",
+ "releasedate": "2018-06-24"
+}

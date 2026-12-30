@@ -1,0 +1,39 @@
+{
+ "album_name": "The lonely cow",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1557384/mp32/",
+ "duration": 376,
+ "id": "1557384",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "minimal",
+    "adult",
+    "sexy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rough night",
+ "releasedate": "2018-06-24"
+}

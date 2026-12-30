@@ -1,0 +1,35 @@
+{
+ "album_name": "Blind Connections",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1559940/mp32/",
+ "duration": 348,
+ "id": "1559940",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "electronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lost Horizons The Song of Refugees",
+ "releasedate": "2018-07-07"
+}

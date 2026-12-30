@@ -1,0 +1,40 @@
+{
+ "album_name": "Ukulele Glue",
+ "artist_name": "ccMixter",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1561062/mp32/",
+ "duration": 259,
+ "id": "1561062",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "reggae",
+    "dub",
+    "world"
+   ],
+   "instruments": [
+    "strings",
+    "fiddle"
+   ],
+   "vartags": [
+    "commercial",
+    "advertising",
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Blind Love Dub (Jeris Mix)",
+ "releasedate": "2018-07-31"
+}

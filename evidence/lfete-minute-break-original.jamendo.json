@@ -1,0 +1,34 @@
+{
+ "album_name": "Minute Break",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1557872/mp32/",
+ "duration": 146,
+ "id": "1557872",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "upbeat",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Minute Break (original)",
+ "releasedate": "2018-06-26"
+}

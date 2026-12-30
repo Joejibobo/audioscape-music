@@ -1,0 +1,35 @@
+{
+ "album_name": "Toccata",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1561473/mp32/",
+ "duration": 248,
+ "id": "1561473",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Toccata 139",
+ "releasedate": "2018-07-14"
+}

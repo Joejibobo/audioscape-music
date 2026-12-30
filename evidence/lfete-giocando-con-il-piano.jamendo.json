@@ -1,0 +1,36 @@
+{
+ "album_name": "Nasty Hair",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1558922/mp32/",
+ "duration": 161,
+ "id": "1558922",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Giocando con il piano",
+ "releasedate": "2018-07-02"
+}

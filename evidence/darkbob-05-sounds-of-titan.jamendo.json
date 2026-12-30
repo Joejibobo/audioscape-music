@@ -1,0 +1,35 @@
+{
+ "album_name": "The Magic Cauldron",
+ "artist_name": "DarkBob",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1557483/mp32/",
+ "duration": 454,
+ "id": "1557483",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "darkambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05-Sounds of Titan",
+ "releasedate": "2018-06-24"
+}

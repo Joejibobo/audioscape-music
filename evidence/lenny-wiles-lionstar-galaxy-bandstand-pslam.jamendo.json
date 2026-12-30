@@ -1,0 +1,39 @@
+{
+ "album_name": "Space Opera Pslam 9:6 Episode. Sermons From The Electric Church",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1561008/mp32/",
+ "duration": 179,
+ "id": "1561008",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "flamenco",
+    "spacerock",
+    "psychedelicrock"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "psychedelic",
+    "space",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pslam 6:9 Dancing Flamingo Dracs On Draconia",
+ "releasedate": "2018-07-12"
+}

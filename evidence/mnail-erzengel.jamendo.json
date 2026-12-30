@@ -1,0 +1,29 @@
+{
+ "album_name": "Electrofast",
+ "artist_name": "MNail",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/155474/mp32/",
+ "duration": 125,
+ "id": "155474",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Erzengel",
+ "releasedate": "2008-04-05"
+}

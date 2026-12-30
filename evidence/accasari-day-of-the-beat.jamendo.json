@@ -1,0 +1,38 @@
+{
+ "album_name": "Warm Dust",
+ "artist_name": "Accasari",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1558825/mp32/",
+ "duration": 127,
+ "id": "1558825",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "ambient",
+    "noiserock"
+   ],
+   "instruments": [
+    "electricguitar",
+    "guitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Day Of The Beat",
+ "releasedate": "2018-07-01"
+}

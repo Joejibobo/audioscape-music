@@ -1,0 +1,37 @@
+{
+ "album_name": "Osaka Lights",
+ "artist_name": "Timecrawler 82",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1561122/mp32/",
+ "duration": 290,
+ "id": "1561122",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "80s",
+    "energetic",
+    "nostalgic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Palms and Seagulls",
+ "releasedate": "2018-07-13"
+}

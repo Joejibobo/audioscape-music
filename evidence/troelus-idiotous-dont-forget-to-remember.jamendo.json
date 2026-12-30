@@ -1,0 +1,39 @@
+{
+ "album_name": "Linkesoup",
+ "artist_name": "Troelus Idiotous",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1560033/mp32/",
+ "duration": 412,
+ "id": "1560033",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "house"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "technology",
+    "sexy",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dont forget to remember",
+ "releasedate": "2018-07-08"
+}
