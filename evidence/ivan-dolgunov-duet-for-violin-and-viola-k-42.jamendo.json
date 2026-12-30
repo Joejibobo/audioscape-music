@@ -1,0 +1,38 @@
+{
+ "album_name": "Mozart. Two Duets Violin and Viola.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545463/mp32/",
+ "duration": 162,
+ "id": "1545463",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical",
+    "chamber"
+   ],
+   "instruments": [
+    "strings",
+    "violin"
+   ],
+   "vartags": [
+    "happy",
+    "violas"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Duet for Violin and Viola, K.424 Andante cantabile",
+ "releasedate": "2018-05-05"
+}

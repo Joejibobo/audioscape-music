@@ -1,0 +1,36 @@
+{
+ "album_name": "Sasha EP",
+ "artist_name": "Yeux",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545104/mp32/",
+ "duration": 212,
+ "id": "1545104",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "happy",
+    "feels"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "You",
+ "releasedate": "2018-05-03"
+}

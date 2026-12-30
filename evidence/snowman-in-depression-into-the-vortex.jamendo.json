@@ -1,0 +1,35 @@
+{
+ "album_name": "Into the vortex",
+ "artist_name": "Snowman in depression",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1547103/mp32/",
+ "duration": 271,
+ "id": "1547103",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "cinematic",
+    "neutral",
+    "filmmusic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Into the vortex",
+ "releasedate": "2018-05-11"
+}

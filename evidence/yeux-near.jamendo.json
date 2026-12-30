@@ -1,0 +1,34 @@
+{
+ "album_name": "Sasha EP",
+ "artist_name": "Yeux",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545106/mp32/",
+ "duration": 222,
+ "id": "1545106",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "experience"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Near",
+ "releasedate": "2018-05-03"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Sasha EP",
+ "artist_name": "Yeux",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545103/mp32/",
+ "duration": 449,
+ "id": "1545103",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "piano",
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "energetic",
+    "lt3"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Perfect feeling",
+ "releasedate": "2018-05-03"
+}

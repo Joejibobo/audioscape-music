@@ -1,0 +1,30 @@
+{
+ "album_name": "Groping For Trout",
+ "artist_name": "Sinkhole",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/154684/mp32/",
+ "duration": 109,
+ "id": "154684",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wreck On The Highway",
+ "releasedate": "2008-04-02"
+}

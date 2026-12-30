@@ -1,0 +1,35 @@
+{
+ "album_name": "Ｔｏｍｏｒｒｏｗ- 明日",
+ "artist_name": "ＣＡＩＭＯ１",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545906/mp32/",
+ "duration": 433,
+ "id": "1545906",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "synthpop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "synthetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "70-80",
+ "releasedate": "2018-05-06"
+}

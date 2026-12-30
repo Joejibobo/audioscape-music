@@ -1,0 +1,35 @@
+{
+ "album_name": "Vundet",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1546479/mp32/",
+ "duration": 149,
+ "id": "1546479",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "summer",
+    "happy",
+    "dream"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ocean",
+ "releasedate": "2018-05-09"
+}

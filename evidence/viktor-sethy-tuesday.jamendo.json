@@ -1,0 +1,34 @@
+{
+ "album_name": "Blindspot",
+ "artist_name": "Viktor Séthy",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1544401/mp32/",
+ "duration": 140,
+ "id": "1544401",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "improvisation",
+    "improjazz"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tuesday",
+ "releasedate": "2018-05-01"
+}

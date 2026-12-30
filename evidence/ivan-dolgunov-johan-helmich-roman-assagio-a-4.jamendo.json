@@ -1,0 +1,37 @@
+{
+ "album_name": "Johan Helmich Roman In The Forest",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545472/mp32/",
+ "duration": 336,
+ "id": "1545472",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical",
+    "chamber"
+   ],
+   "instruments": [
+    "violin"
+   ],
+   "vartags": [
+    "neutral",
+    "violinsolo"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Johan Helmich Roman Assagio a violino solo(4 часть)",
+ "releasedate": "2018-05-05"
+}

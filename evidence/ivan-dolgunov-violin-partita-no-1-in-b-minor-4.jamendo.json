@@ -1,0 +1,39 @@
+{
+ "album_name": "All You Need Is Bach. Minor",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545499/mp32/",
+ "duration": 247,
+ "id": "1545499",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical",
+    "chamber"
+   ],
+   "instruments": [
+    "strings",
+    "violin"
+   ],
+   "vartags": [
+    "drama",
+    "neutral",
+    "bach"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Violin Partita No.1 in B minor, BWV 1002. Tempo di bourre",
+ "releasedate": "2018-05-05"
+}

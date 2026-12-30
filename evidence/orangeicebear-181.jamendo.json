@@ -1,0 +1,36 @@
+{
+ "album_name": "10 Mai",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1546747/mp32/",
+ "duration": 71,
+ "id": "1546747",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral",
+    "scratch"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "181",
+ "releasedate": "2018-05-11"
+}

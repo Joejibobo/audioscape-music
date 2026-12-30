@@ -1,0 +1,34 @@
+{
+ "album_name": "BoxOnTheWater",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1544005/mp32/",
+ "duration": 178,
+ "id": "1544005",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "psy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Q202-T5911",
+ "releasedate": "2018-04-30"
+}

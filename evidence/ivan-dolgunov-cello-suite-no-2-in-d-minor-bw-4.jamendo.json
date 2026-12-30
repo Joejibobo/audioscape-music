@@ -1,0 +1,39 @@
+{
+ "album_name": "All You Need Is Bach. Minor",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1545490/mp32/",
+ "duration": 211,
+ "id": "1545490",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical",
+    "chamber"
+   ],
+   "instruments": [
+    "cello",
+    "strings"
+   ],
+   "vartags": [
+    "sad",
+    "neutral",
+    "bach"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cello Suite No.2 in D minor, BWV 1008. SARABANDE",
+ "releasedate": "2018-05-05"
+}

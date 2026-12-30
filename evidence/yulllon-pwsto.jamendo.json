@@ -1,0 +1,37 @@
+{
+ "album_name": "BLUR",
+ "artist_name": "Yulllon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1544458/mp32/",
+ "duration": 195,
+ "id": "1544458",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "electronica"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "drumm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "PWsto",
+ "releasedate": "2018-05-01"
+}
