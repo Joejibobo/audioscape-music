@@ -1,0 +1,35 @@
+{
+ "album_name": "The Propst",
+ "artist_name": "Prop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1499348/mp32/",
+ "duration": 442,
+ "id": "1499348",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "reason"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Drab Risin",
+ "releasedate": "2017-11-28"
+}

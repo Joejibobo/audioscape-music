@@ -1,0 +1,37 @@
+{
+ "album_name": "Season changed",
+ "artist_name": "CAMPBELLS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1501468/mp32/",
+ "duration": 67,
+ "id": "1501468",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "pop",
+    "britpop"
+   ],
+   "instruments": [
+    "piano",
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "rain"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Intro",
+ "releasedate": "2017-12-05"
+}

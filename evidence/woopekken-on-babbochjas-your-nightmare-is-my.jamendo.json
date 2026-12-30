@@ -1,0 +1,36 @@
+{
+ "album_name": "Your nightmare is my dream",
+ "artist_name": "Woopekken on Babbochjas",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1503551/mp32/",
+ "duration": 251,
+ "id": "1503551",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy",
+    "hardstyle"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Your nightmare is my dream",
+ "releasedate": "2017-12-10"
+}

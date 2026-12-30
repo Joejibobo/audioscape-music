@@ -1,0 +1,37 @@
+{
+ "album_name": "Medieval Walker",
+ "artist_name": "Jamvortix",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1502323/mp32/",
+ "duration": 205,
+ "id": "1502323",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "filmscore"
+   ],
+   "instruments": [
+    "percussion",
+    "wind"
+   ],
+   "vartags": [
+    "neutral",
+    "classicguitar"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Infinitive (natural remix)",
+ "releasedate": "2017-12-07"
+}

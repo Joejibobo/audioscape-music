@@ -1,0 +1,35 @@
+{
+ "album_name": "VHURAI NZIRA (OPEN DOOR)",
+ "artist_name": "Lindi Marc",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1502189/mp32/",
+ "duration": 202,
+ "id": "1502189",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "gospel",
+    "soul",
+    "spacerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "zimbabwegospel"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ayikho",
+ "releasedate": "2017-12-06"
+}

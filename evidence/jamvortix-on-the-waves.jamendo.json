@@ -1,0 +1,36 @@
+{
+ "album_name": "Medieval Walker",
+ "artist_name": "Jamvortix",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1502209/mp32/",
+ "duration": 136,
+ "id": "1502209",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "classicrock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "neutral",
+    "powerrock"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "On the waves",
+ "releasedate": "2017-12-07"
+}

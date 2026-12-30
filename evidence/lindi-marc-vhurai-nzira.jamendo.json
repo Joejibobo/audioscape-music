@@ -1,0 +1,33 @@
+{
+ "album_name": "VHURAI NZIRA (OPEN DOOR)",
+ "artist_name": "Lindi Marc",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1502220/mp32/",
+ "duration": 258,
+ "id": "1502220",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "christian"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "soundart"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vhurai-nzira",
+ "releasedate": "2017-12-06"
+}

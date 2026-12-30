@@ -1,0 +1,36 @@
+{
+ "album_name": "To Helheim (2017)",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1503871/mp32/",
+ "duration": 398,
+ "id": "1503871",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient",
+    "symphonic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral",
+    "nord"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "4",
+ "releasedate": "2017-12-11"
+}

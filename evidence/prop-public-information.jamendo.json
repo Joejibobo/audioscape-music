@@ -1,0 +1,34 @@
+{
+ "album_name": "The Propst",
+ "artist_name": "Prop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1499334/mp32/",
+ "duration": 297,
+ "id": "1499334",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "reason"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Public Information",
+ "releasedate": "2017-11-28"
+}

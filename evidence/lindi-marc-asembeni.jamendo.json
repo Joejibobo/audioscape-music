@@ -1,0 +1,35 @@
+{
+ "album_name": "VHURAI NZIRA (OPEN DOOR)",
+ "artist_name": "Lindi Marc",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1502184/mp32/",
+ "duration": 291,
+ "id": "1502184",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "gospel",
+    "soul",
+    "christian"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "zimbabwegospel"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Asembeni",
+ "releasedate": "2017-12-06"
+}

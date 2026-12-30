@@ -1,0 +1,36 @@
+{
+ "album_name": "Voltage",
+ "artist_name": "Truckstopdave",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1500519/mp32/",
+ "duration": 341,
+ "id": "1500519",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "ambient",
+    "darkambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark",
+    "sad",
+    "ambeint"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Voltage 1",
+ "releasedate": "2017-11-30"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "VHURAI NZIRA (OPEN DOOR)",
+ "artist_name": "Lindi Marc",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1502185/mp32/",
+ "duration": 300,
+ "id": "1502185",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "gospel",
+    "soul",
+    "christian"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "happy",
+    "zimbabwegospel"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Amakhanka",
+ "releasedate": "2017-12-06"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Another day",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1500208/mp32/",
+ "duration": 216,
+ "id": "1500208",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "basss"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Another day.Pt,3",
+ "releasedate": "2017-11-29"
+}

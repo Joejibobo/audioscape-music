@@ -1,0 +1,35 @@
+{
+ "album_name": "Sketches",
+ "artist_name": "Arhur Yul",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1501969/mp32/",
+ "duration": 175,
+ "id": "1501969",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "world",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "philosophy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Existential Struggle",
+ "releasedate": "2017-12-05"
+}

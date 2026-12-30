@@ -1,0 +1,36 @@
+{
+ "album_name": "Preason",
+ "artist_name": "Prop",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1499185/mp32/",
+ "duration": 283,
+ "id": "1499185",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral",
+    "tracker"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music Pour Mama",
+ "releasedate": "2017-11-28"
+}

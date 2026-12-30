@@ -1,0 +1,36 @@
+{
+ "album_name": "TimeIsNotInfinite",
+ "artist_name": "BlackBadBlood",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1501617/mp32/",
+ "duration": 79,
+ "id": "1501617",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "glitch",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic",
+    "raplatino"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "BlackBadBlood - Welcome (Intro)",
+ "releasedate": "2017-12-04"
+}

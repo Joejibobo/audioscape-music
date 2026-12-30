@@ -1,0 +1,33 @@
+{
+ "album_name": "Sketches",
+ "artist_name": "Arhur Yul",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1501962/mp32/",
+ "duration": 70,
+ "id": "1501962",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "neoclassical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "romantica"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Day and Night",
+ "releasedate": "2017-12-05"
+}
