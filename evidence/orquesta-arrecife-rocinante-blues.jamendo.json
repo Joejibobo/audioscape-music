@@ -1,0 +1,36 @@
+{
+ "album_name": "Double Infinity",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1571767/mp32/",
+ "duration": 83,
+ "id": "1571767",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "blues"
+   ],
+   "instruments": [
+    "electricpiano"
+   ],
+   "vartags": [
+    "comedy",
+    "happy",
+    "funny"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rocinante blues",
+ "releasedate": "2018-08-29"
+}

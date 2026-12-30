@@ -1,0 +1,38 @@
+{
+ "album_name": "Double Infinity",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1571763/mp32/",
+ "duration": 128,
+ "id": "1571763",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazzfusion",
+    "experimental"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": [
+    "documentary",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "El arconte",
+ "releasedate": "2018-08-29"
+}

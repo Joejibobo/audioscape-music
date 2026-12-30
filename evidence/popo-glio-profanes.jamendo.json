@@ -1,0 +1,38 @@
+{
+ "album_name": "RIVES",
+ "artist_name": "Popo Glio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1567027/mp32/",
+ "duration": 313,
+ "id": "1567027",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "cabaret"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ProFanes",
+ "releasedate": "2018-08-09"
+}

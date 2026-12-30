@@ -1,0 +1,34 @@
+{
+ "album_name": "Terrestial",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1562557/mp32/",
+ "duration": 184,
+ "id": "1562557",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "film",
+    "fashion",
+    "happy",
+    "meditative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Streaming Thoughts",
+ "releasedate": "2018-07-19"
+}

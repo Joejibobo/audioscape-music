@@ -1,0 +1,38 @@
+{
+ "album_name": "Creativity won't hurt you, they said",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569979/mp32/",
+ "duration": 287,
+ "id": "1569979",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "industrial",
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "abstract",
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shut the front door",
+ "releasedate": "2018-08-20"
+}

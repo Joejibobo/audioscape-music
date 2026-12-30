@@ -1,0 +1,38 @@
+{
+ "album_name": "Can You Recognise You Afterall",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1571515/mp32/",
+ "duration": 220,
+ "id": "1571515",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "chillout",
+    "chillhop"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "drama",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Again and Again",
+ "releasedate": "2018-08-28"
+}

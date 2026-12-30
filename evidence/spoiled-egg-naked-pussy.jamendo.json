@@ -1,0 +1,38 @@
+{
+ "album_name": "Creativity won't hurt you, they said",
+ "artist_name": "Spoiled Egg",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569978/mp32/",
+ "duration": 119,
+ "id": "1569978",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "industrial",
+    "experimental",
+    "electronica"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "sentimental",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Naked pussy",
+ "releasedate": "2018-08-20"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "RIVES",
+ "artist_name": "Popo Glio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1567024/mp32/",
+ "duration": 269,
+ "id": "1567024",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "cabaret",
+    "swing"
+   ],
+   "instruments": [
+    "bass",
+    "strings"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Glass Bell Time",
+ "releasedate": "2018-08-09"
+}

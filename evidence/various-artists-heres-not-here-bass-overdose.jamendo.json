@@ -1,0 +1,39 @@
+{
+ "album_name": "Fat &amp; Raw Techno Music 4",
+ "artist_name": "Various Artists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1563000/mp32/",
+ "duration": 397,
+ "id": "1563000",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "abstract",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Heres not here-Bass overdose",
+ "releasedate": "2018-07-22"
+}

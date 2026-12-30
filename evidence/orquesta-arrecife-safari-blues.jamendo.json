@@ -1,0 +1,38 @@
+{
+ "album_name": "Double Infinity",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1571764/mp32/",
+ "duration": 113,
+ "id": "1571764",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues",
+    "experimental"
+   ],
+   "instruments": [
+    "piano",
+    "doublebass"
+   ],
+   "vartags": [
+    "film",
+    "groovy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Safari blues",
+ "releasedate": "2018-08-29"
+}

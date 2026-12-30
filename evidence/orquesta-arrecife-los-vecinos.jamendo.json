@@ -1,0 +1,39 @@
+{
+ "album_name": "Double Infinity",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1571769/mp32/",
+ "duration": 79,
+ "id": "1571769",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues"
+   ],
+   "instruments": [
+    "synthesizer",
+    "flute"
+   ],
+   "vartags": [
+    "comedy",
+    "holiday",
+    "happy",
+    "funny"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Los vecinos",
+ "releasedate": "2018-08-29"
+}

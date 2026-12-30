@@ -1,0 +1,40 @@
+{
+ "album_name": "RIVES",
+ "artist_name": "Popo Glio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1567028/mp32/",
+ "duration": 266,
+ "id": "1567028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "soul"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "traditional",
+    "soft",
+    "sad",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Verlassenes Land",
+ "releasedate": "2018-08-09"
+}

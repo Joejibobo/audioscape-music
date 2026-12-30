@@ -1,0 +1,38 @@
+{
+ "album_name": "Sky Below Ground",
+ "artist_name": "deep Nature",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1563222/mp32/",
+ "duration": 255,
+ "id": "1563222",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "electronica"
+   ],
+   "instruments": [
+    "accordion",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "abstract",
+    "action",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Love on another planet",
+ "releasedate": "2018-07-24"
+}

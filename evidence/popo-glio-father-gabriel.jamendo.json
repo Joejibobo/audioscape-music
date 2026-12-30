@@ -1,0 +1,39 @@
+{
+ "album_name": "RIVES",
+ "artist_name": "Popo Glio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1567025/mp32/",
+ "duration": 261,
+ "id": "1567025",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "swing"
+   ],
+   "instruments": [
+    "cello",
+    "drums"
+   ],
+   "vartags": [
+    "retro",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Father Gabriel",
+ "releasedate": "2018-08-09"
+}

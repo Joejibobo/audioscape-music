@@ -1,0 +1,37 @@
+{
+ "album_name": "Senseless",
+ "artist_name": "Volumes On Farenheit",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569380/mp32/",
+ "duration": 228,
+ "id": "1569380",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "postrock",
+    "alternativerock"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "emotional",
+    "romantic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Beloved From The Sky",
+ "releasedate": "2018-08-17"
+}

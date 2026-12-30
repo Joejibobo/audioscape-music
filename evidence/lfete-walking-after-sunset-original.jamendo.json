@@ -1,0 +1,36 @@
+{
+ "album_name": "Walking After Sunset",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1564535/mp32/",
+ "duration": 120,
+ "id": "1564535",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "film",
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Walking After Sunset (original)",
+ "releasedate": "2018-08-02"
+}

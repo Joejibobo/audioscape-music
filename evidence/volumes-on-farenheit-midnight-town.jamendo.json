@@ -1,0 +1,38 @@
+{
+ "album_name": "Senseless",
+ "artist_name": "Volumes On Farenheit",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569381/mp32/",
+ "duration": 211,
+ "id": "1569381",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "rocksteady",
+    "progressiverock"
+   ],
+   "instruments": [
+    "drums",
+    "electricbass"
+   ],
+   "vartags": [
+    "emotional",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Midnight Town",
+ "releasedate": "2018-08-17"
+}

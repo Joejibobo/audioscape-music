@@ -1,0 +1,35 @@
+{
+ "album_name": "dua lo-est",
+ "artist_name": "lo-est",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569522/mp32/",
+ "duration": 194,
+ "id": "1569522",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "electrorock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Une Sumu",
+ "releasedate": "2018-08-20"
+}

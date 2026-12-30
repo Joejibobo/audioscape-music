@@ -1,0 +1,38 @@
+{
+ "album_name": "Disco Hippie",
+ "artist_name": "Groove Epidemic",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1565797/mp32/",
+ "duration": 296,
+ "id": "1565797",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "tribal"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "fun",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Waiting for you",
+ "releasedate": "2018-08-05"
+}

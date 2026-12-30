@@ -1,0 +1,36 @@
+{
+ "album_name": "Give Me Light",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1567946/mp32/",
+ "duration": 278,
+ "id": "1567946",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "anthem",
+    "epic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Suite No 62",
+ "releasedate": "2018-08-11"
+}

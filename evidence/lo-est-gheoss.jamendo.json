@@ -1,0 +1,35 @@
+{
+ "album_name": "dua lo-est",
+ "artist_name": "lo-est",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569527/mp32/",
+ "duration": 118,
+ "id": "1569527",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "electrorock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gheoss",
+ "releasedate": "2018-08-20"
+}

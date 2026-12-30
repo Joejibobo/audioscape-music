@@ -1,0 +1,40 @@
+{
+ "album_name": "RIVES",
+ "artist_name": "Popo Glio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1567020/mp32/",
+ "duration": 293,
+ "id": "1567020",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "cabaret"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "summer",
+    "ballad",
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gonzagues",
+ "releasedate": "2018-08-09"
+}

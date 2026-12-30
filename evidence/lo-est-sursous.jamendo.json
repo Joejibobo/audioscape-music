@@ -1,0 +1,35 @@
+{
+ "album_name": "dua lo-est",
+ "artist_name": "lo-est",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569525/mp32/",
+ "duration": 156,
+ "id": "1569525",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "electrorock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soft",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sursous",
+ "releasedate": "2018-08-20"
+}

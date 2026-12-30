@@ -1,0 +1,38 @@
+{
+ "album_name": "lofi fofi",
+ "artist_name": "Reutsky",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1568168/mp32/",
+ "duration": 128,
+ "id": "1568168",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newage",
+    "lofi",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer",
+    "flute"
+   ],
+   "vartags": [
+    "sad",
+    "nostalgic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "four",
+ "releasedate": "2018-08-15"
+}

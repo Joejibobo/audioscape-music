@@ -1,0 +1,38 @@
+{
+ "album_name": "Senseless",
+ "artist_name": "Volumes On Farenheit",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1569379/mp32/",
+ "duration": 254,
+ "id": "1569379",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "postrock",
+    "alternativerock"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eye Contact",
+ "releasedate": "2018-08-17"
+}

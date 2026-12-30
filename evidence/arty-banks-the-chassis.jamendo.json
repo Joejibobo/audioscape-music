@@ -1,0 +1,38 @@
+{
+ "album_name": "Cure Gun",
+ "artist_name": "Arty Banks",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1564327/mp32/",
+ "duration": 118,
+ "id": "1564327",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "dreampop",
+    "edm"
+   ],
+   "instruments": [
+    "bass",
+    "electroamplified"
+   ],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Chassis",
+ "releasedate": "2018-07-29"
+}
