@@ -1,0 +1,38 @@
+{
+ "album_name": "Harlequin",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1513217/mp32/",
+ "duration": 180,
+ "id": "1513217",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "house",
+    "chillout"
+   ],
+   "instruments": [
+    "flute",
+    "drums"
+   ],
+   "vartags": [
+    "neutral",
+    "syntetiseur"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Under the stars",
+ "releasedate": "2018-01-15"
+}

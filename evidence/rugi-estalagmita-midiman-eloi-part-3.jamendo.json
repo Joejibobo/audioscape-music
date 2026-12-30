@@ -1,0 +1,35 @@
+{
+ "album_name": "Eloi´s World",
+ "artist_name": "Rugi Estalagmita MidiMan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1510965/mp32/",
+ "duration": 225,
+ "id": "1510965",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "childrens"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eloi Part 3",
+ "releasedate": "2018-01-15"
+}

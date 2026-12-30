@@ -1,0 +1,35 @@
+{
+ "album_name": "Harlequin",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1513218/mp32/",
+ "duration": 157,
+ "id": "1513218",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "house",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "zynaddsubfx"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Magic Music ,pt.4",
+ "releasedate": "2018-01-15"
+}

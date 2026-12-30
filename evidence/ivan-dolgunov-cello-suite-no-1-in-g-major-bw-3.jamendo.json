@@ -1,0 +1,35 @@
+{
+ "album_name": "Bach, Johann Sebastian.  Suites, Partitas and Sonatas  Part 1.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1512530/mp32/",
+ "duration": 200,
+ "id": "1512530",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical"
+   ],
+   "instruments": [
+    "cello",
+    "viola"
+   ],
+   "vartags": [
+    "vioine"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cello Suite No.1 in G major, BWV 1007 Menuett 1 &amp; Menuett 2",
+ "releasedate": "2018-01-13"
+}

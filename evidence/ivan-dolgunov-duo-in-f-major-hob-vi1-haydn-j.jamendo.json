@@ -1,0 +1,35 @@
+{
+ "album_name": "Unique duets  for Violin and Viola.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1512653/mp32/",
+ "duration": 297,
+ "id": "1512653",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical"
+   ],
+   "instruments": [
+    "strings",
+    "violin"
+   ],
+   "vartags": [
+    "haydn"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Duo in F major, Hob.VI1 (Haydn, Joseph) Adagio",
+ "releasedate": "2018-01-13"
+}

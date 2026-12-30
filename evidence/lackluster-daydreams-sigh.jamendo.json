@@ -1,0 +1,35 @@
+{
+ "album_name": "rainy-day kinda mood",
+ "artist_name": "lackluster daydreams",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1511622/mp32/",
+ "duration": 182,
+ "id": "1511622",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "simple"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sigh",
+ "releasedate": "2018-01-10"
+}

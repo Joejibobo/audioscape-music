@@ -1,0 +1,34 @@
+{
+ "album_name": "Bach, Johann Sebastian. Suites, Partitas and Sonatas Part 2.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1512567/mp32/",
+ "duration": 390,
+ "id": "1512567",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical"
+   ],
+   "instruments": [
+    "viola"
+   ],
+   "vartags": [
+    "bach"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2. FUGUE-1. Violin Sonata No.1 in G minor, BWV 1001",
+ "releasedate": "2018-01-13"
+}

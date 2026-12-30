@@ -1,0 +1,33 @@
+{
+ "album_name": "Wool",
+ "artist_name": "Mc_ME1k",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1510703/mp32/",
+ "duration": 200,
+ "id": "1510703",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "гострэп"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mc_ME1k-Хочу тебя (2017) efSpase Beats",
+ "releasedate": "2018-01-06"
+}

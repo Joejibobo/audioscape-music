@@ -1,0 +1,35 @@
+{
+ "album_name": "137-142",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1513085/mp32/",
+ "duration": 404,
+ "id": "1513085",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "noise"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "141",
+ "releasedate": "2018-01-14"
+}

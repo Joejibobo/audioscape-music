@@ -1,0 +1,35 @@
+{
+ "album_name": "Unique duets  for Violin and Viola.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1512657/mp32/",
+ "duration": 108,
+ "id": "1512657",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical"
+   ],
+   "instruments": [
+    "strings",
+    "violin"
+   ],
+   "vartags": [
+    "bach"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Invention in C minor, BWV 773 (Bach, Johann Sebastian)",
+ "releasedate": "2018-01-13"
+}

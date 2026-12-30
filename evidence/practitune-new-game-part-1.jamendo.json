@@ -1,0 +1,38 @@
+{
+ "album_name": "A.P.Art",
+ "artist_name": "Practitune",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1510793/mp32/",
+ "duration": 230,
+ "id": "1510793",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electropop",
+    "experimental"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "sad",
+    "neutral",
+    "rhythm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "New Game part 1",
+ "releasedate": "2018-01-07"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Bach, Johann Sebastian. Chorel Preluds for Organ.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1512613/mp32/",
+ "duration": 136,
+ "id": "1512613",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "bach"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Chorel Prelud. Ich ruf xu dir Herr Jesu Christ, BWV 639 VERSION 1(bonus track)",
+ "releasedate": "2018-01-13"
+}

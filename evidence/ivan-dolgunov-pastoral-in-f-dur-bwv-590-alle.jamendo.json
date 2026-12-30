@@ -1,0 +1,34 @@
+{
+ "album_name": "Bach, Johann Sebastian. Chorel Preluds for Organ.",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1512614/mp32/",
+ "duration": 220,
+ "id": "1512614",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "bach"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pastoral in F-dur BWV 590(allemande)",
+ "releasedate": "2018-01-13"
+}

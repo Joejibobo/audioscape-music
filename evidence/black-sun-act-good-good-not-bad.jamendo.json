@@ -1,0 +1,37 @@
+{
+ "album_name": "Stasis - Live in the Attic",
+ "artist_name": "Black Sun Act",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1511313/mp32/",
+ "duration": 468,
+ "id": "1511313",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "indie",
+    "mathrock"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Good Good not Bad",
+ "releasedate": "2018-01-09"
+}
