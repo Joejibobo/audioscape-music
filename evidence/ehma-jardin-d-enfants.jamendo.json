@@ -1,0 +1,38 @@
+{
+ "album_name": "Opus Solemnis",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687388/mp32/",
+ "duration": 160,
+ "id": "1687388",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "soft",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jardin d'enfants",
+ "releasedate": "2019-09-25"
+}

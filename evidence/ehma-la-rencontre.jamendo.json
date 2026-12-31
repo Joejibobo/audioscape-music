@@ -1,0 +1,38 @@
+{
+ "album_name": "Les temps modernes",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687314/mp32/",
+ "duration": 121,
+ "id": "1687314",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "emotional",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "La rencontre",
+ "releasedate": "2019-09-25"
+}

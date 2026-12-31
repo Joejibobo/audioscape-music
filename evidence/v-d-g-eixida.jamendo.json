@@ -1,0 +1,38 @@
+{
+ "album_name": "V.D.G",
+ "artist_name": "V.D.G",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1678227/mp32/",
+ "duration": 259,
+ "id": "1678227",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "edm"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "lounge",
+    "dreamy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eixida",
+ "releasedate": "2019-08-20"
+}

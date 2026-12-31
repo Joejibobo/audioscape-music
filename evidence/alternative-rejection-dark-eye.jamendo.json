@@ -1,0 +1,38 @@
+{
+ "album_name": "Dark Eye",
+ "artist_name": "Alternative Rejection",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1683426/mp32/",
+ "duration": 343,
+ "id": "1683426",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "darkwave",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "film",
+    "mystery",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Eye",
+ "releasedate": "2019-09-09"
+}

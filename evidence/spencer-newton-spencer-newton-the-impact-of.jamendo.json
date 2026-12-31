@@ -1,0 +1,34 @@
+{
+ "album_name": "Smash",
+ "artist_name": "Spencer Newton",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1677734/mp32/",
+ "duration": 285,
+ "id": "1677734",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "edm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spencer Newton - The Impact of Fear (Original Mix)(Big Room House)",
+ "releasedate": "2019-08-18"
+}

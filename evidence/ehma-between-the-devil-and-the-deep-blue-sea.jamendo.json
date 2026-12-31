@@ -1,0 +1,37 @@
+{
+ "album_name": "L'air du temps",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687360/mp32/",
+ "duration": 110,
+ "id": "1687360",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "oriental",
+    "experimental"
+   ],
+   "instruments": [
+    "metallophone",
+    "synthesizer"
+   ],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Between the devil and the deep blue sea",
+ "releasedate": "2019-09-25"
+}

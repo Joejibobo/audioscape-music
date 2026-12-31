@@ -1,0 +1,35 @@
+{
+ "album_name": "BionoR",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1675787/mp32/",
+ "duration": 125,
+ "id": "1675787",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "abstract",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "oib-clock",
+ "releasedate": "2019-08-09"
+}

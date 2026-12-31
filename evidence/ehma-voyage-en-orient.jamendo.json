@@ -1,0 +1,38 @@
+{
+ "album_name": "L'air du temps",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687362/mp32/",
+ "duration": 224,
+ "id": "1687362",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "oriental",
+    "experimental"
+   ],
+   "instruments": [
+    "metallophone",
+    "synthesizer"
+   ],
+   "vartags": [
+    "travel",
+    "happy",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Voyage en Orient",
+ "releasedate": "2019-09-25"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "L'air du temps",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687357/mp32/",
+ "duration": 210,
+ "id": "1687357",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer",
+    "organ"
+   ],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Plan 9 from outer space",
+ "releasedate": "2019-09-25"
+}

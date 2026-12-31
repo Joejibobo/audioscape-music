@@ -1,0 +1,34 @@
+{
+ "album_name": "Universe",
+ "artist_name": "Spencer Newton",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1674214/mp32/",
+ "duration": 300,
+ "id": "1674214",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "edm",
+    "electrohouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spencer Newton - Eye Flight (Original Mix)(Electro House)",
+ "releasedate": "2019-08-04"
+}

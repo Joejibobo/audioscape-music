@@ -1,0 +1,34 @@
+{
+ "album_name": "Die Aktion",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1682706/mp32/",
+ "duration": 298,
+ "id": "1682706",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "avantgarde",
+    "chillwave"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "HeartCore",
+ "releasedate": "2019-09-07"
+}

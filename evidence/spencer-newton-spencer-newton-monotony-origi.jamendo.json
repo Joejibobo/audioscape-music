@@ -1,0 +1,35 @@
+{
+ "album_name": "Silver Stown",
+ "artist_name": "Spencer Newton",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1674328/mp32/",
+ "duration": 224,
+ "id": "1674328",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "deephouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Spencer Newton - Monotony (Original Mix)(Deep House)",
+ "releasedate": "2019-08-04"
+}
