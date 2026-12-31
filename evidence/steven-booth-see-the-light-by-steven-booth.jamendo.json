@@ -1,0 +1,36 @@
+{
+ "album_name": "The Letter S Part 1",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1727833/mp32/",
+ "duration": 215,
+ "id": "1727833",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "See the Light by Steven Booth",
+ "releasedate": "2020-02-09"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Happy",
+ "artist_name": "Tioben Neenot",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1732250/mp32/",
+ "duration": 239,
+ "id": "1732250",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dub",
+    "electrohouse",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Be Happy",
+ "releasedate": "2020-02-13"
+}

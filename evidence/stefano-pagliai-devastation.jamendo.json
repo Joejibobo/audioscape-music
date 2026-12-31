@@ -1,0 +1,27 @@
+{
+ "album_name": "songs for empty rooms",
+ "artist_name": "Stefano Pagliai",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/172334/mp32/",
+ "duration": 104,
+ "id": "172334",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "devastation",
+ "releasedate": "2008-05-21"
+}

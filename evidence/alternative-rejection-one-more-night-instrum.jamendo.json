@@ -1,0 +1,38 @@
+{
+ "album_name": "Cyber Heart",
+ "artist_name": "Alternative Rejection",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1727713/mp32/",
+ "duration": 198,
+ "id": "1727713",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic",
+    "edm"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "commercial",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "One More Night (Instrumental)",
+ "releasedate": "2020-01-31"
+}

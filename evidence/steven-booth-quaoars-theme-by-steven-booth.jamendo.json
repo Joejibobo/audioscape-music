@@ -1,0 +1,36 @@
+{
+ "album_name": "The Letter Q and Numbers",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1721367/mp32/",
+ "duration": 254,
+ "id": "1721367",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Quaoars Theme by Steven Booth",
+ "releasedate": "2020-01-10"
+}

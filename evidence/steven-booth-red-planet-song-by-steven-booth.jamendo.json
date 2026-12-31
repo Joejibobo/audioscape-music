@@ -1,0 +1,36 @@
+{
+ "album_name": "The Letter R part 1",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1721391/mp32/",
+ "duration": 99,
+ "id": "1721391",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Red Planet Song by Steven Booth",
+ "releasedate": "2020-01-14"
+}

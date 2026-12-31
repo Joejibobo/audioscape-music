@@ -1,0 +1,39 @@
+{
+ "album_name": "ACID PROBLEMS? ACID SOLUTIONS",
+ "artist_name": "ＣＡＩＭＯ１",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1720520/mp32/",
+ "duration": 376,
+ "id": "1720520",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "acidhouse"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "90s",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Acid Problems Acid Solutions",
+ "releasedate": "2020-01-07"
+}

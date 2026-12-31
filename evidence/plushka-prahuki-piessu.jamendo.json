@@ -1,0 +1,40 @@
+{
+ "album_name": "Zapis",
+ "artist_name": "Plushka",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1726216/mp32/",
+ "duration": 227,
+ "id": "1726216",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "love",
+    "film",
+    "sad",
+    "quirky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Prahułki Pieššu",
+ "releasedate": "2020-01-28"
+}
