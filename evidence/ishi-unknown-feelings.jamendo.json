@@ -1,0 +1,31 @@
+{
+ "album_name": "brightly basement",
+ "artist_name": "Ishi",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/162192/mp32/",
+ "duration": 260,
+ "id": "162192",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "unknown feelings",
+ "releasedate": "2008-04-23"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Sables",
+ "artist_name": "Accasari",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1624038/mp32/",
+ "duration": 259,
+ "id": "1624038",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "postrock",
+    "drone",
+    "shoegaze"
+   ],
+   "instruments": [
+    "electricguitar",
+    "guitar"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sang 2",
+ "releasedate": "2019-02-22"
+}

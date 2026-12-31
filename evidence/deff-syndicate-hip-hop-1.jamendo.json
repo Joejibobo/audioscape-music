@@ -1,0 +1,33 @@
+{
+ "album_name": "Instrumental Hip-Hop Vol. 1",
+ "artist_name": "Deff Syndicate",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/164177/mp32/",
+ "duration": 240,
+ "id": "164177",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hip-Hop 1",
+ "releasedate": "2008-04-30"
+}

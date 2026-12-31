@@ -1,0 +1,37 @@
+{
+ "album_name": "Sand Dune",
+ "artist_name": "Sonhos Da Tartaruga",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1625836/mp32/",
+ "duration": 266,
+ "id": "1625836",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "house",
+    "indiepop",
+    "synthwave"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "8. SONHOS DA TARTARUGA - SAND DUNE [BONUS TRACK 1]",
+ "releasedate": "2019-03-02"
+}

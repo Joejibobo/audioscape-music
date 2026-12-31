@@ -1,0 +1,36 @@
+{
+ "album_name": "two",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1634028/mp32/",
+ "duration": 200,
+ "id": "1634028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "abstract",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "292",
+ "releasedate": "2019-03-23"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "StepTwo",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1618107/mp32/",
+ "duration": 205,
+ "id": "1618107",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano",
+    "organ"
+   ],
+   "vartags": [
+    "scifi",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - Mobile (StepTwo, music2000, ps1)",
+ "releasedate": "2019-02-03"
+}

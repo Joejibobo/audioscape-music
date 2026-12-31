@@ -1,0 +1,38 @@
+{
+ "album_name": "Untold stories of a dying moon",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1640796/mp32/",
+ "duration": 326,
+ "id": "1640796",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "cinematic",
+    "dreamy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Silent dreams",
+ "releasedate": "2019-04-06"
+}

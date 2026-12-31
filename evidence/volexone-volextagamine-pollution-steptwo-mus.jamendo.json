@@ -1,0 +1,39 @@
+{
+ "album_name": "StepTwo",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1618109/mp32/",
+ "duration": 232,
+ "id": "1618109",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "neoclassical"
+   ],
+   "instruments": [
+    "percussion",
+    "viola"
+   ],
+   "vartags": [
+    "film",
+    "political",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - Pollution (StepTwo, music2000, ps1)",
+ "releasedate": "2019-02-03"
+}

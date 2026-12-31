@@ -1,0 +1,36 @@
+{
+ "album_name": "Sables",
+ "artist_name": "Accasari",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1624035/mp32/",
+ "duration": 254,
+ "id": "1624035",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "abstract",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vol de nuit",
+ "releasedate": "2019-02-22"
+}

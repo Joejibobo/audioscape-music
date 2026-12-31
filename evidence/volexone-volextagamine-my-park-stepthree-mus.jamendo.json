@@ -1,0 +1,39 @@
+{
+ "album_name": "StepThree",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1622638/mp32/",
+ "duration": 206,
+ "id": "1622638",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "drama",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - My park (StepThree, music2000, ps1)",
+ "releasedate": "2019-02-16"
+}

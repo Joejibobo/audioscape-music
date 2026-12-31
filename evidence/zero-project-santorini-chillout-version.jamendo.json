@@ -1,0 +1,39 @@
+{
+ "album_name": "Santorini",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1634731/mp32/",
+ "duration": 375,
+ "id": "1634731",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "acousticguitar",
+    "acousticbass"
+   ],
+   "vartags": [
+    "commercial",
+    "cinematic",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Santorini (chillout version)",
+ "releasedate": "2019-03-23"
+}

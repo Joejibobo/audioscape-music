@@ -1,0 +1,39 @@
+{
+ "album_name": "The Spellbreaker EP",
+ "artist_name": "Tri-Tachyon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1617939/mp32/",
+ "duration": 69,
+ "id": "1617939",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "deathmetal",
+    "heavymetal"
+   ],
+   "instruments": [
+    "bass",
+    "electricguitar"
+   ],
+   "vartags": [
+    "action",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Left on Deimos",
+ "releasedate": "2019-02-03"
+}

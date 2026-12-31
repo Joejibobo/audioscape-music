@@ -1,0 +1,40 @@
+{
+ "album_name": "StepThree",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1622631/mp32/",
+ "duration": 222,
+ "id": "1622631",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "newage",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano",
+    "percussion"
+   ],
+   "vartags": [
+    "action",
+    "drama",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - Exaspeed (StepThree, music2000, ps1)",
+ "releasedate": "2019-02-16"
+}

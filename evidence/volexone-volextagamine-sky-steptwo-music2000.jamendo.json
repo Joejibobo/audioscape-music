@@ -1,0 +1,40 @@
+{
+ "album_name": "StepTwo",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1618110/mp32/",
+ "duration": 352,
+ "id": "1618110",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano",
+    "percussion"
+   ],
+   "vartags": [
+    "cinematic",
+    "drama",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - Sky (StepTwo, music2000, ps1)",
+ "releasedate": "2019-02-03"
+}

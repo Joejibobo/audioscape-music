@@ -1,0 +1,39 @@
+{
+ "album_name": "The Spellbreaker EP",
+ "artist_name": "Tri-Tachyon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1617936/mp32/",
+ "duration": 115,
+ "id": "1617936",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "alternativerock"
+   ],
+   "instruments": [
+    "bass",
+    "electricguitar"
+   ],
+   "vartags": [
+    "action",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Spellbreaker",
+ "releasedate": "2019-02-03"
+}

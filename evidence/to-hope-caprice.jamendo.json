@@ -1,0 +1,35 @@
+{
+ "album_name": "Downpour",
+ "artist_name": "To Hope",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1634019/mp32/",
+ "duration": 276,
+ "id": "1634019",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "progressiverock"
+   ],
+   "instruments": [
+    "strings",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Caprice",
+ "releasedate": "2019-03-22"
+}

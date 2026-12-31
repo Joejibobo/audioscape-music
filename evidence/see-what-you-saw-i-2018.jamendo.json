@@ -1,0 +1,36 @@
+{
+ "album_name": "Luces",
+ "artist_name": "See What You Saw",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1619131/mp32/",
+ "duration": 450,
+ "id": "1619131",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "drone"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "abstract",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I (2018)",
+ "releasedate": "2019-02-05"
+}
