@@ -1,0 +1,36 @@
+{
+ "album_name": "Mutek - Piano",
+ "artist_name": "Mutek",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1712709/mp32/",
+ "duration": 114,
+ "id": "1712709",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "love",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mutek - Waiting for spring (Piano)",
+ "releasedate": "2019-12-15"
+}
