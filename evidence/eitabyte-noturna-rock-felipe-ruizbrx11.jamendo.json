@@ -1,0 +1,40 @@
+{
+ "album_name": "Hard",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594047/mp32/",
+ "duration": 153,
+ "id": "1594047",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "gothic",
+    "filmscore"
+   ],
+   "instruments": [
+    "electricbass",
+    "electroamplified"
+   ],
+   "vartags": [
+    "videogame",
+    "mystery",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Noturna Rock - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "3 Step Away",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1580890/mp32/",
+ "duration": 126,
+ "id": "1580890",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "abstract",
+    "love",
+    "happy",
+    "meditative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sky High",
+ "releasedate": "2018-10-07"
+}

@@ -1,0 +1,40 @@
+{
+ "album_name": "Terror",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594073/mp32/",
+ "duration": 135,
+ "id": "1594073",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electrorock",
+    "heavymetal"
+   ],
+   "instruments": [
+    "organ",
+    "electricguitar"
+   ],
+   "vartags": [
+    "nature",
+    "horror",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Skull Rock - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

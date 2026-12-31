@@ -1,0 +1,39 @@
+{
+ "album_name": "GOING MUTANT - Lenny n Marshmello Angel Popsickles",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1583846/mp32/",
+ "duration": 361,
+ "id": "1583846",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "electrorock",
+    "psychedelicrock"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "anthem",
+    "mystery",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "PULSAR TRUCKIN Lenny Wiles Lionstar Theme Song ( As Long As I Can )",
+ "releasedate": "2018-10-17"
+}

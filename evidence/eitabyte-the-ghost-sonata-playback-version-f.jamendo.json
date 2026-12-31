@@ -1,0 +1,39 @@
+{
+ "album_name": "Terror",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594070/mp32/",
+ "duration": 210,
+ "id": "1594070",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "love",
+    "religious",
+    "strange",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Ghost Sonata (Playback Version) - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

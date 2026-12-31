@@ -1,0 +1,39 @@
+{
+ "album_name": "Inspirado",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594056/mp32/",
+ "duration": 274,
+ "id": "1594056",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "celtic",
+    "filmscore"
+   ],
+   "instruments": [
+    "saxophone",
+    "drums"
+   ],
+   "vartags": [
+    "adventure",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Celtic Rythm - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

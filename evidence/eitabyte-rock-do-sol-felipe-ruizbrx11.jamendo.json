@@ -1,0 +1,38 @@
+{
+ "album_name": "Hard",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594051/mp32/",
+ "duration": 155,
+ "id": "1594051",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "filmscore"
+   ],
+   "instruments": [
+    "organ",
+    "guitar"
+   ],
+   "vartags": [
+    "party",
+    "fun",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rock do sol - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

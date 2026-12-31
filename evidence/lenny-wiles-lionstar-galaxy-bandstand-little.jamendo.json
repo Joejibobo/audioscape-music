@@ -1,0 +1,35 @@
+{
+ "album_name": "GOING MUTANT - Lenny n Marshmello Angel Popsickles",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1583552/mp32/",
+ "duration": 275,
+ "id": "1583552",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electrorock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Little Baby Venus Xlatrose Theme Song - Lenny Lionstar",
+ "releasedate": "2018-10-17"
+}

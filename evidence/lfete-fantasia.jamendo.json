@@ -1,0 +1,35 @@
+{
+ "album_name": "Mono People",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1588665/mp32/",
+ "duration": 399,
+ "id": "1588665",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "fashion",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fantasia",
+ "releasedate": "2018-11-02"
+}

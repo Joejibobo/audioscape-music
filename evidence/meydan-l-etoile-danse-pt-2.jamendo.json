@@ -1,0 +1,35 @@
+{
+ "album_name": "Hävor",
+ "artist_name": "Meydan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1588396/mp32/",
+ "duration": 87,
+ "id": "1588396",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "cello",
+    "strings"
+   ],
+   "vartags": [
+    "cinematic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "L'Etoile danse, Pt. 2",
+ "releasedate": "2018-11-01"
+}

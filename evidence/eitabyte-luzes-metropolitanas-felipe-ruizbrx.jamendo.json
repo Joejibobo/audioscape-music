@@ -1,0 +1,39 @@
+{
+ "album_name": "Zen",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594102/mp32/",
+ "duration": 173,
+ "id": "1594102",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues",
+    "electronic"
+   ],
+   "instruments": [
+    "organ",
+    "guitar"
+   ],
+   "vartags": [
+    "urban",
+    "nostalgic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Luzes metropolitanas - Felipe RuizBRX11",
+ "releasedate": "2018-11-22"
+}

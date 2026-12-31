@@ -1,0 +1,37 @@
+{
+ "album_name": "Zen",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594100/mp32/",
+ "duration": 184,
+ "id": "1594100",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "celtic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "videogame",
+    "adventure",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Green_Rivers_Village - Felipe RuizBRX11",
+ "releasedate": "2018-11-22"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Жизнь чумовая",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1592961/mp32/",
+ "duration": 310,
+ "id": "1592961",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues",
+    "bluesrock",
+    "artrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Жизнь чумовая",
+ "releasedate": "2018-11-17"
+}

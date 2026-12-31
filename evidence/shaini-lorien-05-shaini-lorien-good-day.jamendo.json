@@ -1,0 +1,39 @@
+{
+ "album_name": "The Forgotten Memories_ Забытые воспоминания.",
+ "artist_name": "Shaini Lorien",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1579814/mp32/",
+ "duration": 233,
+ "id": "1579814",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "atmospheric",
+    "romantic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05_Shaini Lorien_Good day",
+ "releasedate": "2018-10-03"
+}

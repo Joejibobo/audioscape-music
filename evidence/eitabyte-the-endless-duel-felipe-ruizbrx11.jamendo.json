@@ -1,0 +1,40 @@
+{
+ "album_name": "Hard",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594055/mp32/",
+ "duration": 266,
+ "id": "1594055",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [
+    "drums",
+    "electricbass"
+   ],
+   "vartags": [
+    "horror",
+    "adventure",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The endless duel - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

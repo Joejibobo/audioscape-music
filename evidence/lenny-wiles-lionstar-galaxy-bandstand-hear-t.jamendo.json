@@ -1,0 +1,40 @@
+{
+ "album_name": "GOING MUTANT - Lenny n Marshmello Angel Popsickles",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1583601/mp32/",
+ "duration": 318,
+ "id": "1583601",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "psytrance",
+    "spacerock",
+    "psychedelicrock"
+   ],
+   "instruments": [
+    "sitar",
+    "electricguitar"
+   ],
+   "vartags": [
+    "space",
+    "spiritual",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hear The Supernatural Gears Tuning Up - Lionstar",
+ "releasedate": "2018-10-17"
+}

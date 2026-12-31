@@ -1,0 +1,39 @@
+{
+ "album_name": "Terror",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594066/mp32/",
+ "duration": 388,
+ "id": "1594066",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "classical",
+    "experimental",
+    "filmscore"
+   ],
+   "instruments": [
+    "bass",
+    "clarinet"
+   ],
+   "vartags": [
+    "horror",
+    "strange",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "death_clarinet - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

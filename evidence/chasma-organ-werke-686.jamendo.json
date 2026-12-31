@@ -1,0 +1,36 @@
+{
+ "album_name": "Organ Werke",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1591579/mp32/",
+ "duration": 230,
+ "id": "1591579",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Organ Werke 686",
+ "releasedate": "2018-11-10"
+}

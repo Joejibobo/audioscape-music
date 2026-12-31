@@ -1,0 +1,39 @@
+{
+ "album_name": "MØRKE",
+ "artist_name": "Sergey Cheremisinov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1591040/mp32/",
+ "duration": 64,
+ "id": "1591040",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "neoclassical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "horror",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dybbuk's White Eyes",
+ "releasedate": "2018-11-09"
+}

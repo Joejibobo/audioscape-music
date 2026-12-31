@@ -1,0 +1,37 @@
+{
+ "album_name": "Storm",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1596212/mp32/",
+ "duration": 230,
+ "id": "1596212",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "synthwave"
+   ],
+   "instruments": [
+    "harmonium"
+   ],
+   "vartags": [
+    "abstract",
+    "fashion",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Storm",
+ "releasedate": "2018-11-29"
+}

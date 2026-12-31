@@ -1,0 +1,35 @@
+{
+ "album_name": "Dream",
+ "artist_name": "Sergey Cheremisinov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1588835/mp32/",
+ "duration": 80,
+ "id": "1588835",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "adventure",
+    "action",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Black planet",
+ "releasedate": "2018-11-03"
+}

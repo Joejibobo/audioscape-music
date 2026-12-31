@@ -1,0 +1,39 @@
+{
+ "album_name": "Hard",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594043/mp32/",
+ "duration": 175,
+ "id": "1594043",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues",
+    "filmscore"
+   ],
+   "instruments": [
+    "acousticguitar",
+    "acousticbass"
+   ],
+   "vartags": [
+    "90s",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Farol Alto Playback - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

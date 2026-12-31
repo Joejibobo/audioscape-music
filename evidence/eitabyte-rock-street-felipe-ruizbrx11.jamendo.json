@@ -1,0 +1,40 @@
+{
+ "album_name": "Hard",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594050/mp32/",
+ "duration": 163,
+ "id": "1594050",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rocknroll",
+    "indie",
+    "filmscore"
+   ],
+   "instruments": [
+    "organ",
+    "drums"
+   ],
+   "vartags": [
+    "film",
+    "party",
+    "happy",
+    "funny"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rock Street - Felipe RuizBRX11",
+ "releasedate": "2018-11-27"
+}

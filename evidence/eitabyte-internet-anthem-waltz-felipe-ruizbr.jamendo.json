@@ -1,0 +1,40 @@
+{
+ "album_name": "Inspirado",
+ "artist_name": "eitabyte (ruizbrx11)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1594132/mp32/",
+ "duration": 267,
+ "id": "1594132",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit",
+    "waltz"
+   ],
+   "instruments": [
+    "computer",
+    "electricpiano"
+   ],
+   "vartags": [
+    "atmospheric",
+    "technology",
+    "fun",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Internet Anthem Waltz - Felipe RuizBRX11 - 44MHz 16bit",
+ "releasedate": "2018-11-27"
+}
