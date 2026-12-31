@@ -1,0 +1,33 @@
+{
+ "album_name": "Misconceptions",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1693801/mp32/",
+ "duration": 165,
+ "id": "1693801",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "emotional",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Small Steps To Nowhere [Hope Demo]",
+ "releasedate": "2019-10-18"
+}

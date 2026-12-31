@@ -1,0 +1,39 @@
+{
+ "album_name": "Digital Hell",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1696940/mp32/",
+ "duration": 327,
+ "id": "1696940",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "folk",
+    "industrial"
+   ],
+   "instruments": [
+    "synthesizer",
+    "harp"
+   ],
+   "vartags": [
+    "atmospheric",
+    "cinematic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Digital Tale (Intro)",
+ "releasedate": "2019-10-28"
+}

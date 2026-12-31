@@ -1,0 +1,37 @@
+{
+ "album_name": "Framed by frames",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687406/mp32/",
+ "duration": 165,
+ "id": "1687406",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "retro",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Unframed toaster",
+ "releasedate": "2019-09-25"
+}

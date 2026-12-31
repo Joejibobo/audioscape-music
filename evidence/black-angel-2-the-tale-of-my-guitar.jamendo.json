@@ -1,0 +1,37 @@
+{
+ "album_name": "Tales for the goddess",
+ "artist_name": "Black_Angel",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1687770/mp32/",
+ "duration": 265,
+ "id": "1687770",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "chillout",
+    "progressiverock"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2 The tale of my guitar",
+ "releasedate": "2019-09-27"
+}

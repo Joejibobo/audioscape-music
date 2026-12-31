@@ -1,0 +1,36 @@
+{
+ "album_name": "La rupture",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1688036/mp32/",
+ "duration": 137,
+ "id": "1688036",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "peaceful",
+    "nostalgic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "La fin de Saint Valéry",
+ "releasedate": "2019-10-15"
+}

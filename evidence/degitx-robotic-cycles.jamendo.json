@@ -1,0 +1,38 @@
+{
+ "album_name": "Digital Hell",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1696949/mp32/",
+ "duration": 389,
+ "id": "1696949",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "electronic",
+    "industrialmetal"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "retro",
+    "scifi",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Robotic Cycles",
+ "releasedate": "2019-10-28"
+}

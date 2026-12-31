@@ -1,0 +1,36 @@
+{
+ "album_name": "Misconceptions",
+ "artist_name": "Blindmoore",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1693804/mp32/",
+ "duration": 210,
+ "id": "1693804",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "anthem",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Show Me The Night [Chaos Mix]",
+ "releasedate": "2019-10-18"
+}

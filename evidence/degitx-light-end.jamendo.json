@@ -1,0 +1,37 @@
+{
+ "album_name": "Digital Hell",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1696951/mp32/",
+ "duration": 211,
+ "id": "1696951",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "metalcore"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "aggressive",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Light End",
+ "releasedate": "2019-10-28"
+}

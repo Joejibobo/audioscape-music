@@ -1,0 +1,38 @@
+{
+ "album_name": "Digital Hell",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1696944/mp32/",
+ "duration": 284,
+ "id": "1696944",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "deathmetal",
+    "metalcore"
+   ],
+   "instruments": [
+    "electricguitar",
+    "guitar"
+   ],
+   "vartags": [
+    "groovy",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Enchanted (feat. Matty M.)",
+ "releasedate": "2019-10-28"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "Abandoned Soundtrack",
+ "artist_name": "XeMa",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/169952/mp32/",
+ "duration": 213,
+ "id": "169952",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Theme 1",
+ "releasedate": "2008-05-15"
+}

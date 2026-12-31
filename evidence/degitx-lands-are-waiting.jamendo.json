@@ -1,0 +1,37 @@
+{
+ "album_name": "Digital Hell",
+ "artist_name": "DEgITx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1696946/mp32/",
+ "duration": 272,
+ "id": "1696946",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "folk",
+    "indierock"
+   ],
+   "instruments": [
+    "electricguitar",
+    "harp"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lands are Waiting",
+ "releasedate": "2019-10-28"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Northern Jazz",
+ "artist_name": "IgnatenkovPCBand",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1695689/mp32/",
+ "duration": 453,
+ "id": "1695689",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "piano",
+    "trumpet"
+   ],
+   "vartags": [
+    "ballad",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Raspberry",
+ "releasedate": "2019-10-24"
+}

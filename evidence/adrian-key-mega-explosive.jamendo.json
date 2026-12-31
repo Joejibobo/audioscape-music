@@ -1,0 +1,38 @@
+{
+ "album_name": "Mega Explosive",
+ "artist_name": "ADRIAN KEY",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1697869/mp32/",
+ "duration": 265,
+ "id": "1697869",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dance",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "commercial",
+    "cinematic",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mega Explosive",
+ "releasedate": "2019-11-01"
+}
