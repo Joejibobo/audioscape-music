@@ -1,0 +1,36 @@
+{
+ "album_name": "Tunnel EP",
+ "artist_name": "Instil",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1655359/mp32/",
+ "duration": 300,
+ "id": "1655359",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "saxophone"
+   ],
+   "vartags": [
+    "atmospheric",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Depths",
+ "releasedate": "2019-05-24"
+}

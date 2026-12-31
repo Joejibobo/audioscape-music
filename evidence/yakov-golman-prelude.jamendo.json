@@ -1,0 +1,35 @@
+{
+ "album_name": "Piano &amp; Orchestra 1",
+ "artist_name": "Yakov Golman",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1644680/mp32/",
+ "duration": 206,
+ "id": "1644680",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano",
+    "flute"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Prelude",
+ "releasedate": "2019-04-13"
+}

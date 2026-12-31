@@ -1,0 +1,36 @@
+{
+ "album_name": "Piano &amp; Orchestra 1",
+ "artist_name": "Yakov Golman",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1644676/mp32/",
+ "duration": 202,
+ "id": "1644676",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "emotional",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Infinity",
+ "releasedate": "2019-04-13"
+}

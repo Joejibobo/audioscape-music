@@ -1,0 +1,36 @@
+{
+ "album_name": "Tunnel EP",
+ "artist_name": "Instil",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1655360/mp32/",
+ "duration": 338,
+ "id": "1655360",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "saxophone"
+   ],
+   "vartags": [
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Way Out",
+ "releasedate": "2019-05-24"
+}

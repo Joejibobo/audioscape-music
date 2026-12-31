@@ -1,0 +1,35 @@
+{
+ "album_name": "IBIC",
+ "artist_name": "B-Vicki",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1667626/mp32/",
+ "duration": 184,
+ "id": "1667626",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "adventure",
+    "acappella",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fighting",
+ "releasedate": "2019-07-08"
+}

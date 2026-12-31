@@ -1,0 +1,39 @@
+{
+ "album_name": "Through the looking glass",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1649859/mp32/",
+ "duration": 300,
+ "id": "1649859",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "film",
+    "advertising",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Through the looking glass",
+ "releasedate": "2019-05-04"
+}

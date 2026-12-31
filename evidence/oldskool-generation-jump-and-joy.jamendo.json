@@ -1,0 +1,38 @@
+{
+ "album_name": "OldSkool Fantasy 01",
+ "artist_name": "OldSkool Generation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1641946/mp32/",
+ "duration": 155,
+ "id": "1641946",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [
+    "computer",
+    "electricbass"
+   ],
+   "vartags": [
+    "90s",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jump and Joy",
+ "releasedate": "2019-04-08"
+}

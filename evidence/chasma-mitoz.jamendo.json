@@ -1,0 +1,35 @@
+{
+ "album_name": "Mitoz",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1655416/mp32/",
+ "duration": 320,
+ "id": "1655416",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass",
+    "avantgarde"
+   ],
+   "instruments": [],
+   "vartags": [
+    "minimal",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mitoz",
+ "releasedate": "2019-05-25"
+}

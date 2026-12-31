@@ -1,0 +1,38 @@
+{
+ "album_name": "OldSkool Fantasy 02",
+ "artist_name": "OldSkool Generation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1641956/mp32/",
+ "duration": 84,
+ "id": "1641956",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "90s",
+    "videogame",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Universe",
+ "releasedate": "2019-04-08"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "In Between",
+ "artist_name": "Edgar Cards",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1649998/mp32/",
+ "duration": 100,
+ "id": "1649998",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "lofi",
+    "chillhop"
+   ],
+   "instruments": [
+    "strings",
+    "synthesizer"
+   ],
+   "vartags": [
+    "love",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A Mile Away",
+ "releasedate": "2019-05-04"
+}

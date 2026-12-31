@@ -1,0 +1,36 @@
+{
+ "album_name": "A Little Journey",
+ "artist_name": "Duda",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1655688/mp32/",
+ "duration": 198,
+ "id": "1655688",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "electricguitar",
+    "bells"
+   ],
+   "vartags": [
+    "space",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Journey",
+ "releasedate": "2019-05-26"
+}

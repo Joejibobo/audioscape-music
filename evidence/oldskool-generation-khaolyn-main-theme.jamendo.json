@@ -1,0 +1,38 @@
+{
+ "album_name": "OldSkool Fantasy 02",
+ "artist_name": "OldSkool Generation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1641957/mp32/",
+ "duration": 197,
+ "id": "1641957",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "8bit",
+    "chillout"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "90s",
+    "videogame",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Khaolyn main Theme",
+ "releasedate": "2019-04-08"
+}

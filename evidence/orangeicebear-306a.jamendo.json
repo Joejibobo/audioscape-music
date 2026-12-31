@@ -1,0 +1,36 @@
+{
+ "album_name": "BoxOnTheWater19",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1644046/mp32/",
+ "duration": 247,
+ "id": "1644046",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "abstract",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "306a",
+ "releasedate": "2019-04-11"
+}

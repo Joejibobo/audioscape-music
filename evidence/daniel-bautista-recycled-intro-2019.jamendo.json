@@ -1,0 +1,36 @@
+{
+ "album_name": "Home Video Sessions Vol. 5",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1643258/mp32/",
+ "duration": 113,
+ "id": "1643258",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal"
+   ],
+   "instruments": [
+    "piano",
+    "electricguitar"
+   ],
+   "vartags": [
+    "energetic",
+    "quirky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Recycled Intro 2019",
+ "releasedate": "2019-04-10"
+}

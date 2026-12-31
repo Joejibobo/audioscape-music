@@ -1,0 +1,36 @@
+{
+ "album_name": "In Between",
+ "artist_name": "Edgar Cards",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1650005/mp32/",
+ "duration": 151,
+ "id": "1650005",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "lofi"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "That Feeling",
+ "releasedate": "2019-05-04"
+}

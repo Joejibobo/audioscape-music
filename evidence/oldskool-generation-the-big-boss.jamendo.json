@@ -1,0 +1,38 @@
+{
+ "album_name": "OldSkool Fantasy 05",
+ "artist_name": "OldSkool Generation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1641972/mp32/",
+ "duration": 145,
+ "id": "1641972",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "8bit",
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "90s",
+    "videogame",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Big Boss",
+ "releasedate": "2019-04-08"
+}

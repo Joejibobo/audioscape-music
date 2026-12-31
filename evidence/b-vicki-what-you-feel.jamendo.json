@@ -1,0 +1,36 @@
+{
+ "album_name": "IBIC",
+ "artist_name": "B-Vicki",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1667625/mp32/",
+ "duration": 167,
+ "id": "1667625",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rap",
+    "hiphop",
+    "rnb"
+   ],
+   "instruments": [],
+   "vartags": [
+    "adventure",
+    "acappella",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "What You Feel",
+ "releasedate": "2019-07-08"
+}

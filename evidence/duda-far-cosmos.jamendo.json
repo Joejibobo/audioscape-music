@@ -1,0 +1,35 @@
+{
+ "album_name": "A Little Journey",
+ "artist_name": "Duda",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1655689/mp32/",
+ "duration": 261,
+ "id": "1655689",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "space",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Far Cosmos",
+ "releasedate": "2019-05-26"
+}

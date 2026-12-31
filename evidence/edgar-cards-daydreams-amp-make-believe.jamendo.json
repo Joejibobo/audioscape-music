@@ -1,0 +1,37 @@
+{
+ "album_name": "In Between",
+ "artist_name": "Edgar Cards",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1650001/mp32/",
+ "duration": 142,
+ "id": "1650001",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "lofi",
+    "chillhop"
+   ],
+   "instruments": [
+    "piano",
+    "drums"
+   ],
+   "vartags": [
+    "acappella",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Daydreams &amp; Make Believe",
+ "releasedate": "2019-05-04"
+}

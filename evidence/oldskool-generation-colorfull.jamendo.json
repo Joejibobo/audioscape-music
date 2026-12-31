@@ -1,0 +1,39 @@
+{
+ "album_name": "OldSkool Fantasy 01",
+ "artist_name": "OldSkool Generation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1641945/mp32/",
+ "duration": 195,
+ "id": "1641945",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dance",
+    "electropop",
+    "8bit"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "90s",
+    "adventure",
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Colorfull",
+ "releasedate": "2019-04-08"
+}

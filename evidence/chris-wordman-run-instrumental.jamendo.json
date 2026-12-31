@@ -1,0 +1,40 @@
+{
+ "album_name": "Edgar's tear",
+ "artist_name": "Chris Wordman",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1660521/mp32/",
+ "duration": 202,
+ "id": "1660521",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock",
+    "hardrock"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "film",
+    "commercial",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Run (instrumental)",
+ "releasedate": "2019-06-13"
+}

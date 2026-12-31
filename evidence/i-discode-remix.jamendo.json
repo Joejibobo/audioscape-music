@@ -1,0 +1,27 @@
+{
+ "album_name": "Knock Knock",
+ "artist_name": "i",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/165593/mp32/",
+ "duration": 195,
+ "id": "165593",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "discode remix",
+ "releasedate": "2008-05-02"
+}

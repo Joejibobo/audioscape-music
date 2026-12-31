@@ -1,0 +1,37 @@
+{
+ "album_name": "Home Video Sessions Vol. 5",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1643266/mp32/",
+ "duration": 254,
+ "id": "1643266",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "progressiverock",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "hammond",
+    "electroamplified"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sledgehammer 2019",
+ "releasedate": "2019-04-10"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "OldSkool Fantasy 04",
+ "artist_name": "OldSkool Generation",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1641969/mp32/",
+ "duration": 121,
+ "id": "1641969",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "90s",
+    "videogame",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DJ Belgarath",
+ "releasedate": "2019-04-08"
+}
