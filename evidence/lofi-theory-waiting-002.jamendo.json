@@ -1,0 +1,36 @@
+{
+ "album_name": "Theories",
+ "artist_name": "LoFi Theory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1718277/mp32/",
+ "duration": 144,
+ "id": "1718277",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic"
+   ],
+   "instruments": [
+    "bass",
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "waiting-002",
+ "releasedate": "2019-12-31"
+}

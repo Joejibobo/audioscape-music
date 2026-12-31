@@ -1,0 +1,35 @@
+{
+ "album_name": "Theories",
+ "artist_name": "LoFi Theory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1718273/mp32/",
+ "duration": 202,
+ "id": "1718273",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "punk",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "cassette tape__",
+ "releasedate": "2019-12-31"
+}

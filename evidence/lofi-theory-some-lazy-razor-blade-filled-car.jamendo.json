@@ -1,0 +1,35 @@
+{
+ "album_name": "Theories",
+ "artist_name": "LoFi Theory",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1718275/mp32/",
+ "duration": 144,
+ "id": "1718275",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "punk",
+    "electronic",
+    "trap"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "some lazy razor blade filled carmel apples",
+ "releasedate": "2019-12-31"
+}
