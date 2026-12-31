@@ -1,0 +1,40 @@
+{
+ "album_name": "Cold Silver Moon",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768390/mp32/",
+ "duration": 474,
+ "id": "1768390",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "indie",
+    "indierock"
+   ],
+   "instruments": [
+    "synthesizer",
+    "hammond"
+   ],
+   "vartags": [
+    "videogame",
+    "scifi",
+    "sad",
+    "exciting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night Wanderer (extended)",
+ "releasedate": "2020-05-30"
+}

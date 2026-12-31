@@ -1,0 +1,39 @@
+{
+ "album_name": "On A High Note",
+ "artist_name": "DJ Frankie Holmes",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1759795/mp32/",
+ "duration": 256,
+ "id": "1759795",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "dance"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "adventure",
+    "technology",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Psychedelic Wasteland",
+ "releasedate": "2020-05-01"
+}

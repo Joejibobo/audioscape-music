@@ -1,0 +1,40 @@
+{
+ "album_name": "Cold Silver Moon",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768387/mp32/",
+ "duration": 193,
+ "id": "1768387",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "piano",
+    "electricguitar"
+   ],
+   "vartags": [
+    "videogame",
+    "scifi",
+    "exciting",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Middle Zone Menace",
+ "releasedate": "2020-05-30"
+}

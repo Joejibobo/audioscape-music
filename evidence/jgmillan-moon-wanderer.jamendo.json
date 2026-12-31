@@ -1,0 +1,38 @@
+{
+ "album_name": "Cold Silver Moon",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768391/mp32/",
+ "duration": 230,
+ "id": "1768391",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "rock",
+    "symphonic",
+    "classical"
+   ],
+   "instruments": [
+    "synthesizer",
+    "harpsichord"
+   ],
+   "vartags": [
+    "happy",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Moon Wanderer",
+ "releasedate": "2020-05-30"
+}

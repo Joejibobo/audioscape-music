@@ -1,0 +1,38 @@
+{
+ "album_name": "Home Video Sessions Vol. 6",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1744489/mp32/",
+ "duration": 194,
+ "id": "1744489",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "progressiverock",
+    "neoclassical",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electroamplified"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Follow The Leather Princesses",
+ "releasedate": "2020-03-14"
+}

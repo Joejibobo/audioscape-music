@@ -1,0 +1,38 @@
+{
+ "album_name": "Carmichael",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768295/mp32/",
+ "duration": 255,
+ "id": "1768295",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "lofi"
+   ],
+   "instruments": [
+    "piano",
+    "electricpiano"
+   ],
+   "vartags": [
+    "sexy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Warm Space",
+ "releasedate": "2020-05-30"
+}

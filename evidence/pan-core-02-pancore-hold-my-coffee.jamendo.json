@@ -1,0 +1,36 @@
+{
+ "album_name": "imperfection",
+ "artist_name": "pan:core",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1756028/mp32/",
+ "duration": 102,
+ "id": "1756028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "02_pancore_-_hold_my_coffee",
+ "releasedate": "2020-04-19"
+}

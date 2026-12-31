@@ -1,0 +1,38 @@
+{
+ "album_name": "Man On The Moon (Single)",
+ "artist_name": "80 M.O.R.S",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1743782/mp32/",
+ "duration": 161,
+ "id": "1743782",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "indie"
+   ],
+   "instruments": [
+    "sampler"
+   ],
+   "vartags": [
+    "space",
+    "scifi",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Man On The Moon (Instrumental Version)",
+ "releasedate": "2020-03-11"
+}

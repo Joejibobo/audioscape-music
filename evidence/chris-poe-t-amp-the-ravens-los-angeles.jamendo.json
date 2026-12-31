@@ -1,0 +1,38 @@
+{
+ "album_name": "From New York to Los Angeles",
+ "artist_name": "Chris Poe-t &amp; The Ravens",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1746820/mp32/",
+ "duration": 196,
+ "id": "1746820",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock",
+    "surfrock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "commercial",
+    "travel",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Los Angeles",
+ "releasedate": "2020-03-21"
+}

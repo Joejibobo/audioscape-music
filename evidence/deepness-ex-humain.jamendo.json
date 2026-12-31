@@ -1,0 +1,28 @@
+{
+ "album_name": "K",
+ "artist_name": "Deepness",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/175687/mp32/",
+ "duration": 211,
+ "id": "175687",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "funk"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": " Ex-humain",
+ "releasedate": "2008-06-02"
+}

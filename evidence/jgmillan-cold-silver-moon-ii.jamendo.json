@@ -1,0 +1,40 @@
+{
+ "album_name": "Cold Silver Moon",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768386/mp32/",
+ "duration": 273,
+ "id": "1768386",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "indie",
+    "indierock"
+   ],
+   "instruments": [
+    "electricguitar",
+    "hammond"
+   ],
+   "vartags": [
+    "videogame",
+    "scifi",
+    "sad",
+    "exciting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cold Silver Moon II",
+ "releasedate": "2020-05-30"
+}

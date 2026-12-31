@@ -1,0 +1,36 @@
+{
+ "album_name": "Undercover",
+ "artist_name": "Phil Twite",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1763847/mp32/",
+ "duration": 223,
+ "id": "1763847",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "rock",
+    "alternativerock",
+    "poprock"
+   ],
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hot Rox (Hank Marvin)",
+ "releasedate": "2020-05-14"
+}

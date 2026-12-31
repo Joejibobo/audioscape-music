@@ -1,0 +1,38 @@
+{
+ "album_name": "Carmichael",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768345/mp32/",
+ "duration": 403,
+ "id": "1768345",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "folk",
+    "ambient"
+   ],
+   "instruments": [
+    "hammond",
+    "electricpiano"
+   ],
+   "vartags": [
+    "happy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "She Harness You",
+ "releasedate": "2020-05-30"
+}

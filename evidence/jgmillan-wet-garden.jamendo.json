@@ -1,0 +1,38 @@
+{
+ "album_name": "Carmichael",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768291/mp32/",
+ "duration": 137,
+ "id": "1768291",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "jazz",
+    "ambient",
+    "lofi"
+   ],
+   "instruments": [
+    "piano",
+    "hammond"
+   ],
+   "vartags": [
+    "sexy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Wet Garden",
+ "releasedate": "2020-05-30"
+}

@@ -1,0 +1,40 @@
+{
+ "album_name": "Cold Silver Moon",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768379/mp32/",
+ "duration": 313,
+ "id": "1768379",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "hardrock"
+   ],
+   "instruments": [
+    "electricguitar",
+    "hammond"
+   ],
+   "vartags": [
+    "videogame",
+    "scifi",
+    "happy",
+    "exciting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Evening Moon",
+ "releasedate": "2020-05-30"
+}

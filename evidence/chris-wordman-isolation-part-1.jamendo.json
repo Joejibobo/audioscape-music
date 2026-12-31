@@ -1,0 +1,38 @@
+{
+ "album_name": "Isolation",
+ "artist_name": "Chris Wordman",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1753830/mp32/",
+ "duration": 199,
+ "id": "1753830",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "postrock",
+    "alternativerock"
+   ],
+   "instruments": [
+    "drums",
+    "electricbass"
+   ],
+   "vartags": [
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Isolation Part 1",
+ "releasedate": "2020-04-11"
+}

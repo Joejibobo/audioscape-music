@@ -1,0 +1,37 @@
+{
+ "album_name": "imperfection",
+ "artist_name": "pan:core",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1756035/mp32/",
+ "duration": 118,
+ "id": "1756035",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "sad",
+    "angry"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "08_pancore_-_just_another_flashback",
+ "releasedate": "2020-04-19"
+}

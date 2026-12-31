@@ -1,0 +1,38 @@
+{
+ "album_name": "Вера",
+ "artist_name": "ХоЖаЙ",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1750354/mp32/",
+ "duration": 185,
+ "id": "1750354",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "triphop",
+    "trap"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "lounge",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "ХоЖаЙ feat Profmih - Вечность (intro)",
+ "releasedate": "2020-04-01"
+}

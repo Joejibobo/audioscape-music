@@ -1,0 +1,37 @@
+{
+ "album_name": "Home Video Sessions Vol. 6",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1744499/mp32/",
+ "duration": 239,
+ "id": "1744499",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "progressiverock",
+    "progressivemetal",
+    "waltz"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electroamplified"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Vals Esperanza 2020",
+ "releasedate": "2020-03-14"
+}

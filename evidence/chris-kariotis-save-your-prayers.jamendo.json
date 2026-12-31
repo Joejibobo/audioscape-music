@@ -1,0 +1,38 @@
+{
+ "album_name": "Velvet",
+ "artist_name": "Chris Kariotis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1757969/mp32/",
+ "duration": 192,
+ "id": "1757969",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "stoner"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "psychedelic",
+    "angry",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Save your prayers",
+ "releasedate": "2020-04-25"
+}
