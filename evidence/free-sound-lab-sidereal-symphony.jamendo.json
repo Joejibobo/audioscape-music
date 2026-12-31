@@ -1,0 +1,36 @@
+{
+ "album_name": "Retro Electronics",
+ "artist_name": "Free Sound Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1734311/mp32/",
+ "duration": 378,
+ "id": "1734311",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "80s",
+    "scifi",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sidereal Symphony",
+ "releasedate": "2020-02-19"
+}

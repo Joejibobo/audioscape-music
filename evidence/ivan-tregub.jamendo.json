@@ -1,0 +1,39 @@
+{
+ "album_name": "Кровавые Зори Рассвет Предвещали (2020)",
+ "artist_name": "Ivan Tregub (BER)",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1733455/mp32/",
+ "duration": 390,
+ "id": "1733455",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "folk",
+    "ambient",
+    "eurodance"
+   ],
+   "instruments": [
+    "strings",
+    "nyckelharpa"
+   ],
+   "vartags": [
+    "island",
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Громом тъмен небосвод разрывая",
+ "releasedate": "2020-02-16"
+}

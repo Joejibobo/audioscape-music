@@ -1,0 +1,36 @@
+{
+ "album_name": "Retro sounds",
+ "artist_name": "Free Sound Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1738479/mp32/",
+ "duration": 336,
+ "id": "1738479",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "retro",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Grey zone",
+ "releasedate": "2020-02-24"
+}
