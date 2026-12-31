@@ -1,0 +1,30 @@
+{
+ "album_name": "Refelt",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/160685/mp32/",
+ "duration": 316,
+ "id": "160685",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "KraftiM - Criguere Part 1",
+ "releasedate": "2008-04-20"
+}

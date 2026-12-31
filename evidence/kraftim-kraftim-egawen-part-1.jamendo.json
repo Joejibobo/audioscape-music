@@ -1,0 +1,30 @@
+{
+ "album_name": "Refelt",
+ "artist_name": "KraftiM",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/160686/mp32/",
+ "duration": 333,
+ "id": "160686",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "KraftiM - Egawen part 1",
+ "releasedate": "2008-04-20"
+}

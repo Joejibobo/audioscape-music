@@ -1,0 +1,35 @@
+{
+ "album_name": "Januaris",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1608637/mp32/",
+ "duration": 362,
+ "id": "1608637",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "avantgarde",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Winterland",
+ "releasedate": "2019-01-05"
+}

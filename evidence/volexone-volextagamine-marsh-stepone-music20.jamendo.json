@@ -1,0 +1,38 @@
+{
+ "album_name": "StepOne",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1613586/mp32/",
+ "duration": 214,
+ "id": "1613586",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "newage",
+    "avantgarde",
+    "neoclassical"
+   ],
+   "instruments": [
+    "strings",
+    "viola"
+   ],
+   "vartags": [
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - Marsh (StepOne, music2000, ps1)",
+ "releasedate": "2019-01-20"
+}

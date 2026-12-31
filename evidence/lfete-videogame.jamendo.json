@@ -1,0 +1,36 @@
+{
+ "album_name": "Happy Christmas Party",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1601075/mp32/",
+ "duration": 302,
+ "id": "1601075",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout",
+    "electrohouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "fashion",
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Videogame",
+ "releasedate": "2018-12-12"
+}

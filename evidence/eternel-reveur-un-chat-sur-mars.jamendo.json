@@ -1,0 +1,37 @@
+{
+ "album_name": "INSOMNIA",
+ "artist_name": "Eternel Rêveur",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1611836/mp32/",
+ "duration": 246,
+ "id": "1611836",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "triphop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "space",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Un Chat Sur Mars",
+ "releasedate": "2019-01-14"
+}

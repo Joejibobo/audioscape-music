@@ -1,0 +1,36 @@
+{
+ "album_name": "Happy Christmas Party",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1601076/mp32/",
+ "duration": 138,
+ "id": "1601076",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "fashion",
+    "happy",
+    "meditative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ser på dig i skjul",
+ "releasedate": "2018-12-12"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Song for Self-Breaking Man(ぼくが壊れていく・・という歌）2018/12/02　part 2",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1610713/mp32/",
+ "duration": 434,
+ "id": "1610713",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "electricguitar"
+   ],
+   "vartags": [
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Music For Celebration of 60th Birthday of Mr. Yasuteru Aoki",
+ "releasedate": "2019-01-13"
+}

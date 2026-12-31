@@ -1,0 +1,40 @@
+{
+ "album_name": "Xyberian",
+ "artist_name": "Burning Car",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1617704/mp32/",
+ "duration": 162,
+ "id": "1617704",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "80s",
+    "90s",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Burning Car -Xyber",
+ "releasedate": "2019-02-02"
+}

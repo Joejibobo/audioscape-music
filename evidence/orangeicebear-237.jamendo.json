@@ -1,0 +1,36 @@
+{
+ "album_name": "First19",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1615752/mp32/",
+ "duration": 144,
+ "id": "1615752",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "glitch"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "strange",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "237",
+ "releasedate": "2019-01-26"
+}

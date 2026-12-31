@@ -1,0 +1,36 @@
+{
+ "album_name": "CHASMA Club Music",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1606973/mp32/",
+ "duration": 95,
+ "id": "1606973",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drumnbass",
+    "breakcore",
+    "indietronica"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Techno Mix 2",
+ "releasedate": "2018-12-29"
+}

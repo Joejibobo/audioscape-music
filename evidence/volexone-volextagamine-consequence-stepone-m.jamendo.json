@@ -1,0 +1,35 @@
+{
+ "album_name": "StepOne",
+ "artist_name": "VolexOne",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1613580/mp32/",
+ "duration": 178,
+ "id": "1613580",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "newage",
+    "neoclassical"
+   ],
+   "instruments": [
+    "strings",
+    "doublebass"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "VolexTagamine - Consequence (StepOne, music2000, ps1)",
+ "releasedate": "2019-01-20"
+}

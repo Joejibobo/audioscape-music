@@ -1,0 +1,36 @@
+{
+ "album_name": "Wonderland",
+ "artist_name": "Al Ryden",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1600939/mp32/",
+ "duration": 264,
+ "id": "1600939",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "bluesrock",
+    "classicrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "80s",
+    "90s",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Flying into the unknown",
+ "releasedate": "2018-12-11"
+}

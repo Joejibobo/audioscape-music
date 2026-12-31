@@ -1,0 +1,38 @@
+{
+ "album_name": "MARTIAN CHORUS",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1602948/mp32/",
+ "duration": 195,
+ "id": "1602948",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electronicorgan"
+   ],
+   "vartags": [
+    "abstract",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Magix Magic - We Can Fly by Steven Booth",
+ "releasedate": "2018-12-28"
+}
