@@ -1,0 +1,31 @@
+{
+ "album_name": "magnum opus",
+ "artist_name": "sbatronico",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1578021/mp32/",
+ "duration": 369,
+ "id": "1578021",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "sbatronico - minimal extreme experiment (fuking doctor mix)",
+ "releasedate": "2018-09-24"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Ritual of Light",
+ "artist_name": "UCS",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1578122/mp32/",
+ "duration": 216,
+ "id": "1578122",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "trance",
+    "electronic",
+    "psytrance"
+   ],
+   "instruments": [
+    "bass"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1.Ritual of light",
+ "releasedate": "2018-09-25"
+}

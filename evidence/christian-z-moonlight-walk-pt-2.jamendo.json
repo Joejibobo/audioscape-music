@@ -1,0 +1,36 @@
+{
+ "album_name": "Sweet Night",
+ "artist_name": "Christian-Z",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1573329/mp32/",
+ "duration": 153,
+ "id": "1573329",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "bass",
+    "drums"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Moonlight Walk,Pt.2",
+ "releasedate": "2018-09-05"
+}

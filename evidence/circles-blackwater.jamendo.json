@@ -1,0 +1,35 @@
+{
+ "album_name": "Blackwater (Re-release)",
+ "artist_name": "Circles",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576330/mp32/",
+ "duration": 288,
+ "id": "1576330",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Blackwater",
+ "releasedate": "2018-09-18"
+}

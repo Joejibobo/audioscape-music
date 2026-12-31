@@ -1,0 +1,38 @@
+{
+ "album_name": "Cinema",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576702/mp32/",
+ "duration": 186,
+ "id": "1576702",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "synthwave",
+    "electronica"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "retro",
+    "psychedelic",
+    "upbeat",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Black Friday",
+ "releasedate": "2018-09-20"
+}

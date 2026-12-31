@@ -1,0 +1,35 @@
+{
+ "album_name": "Blackwater (Re-release)",
+ "artist_name": "Circles",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576336/mp32/",
+ "duration": 292,
+ "id": "1576336",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "chillout",
+    "experimental",
+    "electronica"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "White Walls",
+ "releasedate": "2018-09-18"
+}

@@ -1,0 +1,39 @@
+{
+ "album_name": "Mr.DeVo! vs F5-Guilty old skool pleasures",
+ "artist_name": "Mr.DeVo!",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1579295/mp32/",
+ "duration": 337,
+ "id": "1579295",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "breakbeat",
+    "jungle"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "90s",
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mr.DeVo! vs F5-Facial art",
+ "releasedate": "2018-09-30"
+}

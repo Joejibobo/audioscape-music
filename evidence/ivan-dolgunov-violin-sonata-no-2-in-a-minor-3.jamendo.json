@@ -1,0 +1,36 @@
+{
+ "album_name": "Bach I.S. Sonatas for piano and violin solo",
+ "artist_name": "Ivan Dolgunov",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1574280/mp32/",
+ "duration": 467,
+ "id": "1574280",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "baroque",
+    "classical",
+    "chamber"
+   ],
+   "instruments": [
+    "violin"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Violin Sonata No.2 in A minor, BWV 1003 (Bach, Johann Sebastian) Allegro",
+ "releasedate": "2018-09-09"
+}

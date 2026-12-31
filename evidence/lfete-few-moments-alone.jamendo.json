@@ -1,0 +1,38 @@
+{
+ "album_name": "Few Moments Alone",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1572881/mp32/",
+ "duration": 128,
+ "id": "1572881",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "abstract",
+    "technology",
+    "happy",
+    "meditative"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Few moments alone",
+ "releasedate": "2018-09-07"
+}

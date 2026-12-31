@@ -1,0 +1,40 @@
+{
+ "album_name": "Digital Prints",
+ "artist_name": "BODYSURFER",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1573018/mp32/",
+ "duration": 160,
+ "id": "1573018",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "space",
+    "spiritual",
+    "peaceful",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Call Your Grandma",
+ "releasedate": "2018-09-04"
+}

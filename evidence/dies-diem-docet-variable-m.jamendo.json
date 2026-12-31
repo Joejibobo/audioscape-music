@@ -1,0 +1,38 @@
+{
+ "album_name": "non-define",
+ "artist_name": "dies diem docet",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576365/mp32/",
+ "duration": 183,
+ "id": "1576365",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "metal",
+    "indie"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "abstract",
+    "groovy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "variable m",
+ "releasedate": "2018-09-18"
+}

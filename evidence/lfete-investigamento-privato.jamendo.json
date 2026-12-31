@@ -1,0 +1,39 @@
+{
+ "album_name": "Cinema",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576703/mp32/",
+ "duration": 206,
+ "id": "1576703",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "chillout",
+    "synthwave"
+   ],
+   "instruments": [
+    "wind",
+    "woodwind"
+   ],
+   "vartags": [
+    "abstract",
+    "documentary",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Investigamento Privato",
+ "releasedate": "2018-09-20"
+}

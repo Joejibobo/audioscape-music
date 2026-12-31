@@ -1,0 +1,39 @@
+{
+ "album_name": "Planet",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1578599/mp32/",
+ "duration": 325,
+ "id": "1578599",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "atmospheric",
+    "crime",
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "New Day",
+ "releasedate": "2018-09-27"
+}

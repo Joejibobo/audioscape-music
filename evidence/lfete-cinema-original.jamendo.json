@@ -1,0 +1,35 @@
+{
+ "album_name": "Cinema",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576700/mp32/",
+ "duration": 151,
+ "id": "1576700",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "love",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cinema (original)",
+ "releasedate": "2018-09-20"
+}

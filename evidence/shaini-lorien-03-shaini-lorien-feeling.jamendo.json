@@ -1,0 +1,39 @@
+{
+ "album_name": "The Forgotten Memories_ Забытые воспоминания.",
+ "artist_name": "Shaini Lorien",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576814/mp32/",
+ "duration": 282,
+ "id": "1576814",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "film",
+    "space",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 Shaini Lorien _ Feeling",
+ "releasedate": "2018-10-03"
+}

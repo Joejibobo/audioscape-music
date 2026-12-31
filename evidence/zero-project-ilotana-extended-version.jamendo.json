@@ -1,0 +1,38 @@
+{
+ "album_name": "Ilotana",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576086/mp32/",
+ "duration": 442,
+ "id": "1576086",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "middleeastern"
+   ],
+   "instruments": [
+    "duduk"
+   ],
+   "vartags": [
+    "adventure",
+    "advertising",
+    "dreamy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ilotana (extended version)",
+ "releasedate": "2018-09-19"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Cinema",
+ "artist_name": "Lfete",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1576704/mp32/",
+ "duration": 182,
+ "id": "1576704",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "celtic",
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "adventure",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Balletdanser",
+ "releasedate": "2018-09-20"
+}
