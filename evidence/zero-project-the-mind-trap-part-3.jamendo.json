@@ -1,0 +1,38 @@
+{
+ "album_name": "The mind trap",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1710143/mp32/",
+ "duration": 69,
+ "id": "1710143",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "baroque",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings"
+   ],
+   "vartags": [
+    "adventure",
+    "drama",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The mind trap - Part 3",
+ "releasedate": "2019-12-07"
+}

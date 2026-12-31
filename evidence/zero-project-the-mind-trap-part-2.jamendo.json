@@ -1,0 +1,38 @@
+{
+ "album_name": "The mind trap",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1710141/mp32/",
+ "duration": 265,
+ "id": "1710141",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "electricguitar"
+   ],
+   "vartags": [
+    "commercial",
+    "documentary",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The mind trap - Part 2",
+ "releasedate": "2019-12-07"
+}
