@@ -1,0 +1,29 @@
+{
+ "album_name": "Atomnaya Smena",
+ "artist_name": "Петр Семилетов",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/201869/mp32/",
+ "duration": 70,
+ "id": "201869",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pijony",
+ "releasedate": "2008-08-14"
+}

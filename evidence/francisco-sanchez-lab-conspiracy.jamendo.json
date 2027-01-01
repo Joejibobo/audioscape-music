@@ -1,0 +1,36 @@
+{
+ "album_name": "Mystery and imagination stories",
+ "artist_name": "Francisco Sánchez Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2029070/mp32/",
+ "duration": 418,
+ "id": "2029070",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "psychedelicrock"
+   ],
+   "instruments": [
+    "electricpiano"
+   ],
+   "vartags": [
+    "scary",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Conspiracy",
+ "releasedate": "2023-05-08"
+}

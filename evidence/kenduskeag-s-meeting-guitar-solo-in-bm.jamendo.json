@@ -1,0 +1,36 @@
+{
+ "album_name": "Guitar Solo in Bm",
+ "artist_name": "Kenduskeag's Meeting",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2017833/mp32/",
+ "duration": 160,
+ "id": "2017833",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "blues"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Guitar Solo in Bm",
+ "releasedate": "2023-03-29"
+}

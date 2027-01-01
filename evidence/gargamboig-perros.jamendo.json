@@ -1,0 +1,29 @@
+{
+ "album_name": "gargamboig",
+ "artist_name": "gargamboig",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/202308/mp32/",
+ "duration": 88,
+ "id": "202308",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "punk"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "perros",
+ "releasedate": "2008-08-16"
+}

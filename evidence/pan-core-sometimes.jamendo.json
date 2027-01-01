@@ -1,0 +1,33 @@
+{
+ "album_name": "deep cover notes",
+ "artist_name": "pan:core",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2040814/mp32/",
+ "duration": 66,
+ "id": "2040814",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "sometimes",
+ "releasedate": "2023-07-02"
+}

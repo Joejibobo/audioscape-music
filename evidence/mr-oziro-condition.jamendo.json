@@ -1,0 +1,37 @@
+{
+ "album_name": "CHOICE",
+ "artist_name": "Mr Oziro",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2037371/mp32/",
+ "duration": 222,
+ "id": "2037371",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "progressivehouse"
+   ],
+   "instruments": [
+    "piano",
+    "bass"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "CONDITION",
+ "releasedate": "2023-06-17"
+}

@@ -1,0 +1,37 @@
+{
+ "album_name": "Ambient Pills",
+ "artist_name": "Zeropage",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/20235/mp32/",
+ "duration": 423,
+ "id": "20235",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "fashion",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ambiose",
+ "releasedate": "2006-09-16"
+}

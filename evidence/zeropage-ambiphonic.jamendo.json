@@ -1,0 +1,38 @@
+{
+ "album_name": "Ambient Pills",
+ "artist_name": "Zeropage",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/20236/mp32/",
+ "duration": 306,
+ "id": "20236",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "space",
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ambiphonic",
+ "releasedate": "2006-09-16"
+}

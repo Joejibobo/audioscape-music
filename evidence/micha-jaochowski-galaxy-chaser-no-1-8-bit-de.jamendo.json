@@ -1,0 +1,37 @@
+{
+ "album_name": "Galaxy Chaser / 8 BIT",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2066462/mp32/",
+ "duration": 240,
+ "id": "2066462",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricbass"
+   ],
+   "vartags": [
+    "videogame",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Galaxy Chaser - No.1 / 8-Bit - Deep Bass Ver.",
+ "releasedate": "2023-09-15"
+}

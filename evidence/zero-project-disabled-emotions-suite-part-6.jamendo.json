@@ -1,0 +1,39 @@
+{
+ "album_name": "Disabled emotions suite",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/202938/mp32/",
+ "duration": 135,
+ "id": "202938",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "violin"
+   ],
+   "vartags": [
+    "atmospheric",
+    "contemporary",
+    "concerto"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Disabled emotions suite - Part 6",
+ "releasedate": "2008-08-17"
+}

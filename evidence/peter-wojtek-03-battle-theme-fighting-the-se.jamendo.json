@@ -1,0 +1,33 @@
+{
+ "album_name": "Runaway",
+ "artist_name": "Peter Wojtek",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2038983/mp32/",
+ "duration": 233,
+ "id": "2038983",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "03 BATTLE THEME - FIGHTING THE SENTINELS",
+ "releasedate": "2023-06-23"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Mystery and imagination stories",
+ "artist_name": "Francisco Sánchez Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2029073/mp32/",
+ "duration": 385,
+ "id": "2029073",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "darkwave",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad",
+    "scary"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mystery and imagination stories",
+ "releasedate": "2023-05-08"
+}

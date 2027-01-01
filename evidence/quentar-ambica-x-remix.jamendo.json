@@ -1,0 +1,29 @@
+{
+ "album_name": "My attemps at harmony",
+ "artist_name": "Quentar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/205133/mp32/",
+ "duration": 358,
+ "id": "205133",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "dreamy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ambica - X remix",
+ "releasedate": "2008-08-24"
+}

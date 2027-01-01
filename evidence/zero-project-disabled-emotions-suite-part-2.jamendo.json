@@ -1,0 +1,40 @@
+{
+ "album_name": "Disabled emotions suite",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/202927/mp32/",
+ "duration": 249,
+ "id": "202927",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "symphonic",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "violin"
+   ],
+   "vartags": [
+    "atmospheric",
+    "sad",
+    "woodwinds"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Disabled emotions suite - Part 2",
+ "releasedate": "2008-08-17"
+}
