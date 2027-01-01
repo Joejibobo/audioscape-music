@@ -1,0 +1,38 @@
+{
+ "album_name": "Gone",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1950142/mp32/",
+ "duration": 293,
+ "id": "1950142",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "filmscore"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": [
+    "film",
+    "neutral",
+    "calm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gone",
+ "releasedate": "2022-06-04"
+}

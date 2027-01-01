@@ -1,0 +1,29 @@
+{
+ "album_name": "Red Horizons",
+ "artist_name": "Петр Семилетов",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/195212/mp32/",
+ "duration": 65,
+ "id": "195212",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": [
+    "other"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Desert Ship",
+ "releasedate": "2008-07-27"
+}

@@ -1,0 +1,29 @@
+{
+ "album_name": "united spots of puberty",
+ "artist_name": "Thorben Rohling",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/195103/mp32/",
+ "duration": 73,
+ "id": "195103",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "country"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "russian fishermen finds a real mermaid and eats her",
+ "releasedate": "2008-07-27"
+}

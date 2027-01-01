@@ -1,0 +1,39 @@
+{
+ "album_name": "Gone",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1950150/mp32/",
+ "duration": 279,
+ "id": "1950150",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "shoegaze",
+    "filmscore"
+   ],
+   "instruments": [
+    "bass",
+    "electricguitar"
+   ],
+   "vartags": [
+    "film",
+    "peaceful",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Go on...",
+ "releasedate": "2022-06-04"
+}

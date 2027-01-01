@@ -1,0 +1,30 @@
+{
+ "album_name": "COOPER",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1969724/mp32/",
+ "duration": 310,
+ "id": "1969724",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Life",
+ "releasedate": "2022-09-02"
+}

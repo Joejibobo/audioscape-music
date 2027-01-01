@@ -1,0 +1,29 @@
+{
+ "album_name": "united spots of puberty",
+ "artist_name": "Thorben Rohling",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/195099/mp32/",
+ "duration": 75,
+ "id": "195099",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "gangstarap"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "three arabian slips on one sofa",
+ "releasedate": "2008-07-27"
+}

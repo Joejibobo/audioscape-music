@@ -1,0 +1,30 @@
+{
+ "album_name": "New Fresh Start",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1948382/mp32/",
+ "duration": 468,
+ "id": "1948382",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Loading...",
+ "releasedate": "2022-05-28"
+}

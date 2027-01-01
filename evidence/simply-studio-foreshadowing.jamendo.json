@@ -1,0 +1,33 @@
+{
+ "album_name": "Mind Fog",
+ "artist_name": "Simply studio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1952664/mp32/",
+ "duration": 321,
+ "id": "1952664",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "jazzfusion",
+    "progressiverock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Foreshadowing",
+ "releasedate": "2022-06-16"
+}

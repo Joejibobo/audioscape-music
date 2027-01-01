@@ -1,0 +1,30 @@
+{
+ "album_name": "COOPER",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1969723/mp32/",
+ "duration": 292,
+ "id": "1969723",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "angry"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Revelation",
+ "releasedate": "2022-09-02"
+}

@@ -1,0 +1,27 @@
+{
+ "album_name": "# rm -rf / Destruction Guaranteed [Demo 2008]",
+ "artist_name": "Kore Damaged",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/196778/mp32/",
+ "duration": 254,
+ "id": "196778",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "51k Dead Slaves",
+ "releasedate": "2008-08-01"
+}

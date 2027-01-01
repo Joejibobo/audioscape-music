@@ -1,0 +1,39 @@
+{
+ "album_name": "Gone",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1950144/mp32/",
+ "duration": 193,
+ "id": "1950144",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "easylistening",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "film",
+    "romantic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Waiting For Spring",
+ "releasedate": "2022-06-04"
+}

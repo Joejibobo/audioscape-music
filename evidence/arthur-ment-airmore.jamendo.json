@@ -1,0 +1,36 @@
+{
+ "album_name": "circuit break",
+ "artist_name": "Arthur Ment",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1953573/mp32/",
+ "duration": 181,
+ "id": "1953573",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "alternativepop"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Airmore",
+ "releasedate": "2022-06-21"
+}

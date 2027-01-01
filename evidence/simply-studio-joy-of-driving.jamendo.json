@@ -1,0 +1,33 @@
+{
+ "album_name": "Mind Fog",
+ "artist_name": "Simply studio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1952661/mp32/",
+ "duration": 267,
+ "id": "1952661",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "rock",
+    "progressiverock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Joy of driving",
+ "releasedate": "2022-06-16"
+}

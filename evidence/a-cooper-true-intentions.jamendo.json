@@ -1,0 +1,30 @@
+{
+ "album_name": "AC3",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1956031/mp32/",
+ "duration": 237,
+ "id": "1956031",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "inspirational"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "True Intentions",
+ "releasedate": "2022-07-02"
+}
