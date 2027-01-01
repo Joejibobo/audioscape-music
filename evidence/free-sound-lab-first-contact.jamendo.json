@@ -1,0 +1,35 @@
+{
+ "album_name": "Analogical sounds vol  2",
+ "artist_name": "Free Sound Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1928685/mp32/",
+ "duration": 451,
+ "id": "1928685",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthpop"
+   ],
+   "instruments": [
+    "tambourine"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "First Contact",
+ "releasedate": "2022-02-27"
+}

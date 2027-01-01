@@ -1,0 +1,34 @@
+{
+ "album_name": "Contrapunctus",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1930002/mp32/",
+ "duration": 400,
+ "id": "1930002",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical"
+   ],
+   "instruments": [
+    "organ"
+   ],
+   "vartags": [
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Contrapunctus No 3",
+ "releasedate": "2022-03-05"
+}

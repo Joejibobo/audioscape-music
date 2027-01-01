@@ -1,0 +1,38 @@
+{
+ "album_name": "Mera",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1926722/mp32/",
+ "duration": 181,
+ "id": "1926722",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "downtempo",
+    "electronic"
+   ],
+   "instruments": [
+    "piano",
+    "viola"
+   ],
+   "vartags": [
+    "abstract",
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mera - Downtempo version (feat. Dia Yiannopoulou)",
+ "releasedate": "2022-02-19"
+}

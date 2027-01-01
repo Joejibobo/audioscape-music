@@ -1,0 +1,36 @@
+{
+ "album_name": "Ultrasonido 3",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1913591/mp32/",
+ "duration": 90,
+ "id": "1913591",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "blues"
+   ],
+   "instruments": [
+    "trumpet",
+    "doublebass"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Blend",
+ "releasedate": "2022-01-05"
+}

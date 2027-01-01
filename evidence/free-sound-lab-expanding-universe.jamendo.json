@@ -1,0 +1,35 @@
+{
+ "album_name": "Analogical sounds vol. 1",
+ "artist_name": "Free Sound Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1927508/mp32/",
+ "duration": 253,
+ "id": "1927508",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Expanding universe",
+ "releasedate": "2022-02-21"
+}

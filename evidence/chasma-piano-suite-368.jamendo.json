@@ -1,0 +1,34 @@
+{
+ "album_name": "Piano Suite",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1922292/mp32/",
+ "duration": 110,
+ "id": "1922292",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical"
+   ],
+   "instruments": [
+    "electricpiano"
+   ],
+   "vartags": [
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Piano Suite 368",
+ "releasedate": "2022-02-01"
+}

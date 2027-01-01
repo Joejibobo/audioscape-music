@@ -1,0 +1,34 @@
+{
+ "album_name": "Första Enda Sista",
+ "artist_name": "Rhiannon Kirin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1909028/mp32/",
+ "duration": 152,
+ "id": "1909028",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Of all damage youve caused to others embodied in somatic caretaking",
+ "releasedate": "2021-12-18"
+}

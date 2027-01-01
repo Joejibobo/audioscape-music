@@ -1,0 +1,39 @@
+{
+ "album_name": "Fairytale",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1901343/mp32/",
+ "duration": 242,
+ "id": "1901343",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "classical",
+    "waltz",
+    "filmscore"
+   ],
+   "instruments": [
+    "vibraphone",
+    "flute"
+   ],
+   "vartags": [
+    "film",
+    "emotional",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Moon waltz",
+ "releasedate": "2021-11-20"
+}

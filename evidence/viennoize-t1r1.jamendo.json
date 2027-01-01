@@ -1,0 +1,36 @@
+{
+ "album_name": "Pale Ale",
+ "artist_name": "Viennoize",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1942049/mp32/",
+ "duration": 445,
+ "id": "1942049",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "t1r1",
+ "releasedate": "2022-04-27"
+}

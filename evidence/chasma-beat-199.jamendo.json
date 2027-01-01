@@ -1,0 +1,33 @@
+{
+ "album_name": "Arty Beat",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1933013/mp32/",
+ "duration": 113,
+ "id": "1933013",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "breakbeat",
+    "alternativernb"
+   ],
+   "instruments": [
+    "beatbox",
+    "drums"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Beat 199",
+ "releasedate": "2022-03-19"
+}

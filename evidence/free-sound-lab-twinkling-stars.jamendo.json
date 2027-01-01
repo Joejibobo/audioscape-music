@@ -1,0 +1,36 @@
+{
+ "album_name": "Analogical sounds vol. 1",
+ "artist_name": "Free Sound Lab",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1927506/mp32/",
+ "duration": 424,
+ "id": "1927506",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Twinkling stars",
+ "releasedate": "2022-02-21"
+}

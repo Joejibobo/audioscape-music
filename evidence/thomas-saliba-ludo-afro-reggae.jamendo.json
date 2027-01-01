@@ -1,0 +1,36 @@
+{
+ "album_name": "Archéophonix : Shanti Aum",
+ "artist_name": "thomas saliba",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1925004/mp32/",
+ "duration": 259,
+ "id": "1925004",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "world",
+    "jazzfusion"
+   ],
+   "instruments": [
+    "guitar",
+    "violin"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ludo afro-reggae",
+ "releasedate": "2022-02-11"
+}

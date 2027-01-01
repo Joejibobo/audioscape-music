@@ -1,0 +1,35 @@
+{
+ "album_name": "Alter, Playscore & Agua (Livebadrecordings)",
+ "artist_name": "Futurología",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/194294/mp32/",
+ "duration": 178,
+ "id": "194294",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "other"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "II-Scoreplay (Cuarta Estructura)",
+ "releasedate": "2008-07-25"
+}

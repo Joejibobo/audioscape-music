@@ -1,0 +1,33 @@
+{
+ "album_name": "Dance of the LadyBug",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1916690/mp32/",
+ "duration": 324,
+ "id": "1916690",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "cheerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Anti-Sol",
+ "releasedate": "2022-01-15"
+}

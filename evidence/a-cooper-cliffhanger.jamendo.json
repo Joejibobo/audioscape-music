@@ -1,0 +1,30 @@
+{
+ "album_name": "New Fresh Start",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1948376/mp32/",
+ "duration": 370,
+ "id": "1948376",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dramatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cliffhanger",
+ "releasedate": "2022-05-28"
+}
