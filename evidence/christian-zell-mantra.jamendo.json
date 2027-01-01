@@ -1,0 +1,36 @@
+{
+ "album_name": "Lost",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1822619/mp32/",
+ "duration": 280,
+ "id": "1822619",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "electricguitar",
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mantra",
+ "releasedate": "2021-01-10"
+}

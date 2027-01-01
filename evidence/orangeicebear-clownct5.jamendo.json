@@ -1,0 +1,37 @@
+{
+ "album_name": "cLownCT",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1832870/mp32/",
+ "duration": 445,
+ "id": "1832870",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "loop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "cLownCT5",
+ "releasedate": "2021-02-09"
+}

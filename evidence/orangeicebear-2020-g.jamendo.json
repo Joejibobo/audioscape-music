@@ -1,0 +1,37 @@
+{
+ "album_name": "2020",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1817286/mp32/",
+ "duration": 331,
+ "id": "1817286",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "loop"
+   ],
+   "instruments": [
+    "percussion",
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2020 G",
+ "releasedate": "2020-12-20"
+}

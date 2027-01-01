@@ -1,0 +1,40 @@
+{
+ "album_name": "Lost",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1822621/mp32/",
+ "duration": 296,
+ "id": "1822621",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "indie"
+   ],
+   "instruments": [
+    "electronicorgan",
+    "electricpiano"
+   ],
+   "vartags": [
+    "film",
+    "ethno",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Through",
+ "releasedate": "2021-01-10"
+}

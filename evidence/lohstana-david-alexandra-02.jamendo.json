@@ -1,0 +1,36 @@
+{
+ "album_name": "Le Moins Pire (avant la suite)",
+ "artist_name": "Löhstana David",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/181806/mp32/",
+ "duration": 233,
+ "id": "181806",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [
+    "piano",
+    "guitar"
+   ],
+   "vartags": [
+    "sentimental"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Alexandra 02",
+ "releasedate": "2008-06-20"
+}

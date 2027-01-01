@@ -1,0 +1,35 @@
+{
+ "album_name": "Werke",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1838476/mp32/",
+ "duration": 318,
+ "id": "1838476",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "folk",
+    "downtempo",
+    "classical"
+   ],
+   "instruments": [],
+   "vartags": [
+    "atmospheric",
+    "romantic",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Werke CWV 687",
+ "releasedate": "2021-03-01"
+}

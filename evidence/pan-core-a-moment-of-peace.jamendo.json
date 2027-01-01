@@ -1,0 +1,38 @@
+{
+ "album_name": "default state: confusion",
+ "artist_name": "pan:core",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1833307/mp32/",
+ "duration": 126,
+ "id": "1833307",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "indie",
+    "experimental"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "atmospheric",
+    "exciting",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "a moment of peace",
+ "releasedate": "2021-02-10"
+}

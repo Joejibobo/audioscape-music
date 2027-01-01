@@ -1,0 +1,35 @@
+{
+ "album_name": "The pool",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1818615/mp32/",
+ "duration": 66,
+ "id": "1818615",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "funk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "children",
+    "celebration",
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Juicy",
+ "releasedate": "2020-12-25"
+}

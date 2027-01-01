@@ -1,0 +1,33 @@
+{
+ "album_name": "Le Moins Pire (avant la suite)",
+ "artist_name": "Löhstana David",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/181610/mp32/",
+ "duration": 265,
+ "id": "181610",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Les larmes de pluie",
+ "releasedate": "2008-06-20"
+}

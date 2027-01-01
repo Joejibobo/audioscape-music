@@ -1,0 +1,41 @@
+{
+ "album_name": "CRISI AL LUMICINO",
+ "artist_name": "Rino Orazio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1823100/mp32/",
+ "duration": 284,
+ "id": "1823100",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "it",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "alternativerock",
+    "poprock"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "80s",
+    "powerful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "crisi e illusioni",
+ "releasedate": "2021-01-11"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Winter House",
+ "artist_name": "Milestep",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1842817/mp32/",
+ "duration": 321,
+ "id": "1842817",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "house",
+    "edm"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drums"
+   ],
+   "vartags": [
+    "happy",
+    "uplifting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "New Hope",
+ "releasedate": "2021-03-16"
+}

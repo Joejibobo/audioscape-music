@@ -1,0 +1,37 @@
+{
+ "album_name": "The pool",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1818605/mp32/",
+ "duration": 80,
+ "id": "1818605",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "orchestra"
+   ],
+   "vartags": [
+    "cinematic",
+    "happy",
+    "emotional"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Almas gemelas",
+ "releasedate": "2020-12-25"
+}

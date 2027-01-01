@@ -1,0 +1,37 @@
+{
+ "album_name": "Infinity",
+ "artist_name": "Timecrawler 82",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1833806/mp32/",
+ "duration": 295,
+ "id": "1833806",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "80s",
+    "soundscape",
+    "peaceful",
+    "romantic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Midnight Walk",
+ "releasedate": "2021-02-12"
+}

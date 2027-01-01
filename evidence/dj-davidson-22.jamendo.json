@@ -1,0 +1,35 @@
+{
+ "album_name": "child kid girls",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1826710/mp32/",
+ "duration": 243,
+ "id": "1826710",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "acidjazz",
+    "8bit",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "peaceful",
+    "quirky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "22",
+ "releasedate": "2021-01-25"
+}

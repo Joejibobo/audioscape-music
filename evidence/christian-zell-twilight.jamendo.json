@@ -1,0 +1,39 @@
+{
+ "album_name": "Lost",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1822634/mp32/",
+ "duration": 288,
+ "id": "1822634",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "classical"
+   ],
+   "instruments": [
+    "strings",
+    "cuica"
+   ],
+   "vartags": [
+    "commercial",
+    "sad",
+    "scary"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Twilight",
+ "releasedate": "2021-01-10"
+}

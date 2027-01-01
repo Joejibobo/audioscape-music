@@ -1,0 +1,37 @@
+{
+ "album_name": "Y - Factory",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1829343/mp32/",
+ "duration": 87,
+ "id": "1829343",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "house",
+    "drumnbass",
+    "8bit"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "powerful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Z - Factory",
+ "releasedate": "2021-02-01"
+}

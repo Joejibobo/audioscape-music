@@ -1,0 +1,29 @@
+{
+ "album_name": "2",
+ "artist_name": "Петр Семилетов",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/184159/mp32/",
+ "duration": 110,
+ "id": "184159",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Other Talking",
+ "releasedate": "2008-06-25"
+}

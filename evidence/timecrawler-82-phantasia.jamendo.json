@@ -1,0 +1,36 @@
+{
+ "album_name": "Infinity",
+ "artist_name": "Timecrawler 82",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1833807/mp32/",
+ "duration": 249,
+ "id": "1833807",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "80s",
+    "soundscape",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Phantasia",
+ "releasedate": "2021-02-12"
+}

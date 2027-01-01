@@ -1,0 +1,31 @@
+{
+ "album_name": "Le Moins Pire (avant la suite)",
+ "artist_name": "Löhstana David",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/181609/mp32/",
+ "duration": 243,
+ "id": "181609",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "La ligne 14 un soir d'hiver",
+ "releasedate": "2008-06-20"
+}

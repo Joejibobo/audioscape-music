@@ -1,0 +1,34 @@
+{
+ "album_name": "esc",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1821771/mp32/",
+ "duration": 242,
+ "id": "1821771",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic",
+    "indie",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "quirky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "316",
+ "releasedate": "2021-01-06"
+}

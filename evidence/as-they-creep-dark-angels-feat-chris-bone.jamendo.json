@@ -1,0 +1,41 @@
+{
+ "album_name": "Nightmare",
+ "artist_name": "As They Creep",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1825579/mp32/",
+ "duration": 233,
+ "id": "1825579",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "deathmetal",
+    "metalcore"
+   ],
+   "instruments": [
+    "drums",
+    "electricbass"
+   ],
+   "vartags": [
+    "horror",
+    "angry",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dark Angels (feat. Chris Bone)",
+ "releasedate": "2021-01-21"
+}
