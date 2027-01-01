@@ -1,0 +1,32 @@
+{
+ "album_name": "Nuevos Aires",
+ "artist_name": "BrunoXe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/211741/mp32/",
+ "duration": 104,
+ "id": "211741",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "sin titulo 2",
+ "releasedate": "2008-09-11"
+}

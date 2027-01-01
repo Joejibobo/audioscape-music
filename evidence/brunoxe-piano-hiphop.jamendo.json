@@ -1,0 +1,32 @@
+{
+ "album_name": "Nuevos Aires",
+ "artist_name": "BrunoXe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/211720/mp32/",
+ "duration": 70,
+ "id": "211720",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "piano hiphop",
+ "releasedate": "2008-09-11"
+}

@@ -1,0 +1,32 @@
+{
+ "album_name": "true colours of the rainbow",
+ "artist_name": "The Whisky project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/210877/mp32/",
+ "duration": 442,
+ "id": "210877",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "red",
+ "releasedate": "2008-09-11"
+}

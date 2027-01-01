@@ -1,0 +1,38 @@
+{
+ "album_name": "Antimusic",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2126282/mp32/",
+ "duration": 251,
+ "id": "2126282",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": [
+    "apocalyptic",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "New Orleans Renaissance",
+ "releasedate": "2023-10-21"
+}

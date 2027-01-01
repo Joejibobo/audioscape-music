@@ -1,0 +1,31 @@
+{
+ "album_name": "Comedown",
+ "artist_name": "Wobinidan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/209419/mp32/",
+ "duration": 283,
+ "id": "209419",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Finding, curious, taking",
+ "releasedate": "2008-09-05"
+}

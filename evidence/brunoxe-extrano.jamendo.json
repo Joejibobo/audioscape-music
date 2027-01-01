@@ -1,0 +1,31 @@
+{
+ "album_name": "Nuevos Aires",
+ "artist_name": "BrunoXe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/211737/mp32/",
+ "duration": 107,
+ "id": "211737",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "lounge",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "extraño",
+ "releasedate": "2008-09-11"
+}

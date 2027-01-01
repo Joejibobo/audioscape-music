@@ -1,0 +1,36 @@
+{
+ "album_name": "Prelude and Fughetta / Piano Violin &amp; Cello",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2136724/mp32/",
+ "duration": 160,
+ "id": "2136724",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "baroque",
+    "trailer"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "happy",
+    "majestic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fughetta / Canone a Tre Voci - Trailer",
+ "releasedate": "2023-12-05"
+}

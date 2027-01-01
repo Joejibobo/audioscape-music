@@ -1,0 +1,36 @@
+{
+ "album_name": "Over The Time : Timelapse / R&amp;B *70s",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2131252/mp32/",
+ "duration": 159,
+ "id": "2131252",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rnb",
+    "corporate"
+   ],
+   "instruments": [
+    "piano",
+    "violin"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bonus - Reminescence ( 70s Mastering )",
+ "releasedate": "2023-11-12"
+}

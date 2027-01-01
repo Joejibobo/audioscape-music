@@ -1,0 +1,27 @@
+{
+ "album_name": "Ritmo Lento",
+ "artist_name": "Officina Garz",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/209864/mp32/",
+ "duration": 196,
+ "id": "209864",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bandito Impaurito",
+ "releasedate": "2008-09-06"
+}

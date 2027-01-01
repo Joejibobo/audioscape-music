@@ -1,0 +1,30 @@
+{
+ "album_name": "Hats Cats Fire & Ink",
+ "artist_name": "Lunarizing",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/214030/mp32/",
+ "duration": 303,
+ "id": "214030",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Concrete Man",
+ "releasedate": "2008-09-19"
+}

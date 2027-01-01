@@ -1,0 +1,36 @@
+{
+ "album_name": "Prelude and Fughetta / Piano Violin &amp; Cello",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2134944/mp32/",
+ "duration": 360,
+ "id": "2134944",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "neoclassical",
+    "contemporarypiano"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Prelude For Piano Violin And Cello",
+ "releasedate": "2023-12-05"
+}
