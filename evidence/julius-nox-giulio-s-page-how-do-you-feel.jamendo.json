@@ -1,0 +1,35 @@
+{
+ "album_name": "All In My Mind",
+ "artist_name": "Julius Nox - Giulio's Page",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2179910/mp32/",
+ "duration": 232,
+ "id": "2179910",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drumnbass"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "How Do You Feel",
+ "releasedate": "2024-06-01"
+}

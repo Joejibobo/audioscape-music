@@ -1,0 +1,27 @@
+{
+ "album_name": "THE HOHMANN'S EXPERIENCE",
+ "artist_name": "HOHMANN'S & THE MULAT",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/219449/mp32/",
+ "duration": 200,
+ "id": "219449",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A  la sombra de una mentira",
+ "releasedate": "2008-10-04"
+}

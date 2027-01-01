@@ -1,0 +1,30 @@
+{
+ "album_name": "The Anthony Cooper ABM VI",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2187029/mp32/",
+ "duration": 265,
+ "id": "2187029",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dramatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tough Girls",
+ "releasedate": "2024-07-05"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "All In My Mind",
+ "artist_name": "Julius Nox - Giulio's Page",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2179913/mp32/",
+ "duration": 172,
+ "id": "2179913",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "middleeastern"
+   ],
+   "instruments": [
+    "synthesizer",
+    "sitar"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sounds of the Middle East",
+ "releasedate": "2024-06-01"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "The Train Was Loud and Bumpy (flash story)",
+ "artist_name": "Zotn",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2193608/mp32/",
+ "duration": 92,
+ "id": "2193608",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [
+    "bass",
+    "electricorgan"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Travels",
+ "releasedate": "2024-08-04"
+}

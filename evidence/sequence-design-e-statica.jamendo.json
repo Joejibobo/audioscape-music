@@ -1,0 +1,37 @@
+{
+ "album_name": "Flow",
+ "artist_name": "Sequence Design",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2192114/mp32/",
+ "duration": 217,
+ "id": "2192114",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "symphonic"
+   ],
+   "instruments": [
+    "piano",
+    "orchestra"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "E-Statica",
+ "releasedate": "2024-07-26"
+}

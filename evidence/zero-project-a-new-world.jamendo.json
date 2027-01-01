@@ -1,0 +1,38 @@
+{
+ "album_name": "e-world",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2185505/mp32/",
+ "duration": 226,
+ "id": "2185505",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic"
+   ],
+   "instruments": [
+    "piano",
+    "synthesizer"
+   ],
+   "vartags": [
+    "space",
+    "neutral",
+    "calm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "A new world",
+ "releasedate": "2024-06-24"
+}

@@ -1,0 +1,30 @@
+{
+ "album_name": "The Unknown 2",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2198414/mp32/",
+ "duration": 240,
+ "id": "2198414",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dramatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Track XIV",
+ "releasedate": "2024-08-30"
+}
