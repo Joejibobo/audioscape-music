@@ -1,0 +1,36 @@
+{
+ "album_name": "iReality and more",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1897165/mp32/",
+ "duration": 192,
+ "id": "1897165",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "indietronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "quirky",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Helix",
+ "releasedate": "2021-11-04"
+}

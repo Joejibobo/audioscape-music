@@ -1,0 +1,38 @@
+{
+ "album_name": "Delusions",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1892640/mp32/",
+ "duration": 129,
+ "id": "1892640",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues",
+    "corporate"
+   ],
+   "instruments": [
+    "piano",
+    "electricguitar"
+   ],
+   "vartags": [
+    "contemporary",
+    "peaceful",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Velvet Glove",
+ "releasedate": "2021-10-15"
+}

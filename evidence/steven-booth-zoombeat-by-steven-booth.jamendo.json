@@ -1,0 +1,38 @@
+{
+ "album_name": "Strong Room of Sound 2",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1901032/mp32/",
+ "duration": 225,
+ "id": "1901032",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie",
+    "synthwave",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer",
+    "computer"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Zoombeat by Steven Booth",
+ "releasedate": "2021-11-19"
+}

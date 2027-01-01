@@ -1,0 +1,34 @@
+{
+ "album_name": "miracle in sea the album",
+ "artist_name": "modnova",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1847261/mp32/",
+ "duration": 434,
+ "id": "1847261",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the unkown world",
+ "releasedate": "2021-04-06"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Efecto 2000",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1857719/mp32/",
+ "duration": 189,
+ "id": "1857719",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "newage",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hospital",
+ "releasedate": "2021-05-11"
+}

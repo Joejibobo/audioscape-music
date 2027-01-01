@@ -1,0 +1,35 @@
+{
+ "album_name": "Hug Club",
+ "artist_name": "Dr. Oblong",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1880905/mp32/",
+ "duration": 176,
+ "id": "1880905",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "alternativehiphop",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sexy",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dr. Oblong - Hug Club - 03 - Third Rule (If someone yells &ldquo;stop!&rdquo;, goes limp, or taps out, the hug is over.)",
+ "releasedate": "2021-09-18"
+}

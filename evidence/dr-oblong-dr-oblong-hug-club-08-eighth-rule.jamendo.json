@@ -1,0 +1,35 @@
+{
+ "album_name": "Hug Club",
+ "artist_name": "Dr. Oblong",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1880906/mp32/",
+ "duration": 244,
+ "id": "1880906",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "soul",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dr. Oblong - Hug Club - 08 - Eighth Rule (If this is your first time at Hug Club, you have to hug.)",
+ "releasedate": "2021-09-18"
+}

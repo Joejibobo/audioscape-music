@@ -1,0 +1,35 @@
+{
+ "album_name": "La Belle Epoque, del 4 av 24, I gränslandet",
+ "artist_name": "ImperfeXIon IX perfeXIon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1858260/mp32/",
+ "duration": 120,
+ "id": "1858260",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "indie",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "powerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE4 8 Jossan forever",
+ "releasedate": "2021-05-14"
+}

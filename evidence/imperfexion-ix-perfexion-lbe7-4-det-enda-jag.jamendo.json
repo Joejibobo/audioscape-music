@@ -1,0 +1,35 @@
+{
+ "album_name": "La Belle Epoque, del 7 av 24, Pluto och Charon",
+ "artist_name": "imperfeXion iX PerfeXion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1849692/mp32/",
+ "duration": 240,
+ "id": "1849692",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "electronic",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE7 4 Det enda jag någonsin sagt till henne är nej",
+ "releasedate": "2021-04-30"
+}

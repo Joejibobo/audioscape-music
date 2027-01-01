@@ -1,0 +1,37 @@
+{
+ "album_name": "TPz",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1871347/mp32/",
+ "duration": 301,
+ "id": "1871347",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "trap"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "TP5",
+ "releasedate": "2021-07-12"
+}

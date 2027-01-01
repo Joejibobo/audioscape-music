@@ -1,0 +1,31 @@
+{
+ "album_name": "Mixture I",
+ "artist_name": "CreCo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1887220/mp32/",
+ "duration": 403,
+ "id": "1887220",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "ambient",
+    "avantgarde"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "BasoVers001V011",
+ "releasedate": "2021-09-27"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "miracle in sea the album",
+ "artist_name": "modnova",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1847260/mp32/",
+ "duration": 281,
+ "id": "1847260",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "majestic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the end of way",
+ "releasedate": "2021-04-06"
+}

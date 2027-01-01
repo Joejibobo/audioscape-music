@@ -1,0 +1,34 @@
+{
+ "album_name": "La Belle Epoque, 10/24, Trekant av konst musik poesi",
+ "artist_name": "imperfeXIon IX perfeXIon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1858655/mp32/",
+ "duration": 210,
+ "id": "1858655",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "drone",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE10 6 Transexuality and greed aren't mental disorders",
+ "releasedate": "2021-05-17"
+}

@@ -1,0 +1,40 @@
+{
+ "album_name": "Cosmic Arrival of Lucifer Gucifer - Lenny Wiles Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1844899/mp32/",
+ "duration": 79,
+ "id": "1844899",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "gothic",
+    "country"
+   ],
+   "instruments": [
+    "didgeridoo",
+    "banjo"
+   ],
+   "vartags": [
+    "abstract",
+    "soundscape",
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Paranormal Cat Drac Killet - Lenny n' Hillbillies Of The Universe",
+ "releasedate": "2021-03-25"
+}

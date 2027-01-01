@@ -1,0 +1,39 @@
+{
+ "album_name": "Dryader och Redwoodragons",
+ "artist_name": "Rhiannon Kirin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1893752/mp32/",
+ "duration": 203,
+ "id": "1893752",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "en",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "dreampop",
+    "krautrock",
+    "corporate"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dedikerat till första enda sista bästa vän för så längesen än idag",
+ "releasedate": "2021-10-19"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Deep Blue",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1901324/mp32/",
+ "duration": 265,
+ "id": "1901324",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "dark",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Deep Blue",
+ "releasedate": "2021-11-20"
+}

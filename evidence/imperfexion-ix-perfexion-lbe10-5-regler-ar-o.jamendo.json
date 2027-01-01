@@ -1,0 +1,37 @@
+{
+ "album_name": "La Belle Epoque, 10/24, Trekant av konst musik poesi",
+ "artist_name": "imperfeXIon IX perfeXIon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1858649/mp32/",
+ "duration": 119,
+ "id": "1858649",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "sv",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "drone",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE10 5 Regler är oreglerade för dom som gör reglerna",
+ "releasedate": "2021-05-17"
+}

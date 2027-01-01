@@ -1,0 +1,35 @@
+{
+ "album_name": "Hug Club",
+ "artist_name": "Dr. Oblong",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1880908/mp32/",
+ "duration": 253,
+ "id": "1880908",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "corporate",
+    "alternativehiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dr. Oblong - Hug Club - 05 - Fifth Rule (One hug at a time, Fellas.)",
+ "releasedate": "2021-09-18"
+}

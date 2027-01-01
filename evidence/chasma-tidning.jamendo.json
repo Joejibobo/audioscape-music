@@ -1,0 +1,38 @@
+{
+ "album_name": "Tickor",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1884221/mp32/",
+ "duration": 289,
+ "id": "1884221",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "sv",
+  "tags": {
+   "genres": [
+    "rock",
+    "darkwave",
+    "alternativerock"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "dark",
+    "powerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tidning",
+ "releasedate": "2021-09-11"
+}

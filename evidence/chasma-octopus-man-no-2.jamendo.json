@@ -1,0 +1,36 @@
+{
+ "album_name": "Deep Blue",
+ "artist_name": "CHASMA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1901326/mp32/",
+ "duration": 319,
+ "id": "1901326",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "ambient",
+    "avantgarde",
+    "filmscore"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "happy",
+    "scary"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Octopus Man No 2",
+ "releasedate": "2021-11-20"
+}

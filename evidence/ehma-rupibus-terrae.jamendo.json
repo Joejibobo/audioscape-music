@@ -1,0 +1,33 @@
+{
+ "album_name": "iReality and more",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1897161/mp32/",
+ "duration": 200,
+ "id": "1897161",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "trippy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Rupibus terrae",
+ "releasedate": "2021-11-04"
+}

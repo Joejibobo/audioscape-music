@@ -1,0 +1,38 @@
+{
+ "album_name": "Two Bullets",
+ "artist_name": "Two Bullets For The Devil",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1872613/mp32/",
+ "duration": 144,
+ "id": "1872613",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "country",
+    "western"
+   ],
+   "instruments": [
+    "slideguitar",
+    "strings"
+   ],
+   "vartags": [
+    "traditional",
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Clint at the Front Porch",
+ "releasedate": "2021-07-17"
+}

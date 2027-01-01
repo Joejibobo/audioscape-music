@@ -1,0 +1,35 @@
+{
+ "album_name": "La Belle Epoque, del 5 av 24, Fred mellan Islam och Kristendom",
+ "artist_name": "imperfeXion iX PerfeXion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1857772/mp32/",
+ "duration": 120,
+ "id": "1857772",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE5 2 Jag vill återföda universum med dig",
+ "releasedate": "2021-05-13"
+}

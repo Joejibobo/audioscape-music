@@ -1,0 +1,38 @@
+{
+ "album_name": "TPz",
+ "artist_name": "orangeicebear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1871173/mp32/",
+ "duration": 354,
+ "id": "1871173",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "trap"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "happy",
+    "powerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "TP6",
+ "releasedate": "2021-07-12"
+}

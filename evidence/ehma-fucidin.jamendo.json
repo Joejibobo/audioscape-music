@@ -1,0 +1,37 @@
+{
+ "album_name": "iReality and more",
+ "artist_name": "Ehma",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1897166/mp32/",
+ "duration": 146,
+ "id": "1897166",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "pop",
+    "downtempo",
+    "indie"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fucidin",
+ "releasedate": "2021-11-04"
+}

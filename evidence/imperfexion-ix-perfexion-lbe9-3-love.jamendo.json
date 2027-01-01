@@ -1,0 +1,39 @@
+{
+ "album_name": "La Belle Epoque, del 9 av 24, imperfeXion iX perfeXion",
+ "artist_name": "imperfeXion iX PerfeXion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1852877/mp32/",
+ "duration": 312,
+ "id": "1852877",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "sv",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "krautrock"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "tense"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE9 3 Love",
+ "releasedate": "2021-04-27"
+}

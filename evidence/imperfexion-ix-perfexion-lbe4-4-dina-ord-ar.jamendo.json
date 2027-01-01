@@ -1,0 +1,35 @@
+{
+ "album_name": "La Belle Epoque, del 4 av 24, I gränslandet",
+ "artist_name": "ImperfeXIon IX perfeXIon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1858258/mp32/",
+ "duration": 119,
+ "id": "1858258",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "electronic",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "powerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE4 4 Dina ord är sådana som man kan lära sig av i all oändlighet",
+ "releasedate": "2021-05-14"
+}

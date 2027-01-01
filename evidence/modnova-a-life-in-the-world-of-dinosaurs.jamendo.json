@@ -1,0 +1,36 @@
+{
+ "album_name": "Scientia  the album",
+ "artist_name": "modnova",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1898151/mp32/",
+ "duration": 429,
+ "id": "1898151",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "strings",
+    "synthesizer"
+   ],
+   "vartags": [
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "a life in the world of dinosaurs",
+ "releasedate": "2021-11-07"
+}

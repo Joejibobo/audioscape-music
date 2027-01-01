@@ -1,0 +1,39 @@
+{
+ "album_name": "Delusions",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1892644/mp32/",
+ "duration": 270,
+ "id": "1892644",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "progressiverock",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "action",
+    "sad",
+    "angry"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The End Of Everything",
+ "releasedate": "2021-10-15"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "La Pituita",
+ "artist_name": "Igmar",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1894680/mp32/",
+ "duration": 114,
+ "id": "1894680",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "jazz",
+    "corporate",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pituita and love",
+ "releasedate": "2021-10-24"
+}

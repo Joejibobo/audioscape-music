@@ -1,0 +1,39 @@
+{
+ "album_name": "Delusions",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1892643/mp32/",
+ "duration": 119,
+ "id": "1892643",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "jazzfusion",
+    "latin"
+   ],
+   "instruments": [
+    "percussion",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "love",
+    "happy",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Forgive Me",
+ "releasedate": "2021-10-15"
+}

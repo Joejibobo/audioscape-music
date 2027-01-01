@@ -1,0 +1,37 @@
+{
+ "album_name": "La Belle Epoque, del 7 av 24, Pluto och Charon",
+ "artist_name": "imperfeXion iX PerfeXion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1849697/mp32/",
+ "duration": 241,
+ "id": "1849697",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "male",
+  "lang": "sv",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE7 7 Judge jury executioner",
+ "releasedate": "2021-04-30"
+}

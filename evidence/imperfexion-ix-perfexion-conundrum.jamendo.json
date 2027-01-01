@@ -1,0 +1,37 @@
+{
+ "album_name": "La Belle Epoque, del 8 av 24, Kattsjäl",
+ "artist_name": "imperfeXion iX PerfeXion",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1849706/mp32/",
+ "duration": 304,
+ "id": "1849706",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "female",
+  "lang": "sv",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Conundrum",
+ "releasedate": "2021-04-28"
+}

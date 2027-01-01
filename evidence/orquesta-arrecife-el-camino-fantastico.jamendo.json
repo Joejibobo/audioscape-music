@@ -1,0 +1,37 @@
+{
+ "album_name": "Efecto 2000",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1857724/mp32/",
+ "duration": 145,
+ "id": "1857724",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "newage"
+   ],
+   "instruments": [
+    "flute",
+    "harp"
+   ],
+   "vartags": [
+    "mystery",
+    "dreamy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "El camino fantástico",
+ "releasedate": "2021-05-11"
+}

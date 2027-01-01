@@ -1,0 +1,32 @@
+{
+ "album_name": "Mixture I",
+ "artist_name": "CreCo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1887217/mp32/",
+ "duration": 403,
+ "id": "1887217",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "avantgarde",
+    "classical",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "scary"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LeadPro001V012",
+ "releasedate": "2021-09-27"
+}

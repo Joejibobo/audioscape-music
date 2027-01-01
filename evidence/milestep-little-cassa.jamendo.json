@@ -1,0 +1,38 @@
+{
+ "album_name": "Winter House",
+ "artist_name": "Milestep",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1842820/mp32/",
+ "duration": 251,
+ "id": "1842820",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "techno",
+    "house",
+    "edm"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Little Cassa",
+ "releasedate": "2021-03-16"
+}

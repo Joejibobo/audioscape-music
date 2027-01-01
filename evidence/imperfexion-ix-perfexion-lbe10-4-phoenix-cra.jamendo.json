@@ -1,0 +1,35 @@
+{
+ "album_name": "La Belle Epoque, 10/24, Trekant av konst musik poesi",
+ "artist_name": "imperfeXIon IX perfeXIon",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1858652/mp32/",
+ "duration": 256,
+ "id": "1858652",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "krautrock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "LBE10 4 Phoenix cracking software",
+ "releasedate": "2021-05-17"
+}

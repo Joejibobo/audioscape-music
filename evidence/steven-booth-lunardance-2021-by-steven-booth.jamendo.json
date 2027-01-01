@@ -1,0 +1,37 @@
+{
+ "album_name": "Strong Room of Sound",
+ "artist_name": "Steven Booth",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1876970/mp32/",
+ "duration": 144,
+ "id": "1876970",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "corporate",
+    "synthwave"
+   ],
+   "instruments": [
+    "computer"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Lunardance 2021 by Steven Booth",
+ "releasedate": "2021-08-11"
+}
