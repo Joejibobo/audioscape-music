@@ -1,0 +1,36 @@
+{
+ "album_name": "Spirit of Ancient Egypt",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1991261/mp32/",
+ "duration": 310,
+ "id": "1991261",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "world",
+    "trailer"
+   ],
+   "instruments": [
+    "marimba",
+    "drums"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "3. Mystery of Ancient Egypt",
+ "releasedate": "2022-12-17"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "Retro Wave",
+ "artist_name": "B 612",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1992964/mp32/",
+ "duration": 328,
+ "id": "1992964",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dreamy",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "B 612 - Retro Moon",
+ "releasedate": "2022-12-23"
+}

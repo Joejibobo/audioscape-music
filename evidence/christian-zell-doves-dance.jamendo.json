@@ -1,0 +1,39 @@
+{
+ "album_name": "Cosmic Tree",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2002516/mp32/",
+ "duration": 187,
+ "id": "2002516",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "easylistening",
+    "filmscore"
+   ],
+   "instruments": [
+    "strings",
+    "acousticguitar"
+   ],
+   "vartags": [
+    "soft",
+    "sad",
+    "intimate"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Doves Dance",
+ "releasedate": "2023-01-30"
+}
