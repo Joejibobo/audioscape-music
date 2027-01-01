@@ -1,0 +1,35 @@
+{
+ "album_name": "Octave Supercollider Synth II / III",
+ "artist_name": "CreCo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2007865/mp32/",
+ "duration": 300,
+ "id": "2007865",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "avantgarde"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "AudioRecord_from_Octave_SuperColliderSynth-export-2 V2111",
+ "releasedate": "2023-02-22"
+}
