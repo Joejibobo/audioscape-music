@@ -1,0 +1,34 @@
+{
+ "album_name": "Old School Things",
+ "artist_name": "THE 4MHZ MUSIC",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2148875/mp32/",
+ "duration": 216,
+ "id": "2148875",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "4MHZ MUSIC - Old School Things - 11 Moon System",
+ "releasedate": "2024-01-21"
+}

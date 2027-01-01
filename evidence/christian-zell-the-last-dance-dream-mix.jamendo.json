@@ -1,0 +1,36 @@
+{
+ "album_name": "Diamonds",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2171563/mp32/",
+ "duration": 297,
+ "id": "2171563",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop",
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer",
+    "guitar"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Last Dance (Dream Mix)",
+ "releasedate": "2024-04-27"
+}

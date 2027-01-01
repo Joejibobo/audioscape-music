@@ -1,0 +1,30 @@
+{
+ "album_name": "The Unknown",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2165281/mp32/",
+ "duration": 275,
+ "id": "2165281",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fifth Track",
+ "releasedate": "2024-03-29"
+}

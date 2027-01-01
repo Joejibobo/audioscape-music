@@ -1,0 +1,35 @@
+{
+ "album_name": "musi lon (single)",
+ "artist_name": "Zotn",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2144899/mp32/",
+ "duration": 74,
+ "id": "2144899",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "hiphop",
+    "experimental"
+   ],
+   "instruments": [
+    "kalimba"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "musi lon instrumental",
+ "releasedate": "2024-01-04"
+}

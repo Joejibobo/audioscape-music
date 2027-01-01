@@ -1,0 +1,36 @@
+{
+ "album_name": "olin li tawa jan ale lon acoustic (single)",
+ "artist_name": "Zotn",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2145225/mp32/",
+ "duration": 240,
+ "id": "2145225",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental",
+    "alternativehiphop"
+   ],
+   "instruments": [
+    "ukulele",
+    "kalimba"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "olin ni li musi taso tawa jan ale lon ilo musi lon",
+ "releasedate": "2024-01-06"
+}

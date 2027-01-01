@@ -1,0 +1,38 @@
+{
+ "album_name": "Diamonds",
+ "artist_name": "Christian Zell",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2171552/mp32/",
+ "duration": 327,
+ "id": "2171552",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "chillout"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "soft",
+    "neutral",
+    "calm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dust",
+ "releasedate": "2024-04-27"
+}
