@@ -1,0 +1,34 @@
+{
+ "album_name": "Trials of Natromia",
+ "artist_name": "Peter Wojtek",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1974301/mp32/",
+ "duration": 130,
+ "id": "1974301",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "8bit"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fight the Master",
+ "releasedate": "2022-09-20"
+}

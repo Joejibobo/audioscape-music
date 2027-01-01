@@ -1,0 +1,35 @@
+{
+ "album_name": "ChromaticStudyI/II",
+ "artist_name": "CreCo",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1974036/mp32/",
+ "duration": 81,
+ "id": "1974036",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "avantgarde"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Experiment1V2W1X5",
+ "releasedate": "2022-09-19"
+}

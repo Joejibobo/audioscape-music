@@ -1,0 +1,36 @@
+{
+ "album_name": "noble tacet",
+ "artist_name": "Arthur Ment",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1971553/mp32/",
+ "duration": 157,
+ "id": "1971553",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer",
+    "drummachine"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "frozen xmas",
+ "releasedate": "2022-09-11"
+}

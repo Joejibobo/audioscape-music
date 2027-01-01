@@ -1,0 +1,33 @@
+{
+ "album_name": "Trials of Natromia",
+ "artist_name": "Peter Wojtek",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1974300/mp32/",
+ "duration": 135,
+ "id": "1974300",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "darkambient",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Into The Voidz",
+ "releasedate": "2022-09-20"
+}
