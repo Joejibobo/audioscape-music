@@ -1,0 +1,36 @@
+{
+ "album_name": "For Eccentric Merry-Go-Round 2020-6-7-20-24　Urawa Comunale",
+ "artist_name": "Ambient Samurai - Ichiro NAKAGAWA",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1771898/mp32/",
+ "duration": 290,
+ "id": "1771898",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient",
+    "chillout"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Introduction",
+ "releasedate": "2020-06-14"
+}

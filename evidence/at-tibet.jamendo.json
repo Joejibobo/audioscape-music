@@ -1,0 +1,29 @@
+{
+ "album_name": "Heaven Ultra",
+ "artist_name": "Петр Семилетов",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/179246/mp32/",
+ "duration": 84,
+ "id": "179246",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "At Tibet",
+ "releasedate": "2008-06-11"
+}

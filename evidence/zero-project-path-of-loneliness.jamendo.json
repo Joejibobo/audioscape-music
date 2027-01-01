@@ -1,0 +1,39 @@
+{
+ "album_name": "Ambient symphony",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1776517/mp32/",
+ "duration": 420,
+ "id": "1776517",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "newage",
+    "electronic"
+   ],
+   "instruments": [
+    "piano",
+    "synthesizer"
+   ],
+   "vartags": [
+    "commercial",
+    "documentary",
+    "emotional",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Path of loneliness",
+ "releasedate": "2020-07-04"
+}

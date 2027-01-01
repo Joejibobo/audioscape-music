@@ -1,0 +1,37 @@
+{
+ "album_name": "Pandora's Box",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1797056/mp32/",
+ "duration": 286,
+ "id": "1797056",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal"
+   ],
+   "instruments": [
+    "drums",
+    "electroamplified"
+   ],
+   "vartags": [
+    "videogame",
+    "powerful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Embrace Chaos",
+ "releasedate": "2020-10-02"
+}

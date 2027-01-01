@@ -1,0 +1,39 @@
+{
+ "album_name": "Pandora's Box",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1797066/mp32/",
+ "duration": 240,
+ "id": "1797066",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "metal",
+    "folk",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": [
+    "psychedelic",
+    "dark",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Hope Is The Only Thing Left",
+ "releasedate": "2020-10-02"
+}

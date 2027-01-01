@@ -1,0 +1,34 @@
+{
+ "album_name": "Wide Spectrum of Beautiful Chaos",
+ "artist_name": "Instil",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1770267/mp32/",
+ "duration": 258,
+ "id": "1770267",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "idm"
+   ],
+   "instruments": [],
+   "vartags": [
+    "soundscape",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "5 - Atlantic",
+ "releasedate": "2020-06-10"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "surf guitare",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1793611/mp32/",
+ "duration": 227,
+ "id": "1793611",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "jazzfusion",
+    "afrobeat",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "peaceful",
+    "quirky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "44",
+ "releasedate": "2020-09-13"
+}

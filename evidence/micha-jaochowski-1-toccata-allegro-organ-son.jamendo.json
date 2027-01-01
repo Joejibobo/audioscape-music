@@ -1,0 +1,40 @@
+{
+ "album_name": "ORGAN SONATA / COMPLETE",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1807929/mp32/",
+ "duration": 358,
+ "id": "1807929",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "gothic",
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "organ",
+    "wind"
+   ],
+   "vartags": [
+    "psychedelic",
+    "religious",
+    "emotional",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1. Toccata - Allegro / Organ Sonata ( Cabinet )",
+ "releasedate": "2020-11-16"
+}

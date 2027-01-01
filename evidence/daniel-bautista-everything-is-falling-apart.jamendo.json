@@ -1,0 +1,37 @@
+{
+ "album_name": "Pandora's Box",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1797054/mp32/",
+ "duration": 245,
+ "id": "1797054",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal"
+   ],
+   "instruments": [
+    "drums",
+    "electroamplified"
+   ],
+   "vartags": [
+    "action",
+    "energetic",
+    "powerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Everything Is Falling Apart",
+ "releasedate": "2020-10-02"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "SPACE OPERA COMIX  - Lenny Wiles Lionstar",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1778874/mp32/",
+ "duration": 344,
+ "id": "1778874",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "spacerock",
+    "alternativerock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "psychedelic",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "She Came Back To Life - Lenny Wiles Lionstar",
+ "releasedate": "2020-07-15"
+}

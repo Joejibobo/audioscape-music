@@ -1,0 +1,34 @@
+{
+ "album_name": "lower",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1780010/mp32/",
+ "duration": 261,
+ "id": "1780010",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic",
+    "indie",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "peaceful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "100",
+ "releasedate": "2020-07-20"
+}

@@ -1,0 +1,40 @@
+{
+ "album_name": "The Rigel Wars",
+ "artist_name": "JGMillan",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1768800/mp32/",
+ "duration": 216,
+ "id": "1768800",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "progressiverock",
+    "progressivemetal",
+    "hardrock"
+   ],
+   "instruments": [
+    "hammond",
+    "electroamplified"
+   ],
+   "vartags": [
+    "videogame",
+    "scifi",
+    "sad",
+    "epic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Under Siege",
+ "releasedate": "2020-06-01"
+}

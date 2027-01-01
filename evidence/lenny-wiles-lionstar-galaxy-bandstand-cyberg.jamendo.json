@@ -1,0 +1,37 @@
+{
+ "album_name": "Bohemian Grove - Hillbillies Of The Universe",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1797915/mp32/",
+ "duration": 174,
+ "id": "1797915",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "indie",
+    "gothic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "abstract",
+    "psychedelic",
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cybergothic Cyclorama by Moonshiner Bobcat N' The Hillbilly Mummies",
+ "releasedate": "2020-10-06"
+}

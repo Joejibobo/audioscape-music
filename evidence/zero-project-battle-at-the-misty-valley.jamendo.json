@@ -1,0 +1,38 @@
+{
+ "album_name": "Ambient symphony",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1776515/mp32/",
+ "duration": 141,
+ "id": "1776515",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "neoclassical",
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "commercial",
+    "adventure",
+    "emotional",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Battle at the misty valley",
+ "releasedate": "2020-07-04"
+}

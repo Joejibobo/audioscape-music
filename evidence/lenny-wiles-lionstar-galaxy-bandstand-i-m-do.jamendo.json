@@ -1,0 +1,38 @@
+{
+ "album_name": "Bohemian Grove - Hillbillies Of The Universe",
+ "artist_name": "Lenny Wiles Lionstar GALAXY BANDSTAND",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1797912/mp32/",
+ "duration": 190,
+ "id": "1797912",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "rock",
+    "gothic",
+    "psychedelicrock"
+   ],
+   "instruments": [
+    "banjo"
+   ],
+   "vartags": [
+    "abstract",
+    "psychedelic",
+    "strange",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "I'm Down at the Old Chicken House Shack - Moonshiner Bobcat Joines N' Lenny C. Llionstar on Banjos",
+ "releasedate": "2020-10-06"
+}

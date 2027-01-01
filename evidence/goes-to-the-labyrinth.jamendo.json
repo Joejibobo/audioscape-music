@@ -1,0 +1,29 @@
+{
+ "album_name": "Heaven Ultra",
+ "artist_name": "Петр Семилетов",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/179241/mp32/",
+ "duration": 156,
+ "id": "179241",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Goes to the labyrinth",
+ "releasedate": "2008-06-11"
+}

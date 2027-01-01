@@ -1,0 +1,34 @@
+{
+ "album_name": "fire bleesh",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1778206/mp32/",
+ "duration": 260,
+ "id": "1778206",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "jazz",
+    "jazzfusion",
+    "acidhouse"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "powerful"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2f",
+ "releasedate": "2020-07-10"
+}

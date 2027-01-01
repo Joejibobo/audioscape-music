@@ -1,0 +1,37 @@
+{
+ "album_name": "Ambient symphony",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1776513/mp32/",
+ "duration": 197,
+ "id": "1776513",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra"
+   ],
+   "vartags": [
+    "commercial",
+    "cinematic",
+    "happy",
+    "emotional"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Intro",
+ "releasedate": "2020-07-04"
+}

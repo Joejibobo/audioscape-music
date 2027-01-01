@@ -1,0 +1,39 @@
+{
+ "album_name": "Dare To Dream",
+ "artist_name": "Kim Lightyear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1777888/mp32/",
+ "duration": 111,
+ "id": "1777888",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "jazz",
+    "electronica",
+    "filmscore"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "80s",
+    "retro",
+    "sad",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Broken Kingdom (Piano Version)",
+ "releasedate": "2020-07-09"
+}

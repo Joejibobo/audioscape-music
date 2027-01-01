@@ -1,0 +1,39 @@
+{
+ "album_name": "Dreamland",
+ "artist_name": "Duda",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1773146/mp32/",
+ "duration": 269,
+ "id": "1773146",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "breakbeat",
+    "electronica"
+   ],
+   "instruments": [
+    "drums"
+   ],
+   "vartags": [
+    "space",
+    "travel",
+    "dreamy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Duda - Wao!",
+ "releasedate": "2020-06-18"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "surf guitare",
+ "artist_name": "dj davidson",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1793607/mp32/",
+ "duration": 233,
+ "id": "1793607",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "electronic",
+    "breakbeat",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "60s",
+    "80s",
+    "dark",
+    "quirky"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "11",
+ "releasedate": "2020-09-13"
+}

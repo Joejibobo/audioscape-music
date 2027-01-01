@@ -1,0 +1,39 @@
+{
+ "album_name": "Dare To Dream",
+ "artist_name": "Kim Lightyear",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/1777895/mp32/",
+ "duration": 185,
+ "id": "1777895",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "dreampop",
+    "electronica"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "80s",
+    "retro",
+    "dramatic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Falling Stars",
+ "releasedate": "2020-07-09"
+}
