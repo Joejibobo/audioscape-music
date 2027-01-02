@@ -1,0 +1,38 @@
+{
+ "album_name": "Royalty Free Piano - Mount Moon",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2336920/mp32/",
+ "duration": 328,
+ "id": "2336920",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "newage",
+    "contemporarypiano"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "soft",
+    "sad",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Slow Royalty Free Piano - Shooting Stargazing",
+ "releasedate": "2026-08-13"
+}

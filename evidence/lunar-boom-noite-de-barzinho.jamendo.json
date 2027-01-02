@@ -1,0 +1,34 @@
+{
+ "album_name": "Samba de Rua: Energia do Brasil",
+ "artist_name": "Lunar Boom",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2335656/mp32/",
+ "duration": 182,
+ "id": "2335656",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "world",
+    "samba"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Noite de Barzinho",
+ "releasedate": "2026-08-04"
+}

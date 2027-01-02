@@ -1,0 +1,33 @@
+{
+ "album_name": "Samba de Rua: Energia do Brasil",
+ "artist_name": "Lunar Boom",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2335657/mp32/",
+ "duration": 174,
+ "id": "2335657",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "world",
+    "samba"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Romance Misterioso",
+ "releasedate": "2026-08-04"
+}

@@ -1,0 +1,30 @@
+{
+ "album_name": "Playlist 2",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2335302/mp32/",
+ "duration": 272,
+ "id": "2335302",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Track 03",
+ "releasedate": "2026-08-01"
+}

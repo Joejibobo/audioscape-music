@@ -1,0 +1,36 @@
+{
+ "album_name": "Contribution Run",
+ "artist_name": "Neon Husky",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2336899/mp32/",
+ "duration": 189,
+ "id": "2336899",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Staging Area Sunset",
+ "releasedate": "2026-08-12"
+}

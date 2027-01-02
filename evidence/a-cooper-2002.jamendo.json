@@ -1,0 +1,30 @@
+{
+ "album_name": "The Anthony Cooper ABM II",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2332579/mp32/",
+ "duration": 277,
+ "id": "2332579",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "calm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2002",
+ "releasedate": "2026-07-12"
+}

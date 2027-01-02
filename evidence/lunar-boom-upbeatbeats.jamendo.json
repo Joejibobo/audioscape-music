@@ -1,0 +1,32 @@
+{
+ "album_name": "JazzPop",
+ "artist_name": "Lunar Boom",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2335646/mp32/",
+ "duration": 167,
+ "id": "2335646",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop",
+    "jazzfunk"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "UpBeatBeats",
+ "releasedate": "2026-08-03"
+}
