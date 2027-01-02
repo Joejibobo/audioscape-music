@@ -1,0 +1,37 @@
+{
+ "album_name": "Mystic Angelic Harp",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2304489/mp32/",
+ "duration": 212,
+ "id": "2304489",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "newage"
+   ],
+   "instruments": [
+    "strings",
+    "harp"
+   ],
+   "vartags": [
+    "atmospheric",
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Eternal Harp for Meditation",
+ "releasedate": "2026-02-10"
+}

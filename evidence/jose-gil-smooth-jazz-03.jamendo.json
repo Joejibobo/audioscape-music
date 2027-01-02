@@ -1,0 +1,27 @@
+{
+ "album_name": "Raices",
+ "artist_name": "Jose Gil",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/232173/mp32/",
+ "duration": 210,
+ "id": "232173",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "smooth jazz 03",
+ "releasedate": "2008-11-02"
+}

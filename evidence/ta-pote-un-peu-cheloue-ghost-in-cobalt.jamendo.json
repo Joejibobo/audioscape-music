@@ -1,0 +1,32 @@
+{
+ "album_name": "A Raddled Garden",
+ "artist_name": "Ta pote un peu cheloue",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2323198/mp32/",
+ "duration": 202,
+ "id": "2323198",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "lofi"
+   ],
+   "instruments": [],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ghost in Cobalt",
+ "releasedate": "2026-05-19"
+}

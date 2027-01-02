@@ -1,0 +1,36 @@
+{
+ "album_name": "The Great Space Journey",
+ "artist_name": "The Art of Neurosound",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2315062/mp32/",
+ "duration": 140,
+ "id": "2315062",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "spacerock",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer",
+    "electricguitar"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1. Interstellar Flight",
+ "releasedate": "2026-04-07"
+}

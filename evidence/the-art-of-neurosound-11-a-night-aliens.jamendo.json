@@ -1,0 +1,35 @@
+{
+ "album_name": "The Great Space Journey",
+ "artist_name": "The Art of Neurosound",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2315066/mp32/",
+ "duration": 145,
+ "id": "2315066",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rockabilly"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electricorgan"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "11. A Night Aliens",
+ "releasedate": "2026-04-07"
+}

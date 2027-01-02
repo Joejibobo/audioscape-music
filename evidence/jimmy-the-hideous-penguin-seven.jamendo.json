@@ -1,0 +1,33 @@
+{
+ "album_name": "electro",
+ "artist_name": "Jimmy The Hideous Penguin",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/232413/mp32/",
+ "duration": 429,
+ "id": "232413",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "seven",
+ "releasedate": "2008-11-08"
+}
