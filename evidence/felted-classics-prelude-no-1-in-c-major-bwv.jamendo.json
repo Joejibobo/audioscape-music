@@ -1,0 +1,34 @@
+{
+ "album_name": "The Felt Collection",
+ "artist_name": "Felted Classics",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327371/mp32/",
+ "duration": 144,
+ "id": "2327371",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Prelude No. 1 in C Major, BWV 846",
+ "releasedate": "2026-06-06"
+}

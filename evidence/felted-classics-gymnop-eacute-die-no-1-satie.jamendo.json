@@ -1,0 +1,34 @@
+{
+ "album_name": "Felted Memories",
+ "artist_name": "Felted Classics",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327352/mp32/",
+ "duration": 210,
+ "id": "2327352",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Gymnop&eacute;die No. 1 (Satie)",
+ "releasedate": "2026-06-06"
+}

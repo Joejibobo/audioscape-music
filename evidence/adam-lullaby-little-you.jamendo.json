@@ -1,0 +1,35 @@
+{
+ "album_name": "Sleep, My Baby",
+ "artist_name": "Adam Lullaby",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327099/mp32/",
+ "duration": 152,
+ "id": "2327099",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "kalimba"
+   ],
+   "vartags": [
+    "neutral",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Little You",
+ "releasedate": "2026-06-05"
+}

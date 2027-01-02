@@ -1,0 +1,36 @@
+{
+ "album_name": "A Place Where We Still Exist",
+ "artist_name": "Felted Classics",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327110/mp32/",
+ "duration": 143,
+ "id": "2327110",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Im Still Here, If You Care",
+ "releasedate": "2026-06-05"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "A Place Where We Still Exist",
+ "artist_name": "Felted Classics",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327103/mp32/",
+ "duration": 164,
+ "id": "2327103",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "classical",
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Ghost of Your Footsteps",
+ "releasedate": "2026-06-05"
+}

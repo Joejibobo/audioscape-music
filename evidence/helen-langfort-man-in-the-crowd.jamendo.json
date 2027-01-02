@@ -1,0 +1,35 @@
+{
+ "album_name": "Waiting for Something",
+ "artist_name": "Helen Langfort",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327661/mp32/",
+ "duration": 158,
+ "id": "2327661",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Man in the Crowd",
+ "releasedate": "2026-06-09"
+}

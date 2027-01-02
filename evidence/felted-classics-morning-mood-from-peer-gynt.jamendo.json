@@ -1,0 +1,35 @@
+{
+ "album_name": "The Felt Collection",
+ "artist_name": "Felted Classics",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327377/mp32/",
+ "duration": 255,
+ "id": "2327377",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "classical"
+   ],
+   "instruments": [
+    "piano",
+    "panflute"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Morning Mood (from Peer Gynt Suite No. 1)",
+ "releasedate": "2026-06-06"
+}
