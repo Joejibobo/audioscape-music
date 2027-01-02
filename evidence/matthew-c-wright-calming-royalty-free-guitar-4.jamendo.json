@@ -1,0 +1,35 @@
+{
+ "album_name": "Lakevale Drive",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2353480/mp32/",
+ "duration": 122,
+ "id": "2353480",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "sad",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Calming Royalty Free Guitar - &quot;Progress&quot;",
+ "releasedate": "2026-11-21"
+}

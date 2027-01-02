@@ -1,0 +1,35 @@
+{
+ "album_name": "Lakevale Drive",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2353489/mp32/",
+ "duration": 125,
+ "id": "2353489",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Background Royalty Free Acoustic Guitar - &quot;Eastern Wind&quot;",
+ "releasedate": "2026-11-21"
+}

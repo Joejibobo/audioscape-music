@@ -1,0 +1,35 @@
+{
+ "album_name": "Lakevale Drive",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2353481/mp32/",
+ "duration": 119,
+ "id": "2353481",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "happy",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Background Acoustic Guitar - &quot;Porch Light&quot;",
+ "releasedate": "2026-11-21"
+}

@@ -1,0 +1,32 @@
+{
+ "album_name": "Reloaded Reality",
+ "artist_name": "Survivoria",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2351252/mp32/",
+ "duration": 389,
+ "id": "2351252",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Anatomy of an Event Horizon",
+ "releasedate": "2026-11-03"
+}

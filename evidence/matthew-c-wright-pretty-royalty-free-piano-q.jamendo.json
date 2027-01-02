@@ -1,0 +1,35 @@
+{
+ "album_name": "Not Quite December",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2352038/mp32/",
+ "duration": 144,
+ "id": "2352038",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "contemporarypiano"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "happy",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pretty Royalty Free Piano - &quot;One Late October Night&quot;",
+ "releasedate": "2026-11-06"
+}

@@ -1,0 +1,33 @@
+{
+ "album_name": "The Faith of Wraith",
+ "artist_name": "Survivoria",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2351281/mp32/",
+ "duration": 235,
+ "id": "2351281",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "metal",
+    "progressivemetal",
+    "industrialmetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Umbral Veil",
+ "releasedate": "2026-11-03"
+}

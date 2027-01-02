@@ -1,0 +1,32 @@
+{
+ "album_name": "Wraith of Faith",
+ "artist_name": "Survivoria",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2351253/mp32/",
+ "duration": 264,
+ "id": "2351253",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "ambient"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "The Blackest",
+ "releasedate": "2026-11-03"
+}
