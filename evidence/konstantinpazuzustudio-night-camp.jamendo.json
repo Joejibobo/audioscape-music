@@ -1,0 +1,36 @@
+{
+ "album_name": "Watching the Flames",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326584/mp32/",
+ "duration": 234,
+ "id": "2326584",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "strings",
+    "harp"
+   ],
+   "vartags": [
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night Camp",
+ "releasedate": "2026-06-02"
+}

@@ -1,0 +1,36 @@
+{
+ "album_name": "Cosmic Mind",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326417/mp32/",
+ "duration": 299,
+ "id": "2326417",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "soft",
+    "meditative",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Event Horizon Mystery",
+ "releasedate": "2026-06-02"
+}

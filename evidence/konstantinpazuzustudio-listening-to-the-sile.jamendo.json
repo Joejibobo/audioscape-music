@@ -1,0 +1,36 @@
+{
+ "album_name": "Counting the Stars",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326815/mp32/",
+ "duration": 177,
+ "id": "2326815",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "ambient",
+    "neoclassical"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": [
+    "neutral",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Listening to the Silence",
+ "releasedate": "2026-06-04"
+}
