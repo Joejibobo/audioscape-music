@@ -1,0 +1,35 @@
+{
+ "album_name": "02.11",
+ "artist_name": "WhiDis",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2211364/mp32/",
+ "duration": 134,
+ "id": "2211364",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "indie"
+   ],
+   "instruments": [
+    "accordion"
+   ],
+   "vartags": [
+    "angry",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "DIS.WHI",
+ "releasedate": "2024-10-22"
+}

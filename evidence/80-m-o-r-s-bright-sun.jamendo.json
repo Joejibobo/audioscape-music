@@ -1,0 +1,35 @@
+{
+ "album_name": "Perfect Day",
+ "artist_name": "80 M.O.R.S",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2217202/mp32/",
+ "duration": 127,
+ "id": "2217202",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Bright Sun",
+ "releasedate": "2024-11-17"
+}

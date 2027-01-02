@@ -1,0 +1,30 @@
+{
+ "album_name": "pant full of dollars",
+ "artist_name": "ieatpants",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/221810/mp32/",
+ "duration": 145,
+ "id": "221810",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Ramon + RojoRevelry + JoeVs.Ramon",
+ "releasedate": "2008-10-10"
+}

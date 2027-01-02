@@ -1,0 +1,36 @@
+{
+ "album_name": "Carrot pie",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2202782/mp32/",
+ "duration": 65,
+ "id": "2202782",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rnb",
+    "soul"
+   ],
+   "instruments": [
+    "bass",
+    "guitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Car records",
+ "releasedate": "2024-09-11"
+}

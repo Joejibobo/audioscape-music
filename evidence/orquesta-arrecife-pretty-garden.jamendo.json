@@ -1,0 +1,35 @@
+{
+ "album_name": "Carrot pie",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2202778/mp32/",
+ "duration": 82,
+ "id": "2202778",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "blues"
+   ],
+   "instruments": [
+    "guitar"
+   ],
+   "vartags": [
+    "groovy",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Pretty garden",
+ "releasedate": "2024-09-11"
+}

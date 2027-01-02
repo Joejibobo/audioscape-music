@@ -1,0 +1,31 @@
+{
+ "album_name": "Riverland",
+ "artist_name": "Jamyspines",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/221973/mp32/",
+ "duration": 153,
+ "id": "221973",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "true",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "frozen"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Frozen baby",
+ "releasedate": "2008-10-10"
+}

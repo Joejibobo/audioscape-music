@@ -1,0 +1,37 @@
+{
+ "album_name": "Circus",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2211599/mp32/",
+ "duration": 159,
+ "id": "2211599",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [
+    "electricguitar",
+    "drums"
+   ],
+   "vartags": [
+    "advertising",
+    "sad",
+    "upbeat"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Intermission",
+ "releasedate": "2024-10-23"
+}

@@ -1,0 +1,34 @@
+{
+ "album_name": "Perfect Day",
+ "artist_name": "80 M.O.R.S",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2217207/mp32/",
+ "duration": 240,
+ "id": "2217207",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "synthpop",
+    "synthwave"
+   ],
+   "instruments": [],
+   "vartags": [
+    "romantic",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night Sky",
+ "releasedate": "2024-11-17"
+}

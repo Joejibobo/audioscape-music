@@ -1,0 +1,31 @@
+{
+ "album_name": "Riverland",
+ "artist_name": "Jamyspines",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/221978/mp32/",
+ "duration": 233,
+ "id": "221978",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "respect"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Respect you",
+ "releasedate": "2008-10-10"
+}

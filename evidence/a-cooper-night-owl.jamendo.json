@@ -1,0 +1,30 @@
+{
+ "album_name": "The Anthony Cooper ABM VII",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2217978/mp32/",
+ "duration": 249,
+ "id": "2217978",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "hiphop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "calm"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night Owl",
+ "releasedate": "2024-11-22"
+}

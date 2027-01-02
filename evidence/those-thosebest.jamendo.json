@@ -1,0 +1,27 @@
+{
+ "album_name": "Those",
+ "artist_name": "those",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/221833/mp32/",
+ "duration": 348,
+ "id": "221833",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "THOSEbEST",
+ "releasedate": "2008-10-10"
+}
