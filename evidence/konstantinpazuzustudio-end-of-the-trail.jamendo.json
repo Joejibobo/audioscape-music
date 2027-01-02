@@ -1,0 +1,36 @@
+{
+ "album_name": "Mountain Stream Harp",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326828/mp32/",
+ "duration": 208,
+ "id": "2326828",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "neoclassical"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "End of the Trail",
+ "releasedate": "2026-06-04"
+}

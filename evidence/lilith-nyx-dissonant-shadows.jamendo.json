@@ -1,0 +1,35 @@
+{
+ "album_name": "Silent Limbo",
+ "artist_name": "Lilith Nyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327001/mp32/",
+ "duration": 169,
+ "id": "2327001",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Dissonant Shadows",
+ "releasedate": "2026-06-04"
+}

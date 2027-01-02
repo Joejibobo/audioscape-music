@@ -1,0 +1,34 @@
+{
+ "album_name": "Never Worn",
+ "artist_name": "Lilith Nyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327018/mp32/",
+ "duration": 144,
+ "id": "2327018",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Low Battery, Getting Dark",
+ "releasedate": "2026-06-04"
+}

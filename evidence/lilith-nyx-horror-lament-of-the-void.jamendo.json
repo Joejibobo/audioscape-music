@@ -1,0 +1,35 @@
+{
+ "album_name": "Midnight Occult Sonata",
+ "artist_name": "Lilith Nyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326920/mp32/",
+ "duration": 200,
+ "id": "2326920",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "sad",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Horror Lament of the Void",
+ "releasedate": "2026-06-04"
+}

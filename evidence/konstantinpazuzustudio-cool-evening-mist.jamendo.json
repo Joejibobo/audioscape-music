@@ -1,0 +1,36 @@
+{
+ "album_name": "Mountain Stream Harp",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326825/mp32/",
+ "duration": 261,
+ "id": "2326825",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "neoclassical"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": [
+    "energetic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Cool Evening Mist",
+ "releasedate": "2026-06-04"
+}

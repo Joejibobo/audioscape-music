@@ -1,0 +1,37 @@
+{
+ "album_name": "Midnight Occult Sonata",
+ "artist_name": "Lilith Nyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326917/mp32/",
+ "duration": 185,
+ "id": "2326917",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "horror",
+    "energetic",
+    "scary"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Midnight Occult Sonata",
+ "releasedate": "2026-06-04"
+}

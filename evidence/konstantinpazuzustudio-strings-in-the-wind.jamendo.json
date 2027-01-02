@@ -1,0 +1,36 @@
+{
+ "album_name": "Strings in the Wind",
+ "artist_name": "KonstantinPazuzuStudio",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326847/mp32/",
+ "duration": 179,
+ "id": "2326847",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "ambient",
+    "neoclassical"
+   ],
+   "instruments": [
+    "harp"
+   ],
+   "vartags": [
+    "meditative",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Strings in the Wind",
+ "releasedate": "2026-06-04"
+}

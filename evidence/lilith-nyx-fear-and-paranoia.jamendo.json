@@ -1,0 +1,37 @@
+{
+ "album_name": "Fear and Paranoia",
+ "artist_name": "Lilith Nyx",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2326851/mp32/",
+ "duration": 165,
+ "id": "2326851",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "filmscore"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "horror",
+    "energetic",
+    "scary"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Fear and Paranoia",
+ "releasedate": "2026-06-04"
+}
