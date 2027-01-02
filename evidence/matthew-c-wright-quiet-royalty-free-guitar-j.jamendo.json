@@ -1,0 +1,37 @@
+{
+ "album_name": "Endless Skyway",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2342508/mp32/",
+ "duration": 124,
+ "id": "2342508",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "folk"
+   ],
+   "instruments": [
+    "strings",
+    "guitar"
+   ],
+   "vartags": [
+    "soft",
+    "happy",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Quiet Royalty Free Guitar - Just a Flight Away",
+ "releasedate": "2026-09-19"
+}

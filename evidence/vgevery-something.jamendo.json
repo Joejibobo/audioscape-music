@@ -1,0 +1,33 @@
+{
+ "album_name": "Electronic Soul",
+ "artist_name": "VGEvery",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2344238/mp32/",
+ "duration": 84,
+ "id": "2344238",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "8bit"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Something",
+ "releasedate": "2026-09-29"
+}

@@ -1,0 +1,38 @@
+{
+ "album_name": "Away for Autumn",
+ "artist_name": "Matthew C. Wright",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2344694/mp32/",
+ "duration": 142,
+ "id": "2344694",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "newage",
+    "contemporarypiano"
+   ],
+   "instruments": [
+    "piano",
+    "strings"
+   ],
+   "vartags": [
+    "soft",
+    "happy",
+    "relaxing"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Calming Royalty Free Piano - A Season of Change",
+ "releasedate": "2026-10-02"
+}
