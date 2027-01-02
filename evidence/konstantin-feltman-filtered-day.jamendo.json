@@ -1,0 +1,35 @@
+{
+ "album_name": "Atrium",
+ "artist_name": "Konstantin Feltman",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2328883/mp32/",
+ "duration": 237,
+ "id": "2328883",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "peaceful",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Filtered Day",
+ "releasedate": "2026-06-14"
+}

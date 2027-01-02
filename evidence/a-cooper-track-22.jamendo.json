@@ -1,0 +1,30 @@
+{
+ "album_name": "Playlist",
+ "artist_name": "A. Cooper",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2332442/mp32/",
+ "duration": 215,
+ "id": "2332442",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "pop"
+   ],
+   "instruments": [],
+   "vartags": [
+    "angry"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Track 22",
+ "releasedate": "2026-07-11"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Walking and Smiling",
+ "artist_name": "Helen Langfort",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327678/mp32/",
+ "duration": 142,
+ "id": "2327678",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "happy",
+    "uplifting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Walking and Smiling",
+ "releasedate": "2026-06-09"
+}

@@ -1,0 +1,35 @@
+{
+ "album_name": "Walking and Smiling",
+ "artist_name": "Helen Langfort",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2327682/mp32/",
+ "duration": 135,
+ "id": "2327682",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "neoclassical"
+   ],
+   "instruments": [
+    "piano"
+   ],
+   "vartags": [
+    "happy",
+    "uplifting"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "My Desktop Today",
+ "releasedate": "2026-06-09"
+}
