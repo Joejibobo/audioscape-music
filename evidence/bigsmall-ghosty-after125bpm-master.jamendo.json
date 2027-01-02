@@ -1,0 +1,29 @@
+{
+ "album_name": "FUCK THE GOLF",
+ "artist_name": "BIGSMALL",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/235022/mp32/",
+ "duration": 433,
+ "id": "235022",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "techno"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "GHOSTY  after125BPM (master)",
+ "releasedate": "2008-11-07"
+}

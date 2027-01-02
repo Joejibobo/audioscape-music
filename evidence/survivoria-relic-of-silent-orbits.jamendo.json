@@ -1,0 +1,32 @@
+{
+ "album_name": "Space Within",
+ "artist_name": "Survivoria",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2351192/mp32/",
+ "duration": 163,
+ "id": "2351192",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "tags": {
+   "genres": [
+    "electronic",
+    "industrialmetal"
+   ],
+   "instruments": [],
+   "vartags": [
+    "dark"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Relic of Silent Orbits",
+ "releasedate": "2026-11-03"
+}

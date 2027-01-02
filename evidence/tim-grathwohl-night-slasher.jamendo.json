@@ -1,0 +1,38 @@
+{
+ "album_name": "Haunted Anthems",
+ "artist_name": "Tim Grathwohl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2349321/mp32/",
+ "duration": 182,
+ "id": "2349321",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "electronic",
+    "synthwave",
+    "filmscore"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "scifi",
+    "dark",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Night Slasher",
+ "releasedate": "2026-10-26"
+}
