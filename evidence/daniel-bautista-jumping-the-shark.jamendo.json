@@ -1,0 +1,38 @@
+{
+ "album_name": "Bestiarium",
+ "artist_name": "Daniel Bautista",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2283012/mp32/",
+ "duration": 230,
+ "id": "2283012",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "metal",
+    "progressivemetal"
+   ],
+   "instruments": [
+    "electricguitar",
+    "electroamplified"
+   ],
+   "vartags": [
+    "videogame",
+    "aggressive",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Jumping The Shark",
+ "releasedate": "2025-10-31"
+}

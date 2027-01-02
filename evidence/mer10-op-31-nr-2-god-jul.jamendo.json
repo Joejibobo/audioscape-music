@@ -1,0 +1,36 @@
+{
+ "album_name": "For My People",
+ "artist_name": "MER10",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2294640/mp32/",
+ "duration": 253,
+ "id": "2294640",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "folk",
+    "folklore"
+   ],
+   "instruments": [
+    "harmonica"
+   ],
+   "vartags": [
+    "sad",
+    "melancholic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "op.31 Nr. 2 - god jul",
+ "releasedate": "2025-12-25"
+}

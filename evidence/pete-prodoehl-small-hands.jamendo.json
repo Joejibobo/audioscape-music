@@ -1,0 +1,33 @@
+{
+ "album_name": "Snowbound",
+ "artist_name": "Pete Prodoehl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/226931/mp32/",
+ "duration": 144,
+ "id": "226931",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Small Hands",
+ "releasedate": "2008-10-25"
+}

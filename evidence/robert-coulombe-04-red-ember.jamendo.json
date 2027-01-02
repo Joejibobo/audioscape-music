@@ -1,0 +1,34 @@
+{
+ "album_name": "The Red Fortress",
+ "artist_name": "Robert Coulombe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2269004/mp32/",
+ "duration": 463,
+ "id": "2269004",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "04 - Red Ember",
+ "releasedate": "2025-08-13"
+}

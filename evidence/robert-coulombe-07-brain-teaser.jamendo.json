@@ -1,0 +1,34 @@
+{
+ "album_name": "Soul Taker",
+ "artist_name": "Robert Coulombe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2270713/mp32/",
+ "duration": 441,
+ "id": "2270713",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "07 - Brain Teaser",
+ "releasedate": "2025-08-25"
+}

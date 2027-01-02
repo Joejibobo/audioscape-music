@@ -1,0 +1,33 @@
+{
+ "album_name": "Snowbound",
+ "artist_name": "Pete Prodoehl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/226926/mp32/",
+ "duration": 120,
+ "id": "226926",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "gender": "neutral",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Mother Sink",
+ "releasedate": "2008-10-25"
+}

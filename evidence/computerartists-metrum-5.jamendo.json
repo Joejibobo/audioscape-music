@@ -1,0 +1,34 @@
+{
+ "album_name": "Metrums 1 / Inspired by Franz Schubert",
+ "artist_name": "ComputerArtists",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2282478/mp32/",
+ "duration": 300,
+ "id": "2282478",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "experimental"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Metrum 5",
+ "releasedate": "2025-10-30"
+}

@@ -1,0 +1,30 @@
+{
+ "album_name": "Snowbound",
+ "artist_name": "Pete Prodoehl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/226929/mp32/",
+ "duration": 111,
+ "id": "226929",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "pop",
+    "electronic"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Attention",
+ "releasedate": "2008-10-25"
+}

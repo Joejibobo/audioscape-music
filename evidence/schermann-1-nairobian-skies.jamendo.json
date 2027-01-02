@@ -1,0 +1,35 @@
+{
+ "album_name": "Hawaiian Rain",
+ "artist_name": "Schermann",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2279506/mp32/",
+ "duration": 178,
+ "id": "2279506",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock",
+    "singersongwriter"
+   ],
+   "instruments": [
+    "acousticguitar"
+   ],
+   "vartags": [
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1 Nairobian Skies",
+ "releasedate": "2025-10-15"
+}

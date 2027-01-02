@@ -1,0 +1,34 @@
+{
+ "album_name": "Durre Menthor",
+ "artist_name": "Robert Coulombe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2268869/mp32/",
+ "duration": 476,
+ "id": "2268869",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "verylow",
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "01 - Deneb Kaitos",
+ "releasedate": "2025-08-12"
+}

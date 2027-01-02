@@ -1,0 +1,36 @@
+{
+ "album_name": "The Soul is a Pulse",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2275566/mp32/",
+ "duration": 247,
+ "id": "2275566",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rnb",
+    "calypso"
+   ],
+   "instruments": [
+    "electricbass"
+   ],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "2. The Soul is a Pulse / Non Vocal Version",
+ "releasedate": "2025-09-24"
+}

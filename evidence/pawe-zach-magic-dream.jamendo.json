@@ -1,0 +1,35 @@
+{
+ "album_name": "My music",
+ "artist_name": "Paweł Zach",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/227019/mp32/",
+ "duration": 341,
+ "id": "227019",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "techno",
+    "trance",
+    "electronic"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "love"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": " Magic Dream ",
+ "releasedate": "2008-10-25"
+}

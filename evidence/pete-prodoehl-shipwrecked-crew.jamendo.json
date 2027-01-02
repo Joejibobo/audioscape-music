@@ -1,0 +1,29 @@
+{
+ "album_name": "Snowbound",
+ "artist_name": "Pete Prodoehl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/226928/mp32/",
+ "duration": 107,
+ "id": "226928",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Shipwrecked Crew",
+ "releasedate": "2008-10-25"
+}

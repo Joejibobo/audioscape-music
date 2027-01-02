@@ -1,0 +1,29 @@
+{
+ "album_name": "Snowbound",
+ "artist_name": "Pete Prodoehl",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/226927/mp32/",
+ "duration": 118,
+ "id": "226927",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock"
+   ],
+   "instruments": [],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Empty Pockets",
+ "releasedate": "2008-10-25"
+}
