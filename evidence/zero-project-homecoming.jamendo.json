@@ -1,0 +1,37 @@
+{
+ "album_name": "Fairytale II",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2229212/mp32/",
+ "duration": 155,
+ "id": "2229212",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "celtic",
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra",
+    "bagpipes"
+   ],
+   "vartags": [
+    "cinematic",
+    "happy"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Homecoming",
+ "releasedate": "2025-01-11"
+}

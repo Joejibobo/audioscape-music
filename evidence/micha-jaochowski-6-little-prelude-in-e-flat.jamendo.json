@@ -1,0 +1,35 @@
+{
+ "album_name": "Contrapuntal Pieces for Piano / First Edition",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2234998/mp32/",
+ "duration": 184,
+ "id": "2234998",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "veryhigh",
+  "tags": {
+   "genres": [
+    "classical",
+    "neoclassical",
+    "waltz"
+   ],
+   "instruments": [],
+   "vartags": [
+    "happy",
+    "energetic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "6. Little Prelude in E-flat Major",
+ "releasedate": "2025-02-15"
+}

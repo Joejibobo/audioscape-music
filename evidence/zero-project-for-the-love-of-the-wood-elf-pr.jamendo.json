@@ -1,0 +1,35 @@
+{
+ "album_name": "Fairytale II",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2229219/mp32/",
+ "duration": 270,
+ "id": "2229219",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "neoclassical",
+    "filmscore"
+   ],
+   "instruments": [],
+   "vartags": [
+    "cinematic",
+    "sentimental",
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "For the love of the Wood Elf Princess",
+ "releasedate": "2025-01-11"
+}

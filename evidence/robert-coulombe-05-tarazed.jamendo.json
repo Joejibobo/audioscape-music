@@ -1,0 +1,31 @@
+{
+ "album_name": "Alpha du Centaure",
+ "artist_name": "Robert Coulombe",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2268333/mp32/",
+ "duration": 459,
+ "id": "2268333",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "tags": {
+   "genres": [
+    "ambient",
+    "experimental"
+   ],
+   "instruments": [],
+   "vartags": [
+    "strange"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "05 - Tarazed",
+ "releasedate": "2025-08-08"
+}

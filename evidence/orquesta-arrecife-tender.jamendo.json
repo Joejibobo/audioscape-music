@@ -1,0 +1,35 @@
+{
+ "album_name": "Sistema",
+ "artist_name": "Orquesta Arrecife",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2255979/mp32/",
+ "duration": 90,
+ "id": "2255979",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "jazz"
+   ],
+   "instruments": [
+    "saxophone"
+   ],
+   "vartags": [
+    "sad",
+    "dramatic"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Tender",
+ "releasedate": "2025-05-31"
+}

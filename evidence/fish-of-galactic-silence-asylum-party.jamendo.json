@@ -1,0 +1,33 @@
+{
+ "album_name": "Something",
+ "artist_name": "Fish Of Galactic Silence",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2255046/mp32/",
+ "duration": 193,
+ "id": "2255046",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "tags": {
+   "genres": [
+    "ambient",
+    "psychedelicrock"
+   ],
+   "instruments": [
+    "harmonica",
+    "flute"
+   ],
+   "vartags": []
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Asylum Party",
+ "releasedate": "2025-05-25"
+}

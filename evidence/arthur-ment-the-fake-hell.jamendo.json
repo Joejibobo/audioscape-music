@@ -1,0 +1,35 @@
+{
+ "album_name": "the sickness siren",
+ "artist_name": "Arthur Ment",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2236901/mp32/",
+ "duration": 209,
+ "id": "2236901",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "low",
+  "tags": {
+   "genres": [
+    "electronic",
+    "noisepop"
+   ],
+   "instruments": [
+    "synthesizer"
+   ],
+   "vartags": [
+    "sad"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "the fake hell",
+ "releasedate": "2025-02-24"
+}

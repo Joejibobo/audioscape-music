@@ -1,0 +1,37 @@
+{
+ "album_name": "Fairytale II",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2229206/mp32/",
+ "duration": 172,
+ "id": "2229206",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "neoclassical",
+    "filmscore"
+   ],
+   "instruments": [
+    "orchestra",
+    "horn"
+   ],
+   "vartags": [
+    "cinematic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Sunrise over the misty mountains",
+ "releasedate": "2025-01-11"
+}

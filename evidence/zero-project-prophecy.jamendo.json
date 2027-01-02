@@ -1,0 +1,39 @@
+{
+ "album_name": "Fairytale II",
+ "artist_name": "zero-project",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2229217/mp32/",
+ "duration": 456,
+ "id": "2229217",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "true"
+ },
+ "musicinfo": {
+  "acousticelectric": "electric",
+  "speed": "high",
+  "tags": {
+   "genres": [
+    "rock",
+    "gothic",
+    "filmscore"
+   ],
+   "instruments": [
+    "electricguitar",
+    "flute"
+   ],
+   "vartags": [
+    "mystery",
+    "dramatic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "Prophecy",
+ "releasedate": "2025-01-11"
+}

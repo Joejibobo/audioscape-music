@@ -1,0 +1,36 @@
+{
+ "album_name": "Contrapuntal Pieces for Piano / First Edition",
+ "artist_name": "Michał Jałochowski",
+ "audiodownload": "https://prod-1.storage.jamendo.com/download/track/2234986/mp32/",
+ "duration": 157,
+ "id": "2234986",
+ "license_ccurl": "http://creativecommons.org/licenses/by/3.0/",
+ "licenses": {
+  "cc": "true",
+  "ccnc": "false",
+  "ccnd": "false",
+  "ccsa": "false",
+  "probackground": "false",
+  "prolicensing": "false"
+ },
+ "musicinfo": {
+  "acousticelectric": "acoustic",
+  "speed": "medium",
+  "tags": {
+   "genres": [
+    "baroque",
+    "avantgarde"
+   ],
+   "instruments": [
+    "trumpet"
+   ],
+   "vartags": [
+    "melancholic",
+    "neutral"
+   ]
+  },
+  "vocalinstrumental": "instrumental"
+ },
+ "name": "1.  Fugue For Voice and Trumpet *Epilogue",
+ "releasedate": "2025-02-15"
+}
